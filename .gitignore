@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# env files (never commit secrets)
+.env
+.env.local
+.env*.local
+!.env.example
+
+# Capacitor Android build outputs & local SDK path
+android/.gradle/
+android/captures/
+android/app/build/
+android/build/
+android/local.properties
+*.apk
+*.aab
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+*.pem

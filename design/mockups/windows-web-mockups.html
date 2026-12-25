@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Daily 60 — Windows Web & Android Companion Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --speak:#F97316; --speak-bg:#FFF7ED; --speak-ink:#C2410C;
+  --write:#8B5CF6; --write-bg:#F5F3FF; --write-ink:#6D28D9;
+  --listen:#0EA5E9; --listen-bg:#F0F9FF; --listen-ink:#0369A1;
+  --read:#22C55E; --read-bg:#F0FDF4; --read-ink:#15803D;
+  --done:#16A34A; --partial:#EAB308; --makeup:#3B82F6; --miss:#DC2626;
+  --bg:#F5F5F4; --surface:#FFFFFF; --ink:#1C1917; --mute:#78716C; --line:#E7E5E4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;background:#D6D3D1;color:var(--ink)}
+.ipa{font-family:"Noto Sans","Segoe UI",sans-serif}
+.mono{font-family:"JetBrains Mono",monospace}
+
+.stack{display:flex;flex-direction:column;gap:40px;padding:36px;align-items:center}
+.win{
+  width:1380px;height:840px;background:var(--bg);border-radius:16px;
+  border:1px solid #A8A29E;box-shadow:0 24px 60px rgba(0,0,0,.22);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+body.single{background:#E7E5E4;width:1440px;height:900px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+body.single .stack{padding:0;gap:0;width:1440px;height:900px;align-items:center;justify-content:center}
+body.single .win{display:none}
+body.single .win.show{display:flex}
+
+/* Windows 11 App / Browser Titlebar */
+.titlebar{
+  height:42px;background:#1C1917;color:#E7E5E4;display:flex;align-items:center;
+  justify-content:space-between;padding:0 16px;font-size:12.5px;flex-shrink:0;
+}
+.urlbar{
+  background:#292524;border:1px solid #44403C;border-radius:8px;padding:4px 14px;
+  color:#D6D3D1;font-size:12px;display:flex;align-items:center;gap:8px;min-width:360px;justify-content:center;
+}
+.win-btns{display:flex;gap:14px;font-size:13px;color:#A8A29E}
+
+/* App Shell */
+.shell{flex:1;display:flex;overflow:hidden}
+.sidebar{
+  width:246px;background:#FFFFFF;border-right:1px solid var(--line);
+  display:flex;flex-direction:column;justify-content:space-between;padding:18px 14px;flex-shrink:0;
+}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 16px;border-bottom:1px solid var(--line)}
+.logo{
+  width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#F97316,#8B5CF6);
+  color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;
+}
+.nav{display:flex;flex-direction:column;gap:4px;margin-top:14px}
+.nav-item{
+  display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;
+  font-size:13.5px;font-weight:600;color:#57534E;
+}
+.nav-item.on{background:#1C1917;color:#FFFFFF}
+.nav-badge{margin-left:auto;font-size:11px;padding:2px 7px;border-radius:99px;background:#FEF3C7;color:#B45309;font-weight:700}
+
+.main{flex:1;padding:22px 26px;overflow:hidden;display:flex;flex-direction:column;gap:16px}
+.row{display:flex;align-items:center;gap:10px}
+.between{display:flex;justify-content:space-between;align-items:center}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px}
+.tag{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:6px;background:#F5F5F4;color:#57534E}
+.kbd{
+  font-family:"JetBrains Mono",monospace;font-size:11px;background:#F5F5F4;border:1px solid #D6D3D1;
+  border-bottom-width:2px;padding:2px 7px;border-radius:5px;color:#292524;font-weight:700;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;
+  padding:0 18px;border-radius:11px;font-weight:700;font-size:14px;color:#fff;background:#1C1917;border:none;
+}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.h1{font-size:22px;font-weight:800;letter-spacing:-.3px}
+.h2{font-size:15.5px;font-weight:700}
+.sm{font-size:13px;color:var(--mute)}
+.xs{font-size:11.5px;color:var(--mute)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
+</style>
+</head>
+<body>
+<div class="stack">
+
+<!-- ===================================================================== -->
+<!-- SCREEN 1: WINDOWS WEB — DASHBOARD TRẠM HỌC CHÍNH 60 PHÚT              -->
+<!-- ===================================================================== -->
+<section class="win" id="win-dashboard">
+  <div class="titlebar">
+    <div class="row"><span>🪟</span><b>IELTS Daily 60 — Windows Web App</b><span class="tag" style="background:#292524;color:#A8A29E">PWA Desktop</span></div>
+    <div class="urlbar">🔒 ielts-daily60.vercel.app/today</div>
+    <div class="row" style="gap:18px">
+      <span style="color:#4ADE80;font-weight:600">📱 Galaxy S23 (APK) · Đã đồng bộ</span>
+      <div class="win-btns"><span>─</span><span>□</span><span>✕</span></div>
+    </div>
+  </div>
+  <div class="shell">
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <div class="logo">60</div>
+          <div><div style="font-weight:800;font-size:15px">IELTS Daily 60</div><div class="xs">Nguyễn Bảo Nam · 2.0 → 6.0</div></div>
+        </div>
+        <div class="nav">
+          <div class="nav-item on">🏠 Trạm học hôm nay</div>
+          <div class="nav-item">🗺️ Lộ trình 5 chặng <span class="xs" style="margin-left:auto">13/290</span></div>
+          <div class="nav-item">📝 Sổ ghi chú Cornell <span class="nav-badge">3 đến hạn</span></div>
+          <div class="nav-item">🃏 Kho thẻ SRS <span class="xs" style="margin-left:auto">18 thẻ</span></div>
+          <div class="nav-item">📕 Sổ lỗi sai <span class="xs" style="margin-left:auto;color:var(--miss);font-weight:700">7</span></div>
+          <div class="nav-item">📚 Kho tài liệu chuẩn</div>
+          <div class="nav-item">📈 Tiến độ & Điểm danh</div>
+        </div>
+      </div>
+      <div class="card" style="padding:12px;background:#FAFAF9">
+        <div class="between"><span style="font-weight:700;font-size:12.5px">📱 App Android gọn nhẹ</span><span class="pill" style="background:#DCFCE7;color:#15803D;font-size:10.5px">Online</span></div>
+        <div class="xs" style="margin-top:6px;line-height:1.5">
+          • Báo thức nhắc học: <b>20:00</b> & <b>21:30</b><br>
+          • Đã ôn <b>13/18 thẻ SRS</b> trên xe sáng nay<br>
+          • Sẵn sàng làm <b>Mic thu âm Speaking</b>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="between">
+        <div>
+          <div class="sm">Thứ Hai, 11/01/2027 · Chặng 1: Freshman (2.0 → 3.0) · Tuần 3</div>
+          <div class="h1" style="margin-top:2px">Chào buổi tối, Bảo Nam! Sẵn sàng cho 60 phút hôm nay chưa?</div>
+        </div>
+        <div class="row" style="gap:10px">
+          <span class="pill" style="background:#FFF7ED;color:#C2410C;font-size:14px;padding:7px 14px">🔥 Streak: 12 ngày</span>
+          <span class="pill" style="background:#EFF6FF;color:#1D4ED8;font-size:13px;padding:7px 14px">❄️ 1 Streak Freeze</span>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.65fr 1fr;gap:18px;flex:1;overflow:hidden">
+        <!-- Left column -->
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <!-- Hero Lesson Card -->
+          <div class="card" style="padding:0;overflow:hidden;border:none;background:linear-gradient(130deg,#EA580C,#F97316 65%,#FB923C);color:#fff">
+            <div style="padding:22px 24px">
+              <div class="between">
+                <span class="pill" style="background:rgba(255,255,255,.22);color:#fff">🗣️ BUỔI 13/54 · KỸ NĂNG DUY NHẤT: SPEAKING · CEFR A1</span>
+                <span style="font-size:12.5px;opacity:.92">Nguồn chuẩn: <b>BBC Learning English</b> (Tier 2)</span>
+              </div>
+              <div style="font-size:26px;font-weight:800;margin-top:12px">Phát âm cặp âm /θ/ và /ð/ — Không đọc "think" thành "tink"</div>
+              <div style="font-size:13.5px;opacity:.94;margin-top:6px">Mục tiêu: Đặt đúng vị trí lưỡi giữa 2 hàm răng, phân biệt âm vô thanh /θ/ & hữu thanh /ð/, nói trôi chảy 5 câu có ghi âm chấm IPA.</div>
+
+              <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:16px;font-size:11.5px">
+                <div style="background:rgba(0,0,0,.18);padding:8px;border-radius:9px"><b>1. Warm-up</b><br>3' · 5 thẻ</div>
+                <div style="background:rgba(255,255,255,.25);padding:8px;border-radius:9px;border:1px solid rgba(255,255,255,.5)"><b>2. Video dạy</b><br>10' + Ghi chú</div>
+                <div style="background:rgba(0,0,0,.18);padding:8px;border-radius:9px"><b>3. Quiz</b><br>2' · 3 câu</div>
+                <div style="background:rgba(0,0,0,.18);padding:8px;border-radius:9px"><b>4. Shadowing</b><br>20' · nhại câu</div>
+                <div style="background:rgba(0,0,0,.18);padding:8px;border-radius:9px"><b>5. Ghi âm</b><br>17' · 5 câu</div>
+                <div style="background:rgba(0,0,0,.18);padding:8px;border-radius:9px"><b>6. Chữa lỗi</b><br>6' · AI IPA</div>
+                <div style="background:rgba(0,0,0,.18);padding:8px;border-radius:9px"><b>7. Tóm tắt</b><br>2' · Điểm danh</div>
+              </div>
+            </div>
+            <div style="background:rgba(0,0,0,.16);padding:14px 24px" class="between">
+              <div style="font-size:12.5px">💡 Mẹo: Bạn có thể dùng <b>tai nghe PC</b> hoặc dùng <b>App Android làm mic thu âm</b> ở bước 5.</div>
+              <div class="btn" style="background:#fff;color:#C2410C;height:46px;padding:0 22px;font-size:15px">▶ Bắt đầu buổi học 60 phút <span class="kbd" style="margin-left:4px">Enter</span></div>
+            </div>
+          </div>
+
+          <!-- 5-Stage Roadmap & Band Progress -->
+          <div class="card" style="flex:1;display:flex;flex-direction:column;justify-content:space-between">
+            <div class="between">
+              <div class="h2">🗺️ Lộ trình 5 chặng (290 buổi · 1 giờ/ngày)</div>
+              <span class="xs">Ưu tiên Chặng 1–2: 2 Speaking + 2 Writing / tuần</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px">
+              <div style="border:2px solid var(--speak);background:#FFF7ED;border-radius:12px;padding:10px">
+                <div class="xs" style="color:#C2410C;font-weight:700">ĐANG HỌC · 24%</div>
+                <div style="font-weight:800;font-size:13.5px;margin-top:2px">1. Freshman</div>
+                <div class="xs">2.0 → 3.0 · 13/54 buổi</div>
+              </div>
+              <div style="border:1px solid var(--line);border-radius:12px;padding:10px;opacity:.75">
+                <div class="xs">KHÓA</div><div style="font-weight:700;font-size:13.5px;margin-top:2px">2. Sophomore</div><div class="xs">2.5 → 3.5+ · 56 buổi</div>
+              </div>
+              <div style="border:1px solid var(--line);border-radius:12px;padding:10px;opacity:.75">
+                <div class="xs">KHÓA</div><div style="font-weight:700;font-size:13.5px;margin-top:2px">3. Junior</div><div class="xs">3.5 → 4.5+ · 56 buổi</div>
+              </div>
+              <div style="border:1px solid var(--line);border-radius:12px;padding:10px;opacity:.75">
+                <div class="xs">KHÓA</div><div style="font-weight:700;font-size:13.5px;margin-top:2px">4. Pre-Senior</div><div class="xs">4.5 → 5.5+ · 60 buổi</div>
+              </div>
+              <div style="border:1px solid var(--line);border-radius:12px;padding:10px;opacity:.75">
+                <div class="xs">MỤC TIÊU 6.0</div><div style="font-weight:700;font-size:13.5px;margin-top:2px">5. Senior</div><div class="xs">5.5 → 6.5 · 64 buổi</div>
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)">
+              <div><div class="xs">🗣️ Speaking (ưu tiên #1)</div><div style="font-weight:800;color:var(--speak)">1.0 → 2.0 <span class="xs">/ mục tiêu 5.5</span></div></div>
+              <div><div class="xs">✍️ Writing (ưu tiên #2)</div><div style="font-weight:800;color:var(--write)">2.0 → 2.5 <span class="xs">/ mục tiêu 5.5</span></div></div>
+              <div><div class="xs">🎧 Listening</div><div style="font-weight:800;color:var(--listen)">2.5 → 3.0 <span class="xs">/ mục tiêu 6.5</span></div></div>
+              <div><div class="xs">📖 Reading</div><div style="font-weight:800;color:var(--read)">3.0 → 3.5 <span class="xs">/ mục tiêu 6.5</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <!-- Weekly Checkin + Missed Day Rule -->
+          <div class="card">
+            <div class="between"><div class="h2">📅 Điểm danh tuần này</div><span class="xs">Cắt ngày 03:00 · CN nghỉ</span></div>
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px;text-align:center">
+              <div><div class="xs">T2</div><div style="height:36px;border-radius:9px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:700">✓</div><div class="xs" style="margin-top:2px;color:var(--speak)">Speak</div></div>
+              <div><div class="xs">T3</div><div style="height:36px;border-radius:9px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:700">✓</div><div class="xs" style="margin-top:2px;color:var(--write)">Write</div></div>
+              <div><div class="xs">T4</div><div style="height:36px;border-radius:9px;background:var(--makeup);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:700">↺</div><div class="xs" style="margin-top:2px;color:var(--listen)">Bù 20'</div></div>
+              <div><div class="xs">T5</div><div style="height:36px;border-radius:9px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:700">✓</div><div class="xs" style="margin-top:2px;color:var(--read)">Read</div></div>
+              <div><div class="xs">T6</div><div style="height:36px;border-radius:9px;border:2px dashed var(--speak);color:var(--speak);display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:800;font-size:11px">● Nay</div><div class="xs" style="margin-top:2px;color:var(--speak)">Speak</div></div>
+              <div><div class="xs">T7</div><div style="height:36px;border-radius:9px;background:#F5F5F4;margin-top:4px"></div><div class="xs" style="margin-top:2px">Write</div></div>
+              <div><div class="xs">CN</div><div style="height:36px;border-radius:9px;background:#F5F5F4;color:#A8A29E;display:flex;align-items:center;justify-content:center;margin-top:4px">☾</div><div class="xs" style="margin-top:2px">Nghỉ</div></div>
+            </div>
+          </div>
+
+          <!-- Due Notes & SRS synced with Android -->
+          <div class="card" style="background:#FEFCE8;border-color:#FDE047">
+            <div class="between"><div class="h2">📝 3 Ghi chú đến hạn ôn (1·3·7·14·30 ngày)</div><span class="tag" style="background:#FEF08A;color:#854D0E">Đồng bộ APK</span></div>
+            <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;font-size:13px">
+              <div class="between" style="background:#fff;padding:8px 10px;border-radius:9px;border:1px solid #FEF08A"><span><b>Buổi 12:</b> Động từ ngôi 3 số ít (-s/-es)</span><span style="color:#A16207;font-weight:700">🙈 Tự kiểm tra</span></div>
+              <div class="between" style="background:#fff;padding:8px 10px;border-radius:9px;border:1px solid #FEF08A"><span><b>Buổi 10:</b> 15 từ Family & Home</span><span style="color:#A16207;font-weight:700">🙈 Tự kiểm tra</span></div>
+              <div class="between" style="background:#fff;padding:8px 10px;border-radius:9px;border:1px solid #FEF08A"><span><b>Buổi 6:</b> Đoạn văn 80 từ "About me"</span><span style="color:#A16207;font-weight:700">🙈 Tự kiểm tra</span></div>
+            </div>
+          </div>
+
+          <!-- Top repeated errors -->
+          <div class="card" style="flex:1;background:#FEF2F2;border-color:#FECACA">
+            <div class="h2" style="color:#991B1B">📕 Lỗi cá nhân cần xóa tuần này</div>
+            <div style="margin-top:8px;font-size:13px;line-height:1.65;color:#7F1D1D">
+              1. <b>Phát âm:</b> Quên âm cuối <span class="mono">-s / -z</span> (7 lần)<br>
+              2. <b>Ngữ pháp:</b> Thiếu mạo từ <span class="mono">a / an</span> trước nghề nghiệp (4 lần)<br>
+              3. <b>Từ vựng:</b> Dịch từng chữ <i>"very like"</i> → sửa thành <b>really like</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</section>
+
+<!-- ===================================================================== -->
+<!-- SCREEN 2: WINDOWS WEB — VIDEO 10' + GHI CHÚ CORNELL CHIA ĐÔI MÀN HÌNH -->
+<!-- ===================================================================== -->
+<section class="win" id="win-video-notes">
+  <div class="titlebar">
+    <div class="row"><span>🪟</span><b>IELTS Daily 60 — Chế độ Tập trung (Focus Lesson Player)</b></div>
+    <div class="row" style="gap:10px;font-size:12px">
+      <span>Phím tắt Windows:</span>
+      <span><span class="kbd" style="background:#292524;color:#fff;border-color:#57534E">Space</span> Dừng/Phát</span>
+      <span><span class="kbd" style="background:#292524;color:#fff;border-color:#57534E">N</span> Ghi mốc giờ</span>
+      <span><span class="kbd" style="background:#292524;color:#fff;border-color:#57534E">←/→</span> Tua 5s</span>
+    </div>
+    <div class="win-btns"><span>─</span><span>□</span><span>✕</span></div>
+  </div>
+
+  <!-- Top Focus Bar -->
+  <div style="height:56px;background:#fff;border-bottom:1px solid var(--line);padding:0 24px" class="between">
+    <div class="row" style="gap:14px">
+      <span class="btn ghost" style="height:34px;padding:0 12px;font-size:12.5px">✕ Tạm dừng & Lưu</span>
+      <span class="pill" style="background:var(--speak-bg);color:var(--speak-ink)">🗣️ Buổi 13 · Bước 2/7: Video dạy trước (~10 phút)</span>
+    </div>
+    <div class="row" style="gap:6px;width:420px">
+      <span style="flex:1;height:6px;border-radius:9px;background:var(--speak)"></span>
+      <span style="flex:1;height:6px;border-radius:9px;background:var(--speak);opacity:.55"></span>
+      <span style="flex:1;height:6px;border-radius:9px;background:#E7E5E4"></span>
+      <span style="flex:1;height:6px;border-radius:9px;background:#E7E5E4"></span>
+      <span style="flex:1;height:6px;border-radius:9px;background:#E7E5E4"></span>
+      <span style="flex:1;height:6px;border-radius:9px;background:#E7E5E4"></span>
+      <span style="flex:1;height:6px;border-radius:9px;background:#E7E5E4"></span>
+    </div>
+    <div class="row" style="gap:12px">
+      <span class="pill" style="background:#FFF7ED;color:#C2410C;font-size:14px">⏱ Còn 52:18</span>
+      <span class="btn" style="background:var(--speak);opacity:.5;height:38px">Qua Bước 3: Quiz →</span>
+    </div>
+  </div>
+
+  <!-- Split 60 / 40 Workspace -->
+  <div style="flex:1;display:grid;grid-template-columns:1.42fr 1fr;gap:20px;padding:20px 24px;overflow:hidden">
+    <!-- Left: 10-min Pre-lesson Video + Checkpoint -->
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="flex:1;border-radius:18px;background:linear-gradient(135deg,#1C1917,#44403C);color:#fff;position:relative;padding:28px;display:flex;flex-direction:column;justify-content:space-between">
+        <div class="between">
+          <span class="pill" style="background:rgba(255,255,255,.15);color:#fff">BBC Learning English · Phụ đề Song ngữ Việt – Anh</span>
+          <span style="font-size:12.5px;opacity:.85">Tốc độ: <b>0.85×</b> (Chặng 1) · CC: <b>VI + EN</b></span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:30px;margin:auto 0">
+          <div style="width:150px;height:150px;border-radius:24px;background:rgba(249,115,22,.2);border:2px solid var(--speak);display:flex;flex-direction:column;align-items:center;justify-content:center">
+            <div class="ipa" style="font-size:64px;font-weight:700;color:#FDBA74">/θ/</div>
+            <div style="font-size:12px;opacity:.85">Vô thanh (không rung)</div>
+          </div>
+          <div>
+            <div style="font-size:22px;font-weight:700">Ý 2/3: Đặt đầu lưỡi chạm nhẹ giữa 2 hàm răng</div>
+            <div class="ipa" style="font-size:26px;margin-top:8px;color:#FDE047"><u>th</u>ink /θɪŋk/ · <u>th</u>ree /θriː/ · ba<u>th</u> /bɑːθ/</div>
+            <div style="font-size:14px;opacity:.85;margin-top:8px">Lỗi người Việt hay gặp: rụt lưỡi sau răng → đọc nhầm thành <b>"tink"</b> hoặc <b>"thờ-inh"</b>.</div>
+          </div>
+        </div>
+
+        <div>
+          <div style="background:rgba(0,0,0,.65);padding:10px 16px;border-radius:10px;text-align:center;font-size:15px;margin-bottom:14px">
+            <span style="color:#FDE047">"Put the tip of your tongue gently between your teeth and blow air out."</span><br>
+            <span style="font-size:13.5px;color:#E7E5E4">Đặt đầu lưỡi nhẹ nhàng giữa hai hàm răng và thổi luồng hơi ra ngoài.</span>
+          </div>
+          <!-- Progress bar with yellow note markers & checkpoint -->
+          <div style="position:relative;height:8px;background:rgba(255,255,255,.22);border-radius:99px">
+            <div style="width:44%;height:100%;background:var(--speak);border-radius:99px"></div>
+            <div style="position:absolute;left:30%;top:-4px;width:15px;height:15px;border-radius:99px;background:#FDE047;border:2px solid #1C1917" title="Ghi chú 03:02"></div>
+            <div style="position:absolute;left:39%;top:-4px;width:15px;height:15px;border-radius:99px;background:#FDE047;border:2px solid #1C1917" title="Ghi chú 03:55"></div>
+            <div style="position:absolute;left:60%;top:-4px;width:15px;height:15px;border-radius:4px;background:#38BDF8;border:2px solid #1C1917"></div>
+            <div style="position:absolute;left:86%;top:-4px;width:15px;height:15px;border-radius:4px;background:#38BDF8;border:2px solid #1C1917"></div>
+          </div>
+          <div class="between" style="margin-top:8px;font-size:12px;color:#D6D3D1">
+            <span>▶ 04:25 / 10:02 · 🟡 2 mốc ghi chú của bạn · 🟦 2 câu hỏi Checkpoint (06:00 & 08:35)</span>
+            <span>Nguồn: BBC Learning English (YouTube Embed chính thức)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Checkpoint Preview -->
+      <div class="card between" style="padding:14px 18px;background:#F0F9FF;border-color:#BAE6FD">
+        <div>
+          <div style="font-weight:700;font-size:13.5px;color:#0369A1">🟦 Checkpoint sắp tới tại 06:00 (video sẽ tự dừng để hỏi nhanh)</div>
+          <div class="xs" style="color:#0C4A6E">Khi phát âm từ "mother" /ˈmʌðə/, dây thanh quản ở cổ họng có rung không?</div>
+        </div>
+        <span class="tag" style="background:#fff;color:#0369A1">Bắt buộc trả lời để mở Bước 3</span>
+      </div>
+    </div>
+
+    <!-- Right: Persistent Live Cornell Note Editor -->
+    <div class="card" style="display:flex;flex-direction:column;padding:0;overflow:hidden;border:2px solid #FDE047">
+      <div style="background:#FEFCE8;padding:14px 18px;border-bottom:1px solid #FEF08A" class="between">
+        <div>
+          <div class="h2">📝 Ghi chú Cornell · Buổi 13</div>
+          <div class="xs">Tự lưu đám mây · Xem lại ngay trên App Android</div>
+        </div>
+        <button class="btn" style="height:34px;padding:0 12px;font-size:12px;background:#1C1917">+ Mốc 04:25 <span class="kbd" style="margin-left:4px">N</span></button>
+      </div>
+
+      <div style="flex:1;display:grid;grid-template-columns:145px 1fr;overflow:hidden">
+        <!-- Left Cue Column -->
+        <div style="background:#FFFBEB;border-right:1px solid #FEF08A;padding:14px;font-size:12.5px">
+          <div style="font-weight:800;color:#92400E;margin-bottom:10px">❓ CÂU HỎI GỢI NHỚ</div>
+          <div style="background:#fff;border:1px solid #FDE68A;border-radius:8px;padding:8px;margin-bottom:8px;font-weight:600">1. /θ/ khác /t/ tiếng Việt ở đâu?</div>
+          <div style="background:#fff;border:1px solid #FDE68A;border-radius:8px;padding:8px;font-weight:600">2. Làm sao phân biệt /θ/ và /ð/?</div>
+          <div class="xs" style="margin-top:10px;line-height:1.45">Dùng cho nút <b>🙈 Tự kiểm tra</b> trên điện thoại Android.</div>
+        </div>
+
+        <!-- Right Main Notes Column -->
+        <div style="padding:14px 16px;display:flex;flex-direction:column;gap:12px;font-size:13px;line-height:1.55">
+          <div>
+            <div style="font-weight:800;color:#1C1917;margin-bottom:6px">📌 Ý CHÍNH (tối đa 3 ý từ video)</div>
+            <div style="margin-bottom:6px"><span class="pill" style="background:#1C1917;color:#fff;font-size:10.5px;padding:2px 8px">▶ 03:02</span> Lưỡi đặt <b>giữa 2 hàm răng</b>, thổi hơi ra → <span class="ipa"><b>/θ/</b></span> (không rung cổ).</div>
+            <div><span class="pill" style="background:#1C1917;color:#fff;font-size:10.5px;padding:2px 8px">▶ 03:55</span> Giữ nguyên lưỡi nhưng <b>rung dây thanh</b> ở cổ → <span class="ipa"><b>/ð/</b></span> (this, mother).</div>
+          </div>
+
+          <div style="padding-top:10px;border-top:1px dashed var(--line)">
+            <div style="font-weight:800;margin-bottom:4px">💬 VÍ DỤ CỦA CHÍNH TÔI (gắn với đời sống)</div>
+            <div style="background:#FAFAF9;padding:8px 10px;border-radius:8px;border:1px solid var(--line)">
+              • "I <b>think</b> my <b>brother</b> is <b>thirty</b>."<br>
+              • "<b>This</b> Thursday I study English with my <b>mother</b>."
+            </div>
+          </div>
+
+          <div style="padding-top:10px;border-top:1px dashed var(--line)">
+            <div style="font-weight:800;color:var(--miss);margin-bottom:4px">❌→✅ LỖI CỦA TÔI (tự đồng bộ từ Speaking/Writing)</div>
+            <div style="font-size:12.5px">Hay đọc <s>tink</s>, <s>bro-der</s> → phải đưa đầu lưỡi ra trước khi bật hơi.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Feynman Summary -->
+      <div style="padding:12px 16px;background:#FAFAF9;border-top:1px solid var(--line);font-size:12.5px">
+        <b>✍️ Tóm tắt 1 câu (hoàn tất ở Bước 7):</b> <span style="color:var(--mute)">Gặp chữ "th" thì đưa nhẹ đầu lưỡi ra giữa 2 răng, thổi hơi là /θ/, rung cổ là /ð/.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== -->
+<!-- SCREEN 3: WINDOWS WEB — WRITING / READING 2 CỘT CHUẨN THI MÁY TÍNH    -->
+<!-- ===================================================================== -->
+<section class="win" id="win-writing-lab">
+  <div class="titlebar">
+    <div class="row"><span>🪟</span><b>IELTS Daily 60 — Writing Lab (Giao diện 2 cột chuẩn Thi IELTS trên Máy tính)</b></div>
+    <div class="urlbar">🔒 ielts-daily60.vercel.app/lesson/12/writing-lab</div>
+    <div class="win-btns"><span>─</span><span>□</span><span>✕</span></div>
+  </div>
+
+  <div style="height:54px;background:#fff;border-bottom:1px solid var(--line);padding:0 24px" class="between">
+    <div class="row" style="gap:12px">
+      <span class="pill" style="background:var(--write-bg);color:var(--write-ink)">✍️ Buổi 12 · Writing (Chặng 1) · Bước 6/7: Chữa lỗi & Viết lại</span>
+      <span class="xs">Chủ điểm: Hiện tại đơn ngôi 3 số ít (-s/-es) & Mạo từ a/an</span>
+    </div>
+    <div class="row" style="gap:10px">
+      <span class="tag">Độ dài: <b>86 / 80–100 từ</b> ✓</span>
+      <span class="pill" style="background:#F5F3FF;color:#6D28D9">⏱ Còn 08:40</span>
+      <button class="btn" style="background:var(--write);height:38px">Nộp bản sửa & Qua Bước 7 →</button>
+    </div>
+  </div>
+
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1.08fr;gap:20px;padding:20px 24px;overflow:hidden">
+    <!-- Left Pane: Prompt + Original Submission + Rewrite Editor -->
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="card" style="padding:14px 18px;background:#F5F3FF;border-color:#DDD6FE">
+        <div style="font-weight:700;font-size:13.5px;color:#5B21B6">Đề bài (A1–A2 · Không dùng đề IELTS thật ở Chặng 1):</div>
+        <div style="font-size:13.5px;margin-top:4px">Viết 1 đoạn ngắn (80–100 từ) giới thiệu gia đình bạn, dùng ít nhất 4 câu có chủ ngữ ngôi 3 số ít (<i>my father / my mother / my sister</i>).</div>
+      </div>
+
+      <div class="card" style="padding:14px 18px">
+        <div class="between"><div class="h2" style="font-size:14px">Bản nộp lần 1 của bạn (AI chỉ đánh dấu 3 lỗi trọng tâm)</div><span class="xs">Chạm từ để tra IPA</span></div>
+        <div style="margin-top:8px;font-size:14px;line-height:1.75;color:#292524">
+          My family has four people. My father <span style="background:#FEE2E2;border-bottom:2px solid var(--miss);padding:0 3px">work</span> in a bank in Hanoi. Every morning, he gets up at six o'clock and drinks coffee. My mother <span style="background:#FEE2E2;border-bottom:2px solid var(--miss);padding:0 3px">is teacher</span> at a primary school. She cooks dinner for us every day. I <span style="background:#FEF3C7;border-bottom:2px solid var(--partial);padding:0 3px">very like</span> my older sister because she is kind and often helps me learn English.
+        </div>
+      </div>
+
+      <div class="card" style="flex:1;display:flex;flex-direction:column;border:2px solid var(--write)">
+        <div class="between">
+          <div class="h2" style="font-size:14.5px;color:var(--write-ink)">✍️ Gõ lại bản hoàn chỉnh (Bắt buộc sửa 1 lần trên bàn phím để nhớ lâu)</div>
+          <span class="pill" style="background:#DCFCE7;color:#15803D">Đã sửa 3/3 lỗi</span>
+        </div>
+        <div style="margin-top:10px;flex:1;background:#FAFAF9;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.75">
+          My family has four people. My father <b style="color:var(--done);background:#DCFCE7;padding:0 4px;border-radius:4px">works</b> in a bank in Hanoi. Every morning, he gets up at six o'clock and drinks coffee. My mother <b style="color:var(--done);background:#DCFCE7;padding:0 4px;border-radius:4px">is a teacher</b> at a primary school. She cooks dinner for us every day. I <b style="color:var(--done);background:#DCFCE7;padding:0 4px;border-radius:4px">really like</b> my older sister because she is kind and often helps me learn English.|
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Pane: IELTS Band Descriptors Feedback + 1-click Save to Notes -->
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="card">
+        <div class="between">
+          <div>
+            <div class="h2">Chấm theo IELTS Public Band Descriptors</div>
+            <div class="xs">*Điểm ước tính phục vụ tự học, không phải điểm thi chính thức</div>
+          </div>
+          <div style="text-align:right">
+            <div class="xs">Band ước tính</div>
+            <div style="font-size:28px;font-weight:800;color:var(--write-ink)">3.0 <span style="font-size:13px;color:var(--done)">(+1.0 so với test đầu vào)</span></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px">
+          <div style="background:#FAFAF9;padding:9px;border-radius:10px;border:1px solid var(--line)"><div class="xs">Task Response</div><b>3.5</b></div>
+          <div style="background:#FAFAF9;padding:9px;border-radius:10px;border:1px solid var(--line)"><div class="xs">Coherence (CC)</div><b>3.0</b></div>
+          <div style="background:#FAFAF9;padding:9px;border-radius:10px;border:1px solid var(--line)"><div class="xs">Lexical (LR)</div><b>3.0</b></div>
+          <div style="background:#FAFAF9;padding:9px;border-radius:10px;border:1px solid var(--line)"><div class="xs">Grammar (GRA)</div><b>2.5</b></div>
+        </div>
+        <div style="margin-top:10px;background:#F0FDF4;border:1px solid #BBF7D0;padding:9px 12px;border-radius:10px;font-size:13px;color:#14532D">
+          👏 <b>Điểm làm rất tốt:</b> Bạn đã chia đúng <i>gets up, drinks, cooks, helps</i> và nối câu tự nhiên bằng <i>because</i>!
+        </div>
+      </div>
+
+      <div class="card" style="flex:1;display:flex;flex-direction:column;justify-content:space-between">
+        <div>
+          <div class="between">
+            <div class="h2">3 lỗi quan trọng nhất cần ghi nhớ</div>
+            <button class="btn ghost" style="height:32px;padding:0 12px;font-size:12px">📝 Lưu cả 3 vào Ghi chú Cornell & Sổ lỗi</button>
+          </div>
+          <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px;font-size:13.5px">
+            <div style="padding:10px 12px;border-radius:10px;background:#FEF2F2;border:1px solid #FECACA">
+              <b>1. [Grammar] Quên chia động từ ngôi 3 số ít:</b> <s style="color:var(--miss)">My father work</s> → <b style="color:var(--done)">My father works</b><br>
+              <span class="xs" style="color:#7F1D1D">Chủ ngữ là 1 người (He / She / My father) ở hiện tại đơn → động từ phải thêm -s/-es.</span>
+            </div>
+            <div style="padding:10px 12px;border-radius:10px;background:#FEF2F2;border:1px solid #FECACA">
+              <b>2. [Grammar] Thiếu mạo từ trước nghề nghiệp:</b> <s style="color:var(--miss)">is teacher</s> → <b style="color:var(--done)">is a teacher</b><br>
+              <span class="xs" style="color:#7F1D1D">Tiếng Việt nói "là giáo viên", nhưng tiếng Anh bắt buộc có <b>a / an</b> trước danh từ nghề nghiệp số ít.</span>
+            </div>
+            <div style="padding:10px 12px;border-radius:10px;background:#FFFBEB;border:1px solid #FDE68A">
+              <b>3. [Vocab] Dịch word-by-word từ tiếng Việt:</b> <s style="color:#B45309">I very like</s> → <b style="color:var(--done)">I really like</b><br>
+              <span class="xs" style="color:#78350F"><i>Very</i> không đứng trước động từ <i>like</i>; hãy dùng <b>really like</b>.</span>
+            </div>
+          </div>
+        </div>
+        <div class="xs">🃏 Hệ thống đã tự tạo <b>3 thẻ SRS sửa lỗi</b> để bạn ôn nhanh 2 phút trên App Android vào sáng mai.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== -->
+<!-- SCREEN 4: PHỐI HỢP WEB WINDOWS + APP ANDROID GỌN NHẸ (.APK)           -->
+<!-- ===================================================================== -->
+<section class="win" id="win-android-sync">
+  <div class="titlebar">
+    <div class="row"><span>🪟</span><b>IELTS Daily 60 — Sổ Ghi Chú Cornell (Windows) ↔ Trợ Lý Di Động Android (.APK)</b></div>
+    <div class="urlbar">🔒 ielts-daily60.vercel.app/notes</div>
+    <div class="win-btns"><span>─</span><span>□</span><span>✕</span></div>
+  </div>
+
+  <div style="flex:1;display:grid;grid-template-columns:1.35fr 1fr;gap:22px;padding:22px 26px;overflow:hidden;align-items:center">
+    <!-- Left: Windows Cornell Note Review & Active Recall -->
+    <div style="height:100%;display:flex;flex-direction:column;gap:14px">
+      <div class="between">
+        <div>
+          <span class="pill" style="background:#1C1917;color:#fff">💻 TRÊN WEB WINDOWS · HỌC CHÍNH 60' & HỆ THỐNG HÓA GHI CHÚ</span>
+          <div class="h1" style="margin-top:8px">Sổ ghi chú Cornell & Chế độ "🙈 Tự kiểm tra"</div>
+        </div>
+        <button class="btn ghost" style="height:38px;font-size:12.5px">📥 Xuất Sổ tay Chặng 1 (PDF)</button>
+      </div>
+
+      <div class="card" style="flex:1;display:flex;flex-direction:column;padding:0;overflow:hidden">
+        <div style="padding:12px 18px;background:#FAFAF9;border-bottom:1px solid var(--line)" class="between">
+          <div class="row"><span class="pill" style="background:var(--speak-bg);color:var(--speak-ink)">Buổi 13 · Âm /θ/ và /ð/</span><span class="xs">Chu kỳ ôn: Ngày 1 ✓ → <b>Ngày 3 (Hôm nay)</b> → 7 → 14 → 30</span></div>
+          <span class="pill" style="background:#1C1917;color:#FDE047">🙈 Đang bật: Che đáp án để tự nhớ lại</span>
+        </div>
+
+        <div style="flex:1;display:grid;grid-template-columns:210px 1fr">
+          <div style="background:#FFF7ED;padding:16px;border-right:1px solid #FED7AA">
+            <div style="font-weight:800;font-size:13px;color:#9A3412">❓ HÃY TỰ TRẢ LỜI TO:</div>
+            <div style="margin-top:12px;background:#fff;padding:10px;border-radius:10px;border:1.5px solid var(--speak);font-weight:700;font-size:13.5px">1. /θ/ đặt lưỡi thế nào để không thành /t/?</div>
+            <div style="margin-top:10px;background:#fff;padding:10px;border-radius:10px;border:1px solid #FED7AA;font-weight:600;font-size:13.5px">2. Khi nào dây thanh rung (/ð/)? Cho 2 ví dụ.</div>
+            <div style="margin-top:10px;background:#fff;padding:10px;border-radius:10px;border:1px solid #FED7AA;font-weight:600;font-size:13.5px">3. Từ nào bạn đã phát âm sai ở buổi 13?</div>
+          </div>
+
+          <div style="padding:18px;display:flex;flex-direction:column;justify-content:space-between">
+            <div>
+              <div style="padding:12px;border-radius:10px;background:#F0FDF4;border:1px solid #BBF7D0;font-size:13.5px">
+                ✅ <b>Đáp án câu 1 (đã lật):</b> Đầu lưỡi đặt nhẹ giữa 2 hàm răng, thổi hơi ra ngoài → <span class="ipa">/θ/</span> <span class="pill" style="background:#1C1917;color:#fff;font-size:10.5px">▶ Tua video 03:02</span>
+              </div>
+              <div style="margin-top:12px;padding:22px;border-radius:12px;background:repeating-linear-gradient(45deg,#F5F5F4,#F5F5F4 10px,#E7E5E4 10px,#E7E5E4 20px);text-align:center;border:1.5px dashed #A8A29E">
+                <div style="font-weight:700;font-size:14px">🙈 Đang ẩn câu 2 & câu 3 (Active Recall)</div>
+                <div class="xs" style="margin-top:4px">Nói to câu trả lời trước rồi bấm <span class="kbd">Space</span> để lật kiểm tra</div>
+              </div>
+            </div>
+            <div class="between" style="padding-top:12px;border-top:1px solid var(--line);gap:10px">
+              <span class="xs">🎙️ Ghi âm từ Android: <b>"I think my brother is thirty" (0:14)</b></span>
+              <div class="row" style="flex-shrink:0"><button class="btn ghost" style="height:36px;padding:0 12px;font-size:12px;white-space:nowrap">Chưa nhớ (ôn mai)</button><button class="btn" style="height:36px;padding:0 14px;font-size:12px;background:var(--done);white-space:nowrap">✓ Đã nhớ (hẹn 7 ngày)</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Lightweight Android Companion APK Showcase -->
+    <div style="display:flex;gap:18px;align-items:center;justify-content:center;height:100%">
+      <!-- Phone Frame representing Lightweight Android APK -->
+      <div style="width:310px;height:680px;background:#FAFAF9;border-radius:36px;border:9px solid #1C1917;box-shadow:0 18px 40px rgba(0,0,0,.22);display:flex;flex-direction:column;overflow:hidden;flex-shrink:0">
+        <div style="height:30px;padding:0 18px;font-size:11.5px;font-weight:700" class="between"><span>07:30</span><span>Android APK · 📶 🔋</span></div>
+        <div style="padding:8px 14px;flex:1;display:flex;flex-direction:column;gap:9px">
+          <!-- Native Android Alarm Banner -->
+          <div style="background:#1C1917;color:#fff;border-radius:14px;padding:10px 12px;font-size:11.5px">
+            <div style="color:#FDBA74;font-weight:700">🔔 Báo thức Android · Lỡ 1 ngày</div>
+            <div style="margin-top:2px">Hôm qua bạn chưa học trên PC. Làm <b>Học bù 20'</b> ngay để cứu 🔥 12 ngày!</div>
+          </div>
+
+          <div class="between" style="margin-top:2px">
+            <div><div style="font-weight:800;font-size:16px">Trợ lý Android</div><div style="font-size:10.5px;color:var(--mute)">Gọn nhẹ · Cài trực tiếp .APK</div></div>
+            <span class="pill" style="background:#FFF7ED;color:#C2410C;font-size:11.5px">🔥 12</span>
+          </div>
+
+          <!-- 4 Focused Companion Cards -->
+          <div style="background:#EFF6FF;border:1.5px solid var(--makeup);border-radius:13px;padding:10px 12px">
+            <div class="between"><b style="font-size:12.5px;color:#1D4ED8">1. Điểm danh & Học bù 20'</b><span class="tag" style="background:#DBEAFE;color:#1D4ED8;font-size:10px">Còn 16h</span></div>
+            <div style="font-size:11px;color:#1E40AF;margin-top:3px">Xem tóm tắt 5' + sửa 5 câu khi không kịp bật PC</div>
+          </div>
+
+          <div style="background:#FFF7ED;border:1.5px solid #FED7AA;border-radius:13px;padding:10px 12px">
+            <div class="between"><b style="font-size:12.5px;color:#C2410C">2. Mic Speaking & IPA</b><span class="tag" style="background:#FFEDD5;color:#C2410C;font-size:10px">Live Sync</span></div>
+            <div style="font-size:11px;color:#9A3412;margin-top:3px">Thu âm nét gửi thẳng lên bài học trên Web Windows</div>
+          </div>
+
+          <div style="background:#F0FDF4;border:1.5px solid #BBF7D0;border-radius:13px;padding:10px 12px">
+            <div class="between"><b style="font-size:12.5px;color:#15803D">3. Ôn 18 thẻ SRS (Offline)</b><span class="tag" style="background:#DCFCE7;color:#15803D;font-size:10px">4 phút</span></div>
+            <div style="font-size:11px;color:#166534;margin-top:3px">Nhìn nghĩa Việt → Nói to tiếng Anh mọi lúc rảnh</div>
+          </div>
+
+          <div style="background:#FEFCE8;border:1.5px solid #FDE68A;border-radius:13px;padding:10px 12px">
+            <div class="between"><b style="font-size:12.5px;color:#A16207">4. Xem Ghi chú & Chụp vở</b><span class="tag" style="background:#FEF08A;color:#854D0E;font-size:10px">3 bài</span></div>
+            <div style="font-size:11px;color:#854D0E;margin-top:3px">Đọc lại Cornell, bấm ▶ mốc video, 📷 chụp vở tay</div>
+          </div>
+        </div>
+
+        <!-- Streamlined 4-tab Android Bottom Bar -->
+        <div style="height:54px;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;font-size:10px;font-weight:700">
+          <div style="color:var(--ink);text-align:center">📅<br>Điểm danh</div>
+          <div style="color:var(--mute);text-align:center">🎙️<br>Thu âm</div>
+          <div style="color:var(--mute);text-align:center">🃏<br>Ôn thẻ</div>
+          <div style="color:var(--mute);text-align:center">📝<br>Ghi chú</div>
+        </div>
+      </div>
+
+      <!-- Role Split Legend -->
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:12.5px;max-width:215px">
+        <div style="font-weight:800;font-size:15px">Phân vai 2 thiết bị</div>
+        <div class="card" style="padding:12px">
+          <b>💻 Web Windows</b><br>
+          <span class="xs">Học buổi chính 60', xem video + gõ ghi chú Cornell 2 cột, gõ Writing & làm Reading/Listening như thi máy thật.</span>
+        </div>
+        <div class="card" style="padding:12px">
+          <b>📱 APK Android gọn nhẹ</b><br>
+          <span class="xs">Báo thức native (kể cả khi tắt PC), học bù 20', thu âm Speaking, ôn thẻ SRS offline & xem lại ghi chú mọi nơi.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script>
+const s=new URLSearchParams(location.search).get('s');
+if(s){document.body.classList.add('single');const el=document.getElementById(s);if(el)el.classList.add('show');}
+</script>
+</body>
+</html>

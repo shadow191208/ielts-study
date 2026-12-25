@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Daily 60 — UI Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --speak:#F97316; --write:#8B5CF6; --listen:#0EA5E9; --read:#22C55E;
+  --done:#16A34A; --partial:#EAB308; --makeup:#3B82F6; --miss:#DC2626; --rest:#D1D5DB;
+  --bg:#FAFAF9; --card:#FFFFFF; --ink:#1C1917; --mute:#78716C; --line:#E7E5E4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;background:#E7E5E4;color:var(--ink)}
+.ipa{font-family:"Noto Sans","Segoe UI",sans-serif}
+.gallery{display:flex;flex-wrap:wrap;gap:32px;padding:32px;justify-content:center}
+.phone{width:390px;height:844px;background:var(--bg);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.gallery .phone{border-radius:44px;box-shadow:0 20px 50px rgba(0,0,0,.18);border:10px solid #1C1917;height:864px;width:410px}
+body.single{background:#EFECE8;width:520px;height:920px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+body.single .gallery{padding:0;gap:0;width:520px;height:920px;align-items:center;justify-content:center}
+body.single .gallery .phone{display:none}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+body.single .gallery .phone.show{display:flex}
+.status{height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:14px;font-weight:600;flex-shrink:0}
+.content{flex:1;overflow:hidden;padding:4px 20px 16px}
+.row{display:flex;align-items:center;gap:10px}
+.between{display:flex;justify-content:space-between;align-items:center}
+.h1{font-size:24px;font-weight:800;letter-spacing:-.3px}
+.h2{font-size:17px;font-weight:700}
+.sm{font-size:13px;color:var(--mute)}
+.xs{font-size:11.5px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;height:52px;border-radius:14px;font-weight:700;font-size:16px;color:#fff;border:none;width:100%}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);height:48px;font-size:14.5px}
+.tabbar{height:72px;border-top:1px solid var(--line);background:#fff;display:flex;justify-content:space-around;align-items:center;flex-shrink:0;padding-bottom:10px}
+.tab{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);gap:2px}
+.tab b{font-size:21px;font-weight:400}
+.tab.on{color:var(--ink);font-weight:700}
+.bar{height:8px;background:#F5F5F4;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px}
+.steps{display:flex;gap:4px;margin:6px 0 10px}
+.steps span{flex:1;height:5px;border-radius:9px;background:#E7E5E4}
+.tag{font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px;background:#F5F5F4;color:#57534E}
+.chip{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;white-space:nowrap}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fab{position:absolute;right:20px;bottom:90px;width:58px;height:58px;border-radius:18px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.caption{position:absolute;left:0;right:0;bottom:0;background:#1C1917;color:#fff;font-size:12px;padding:6px 12px;text-align:center}
+.label{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:#1C1917;color:#fff;font-size:11px;padding:3px 10px;border-radius:99px;display:none}
+</style>
+</head>
+<body>
+<div class="gallery">
+
+<!-- ============ 1. HÔM NAY ============ -->
+<section class="phone" id="home">
+  <div class="status"><span>20:02</span><span>📶 🔋</span></div>
+  <div class="content">
+    <div class="between">
+      <div><div class="sm">Chào buổi tối, Nam 👋</div><div class="h1">Hôm nay · Thứ 2</div></div>
+      <div class="pill" style="background:#FFF7ED;color:#C2410C;font-size:15px">🔥 12</div>
+    </div>
+    <div class="sm" style="margin-top:4px">Chặng 1 · Freshman · Buổi <b>13</b>/54</div>
+
+    <div class="card" style="padding:0;overflow:hidden;border:none;background:linear-gradient(135deg,#F97316,#FB923C);color:#fff">
+      <div style="padding:16px">
+        <span class="pill" style="background:rgba(255,255,255,.25);color:#fff">🗣️ SPEAKING · 60 phút</span>
+        <div style="font-size:21px;font-weight:800;margin-top:10px;line-height:1.25">Âm /θ/ và /ð/<br>"think" ≠ "tink"</div>
+        <div style="font-size:13px;opacity:.9;margin-top:6px">Video 10' · Shadowing · Ghi âm 5 câu</div>
+      </div>
+      <div style="background:rgba(0,0,0,.12);padding:14px 16px">
+        <div class="btn" style="background:#fff;color:#C2410C">▶ Bắt đầu buổi học</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="between"><div class="h2" style="font-size:15px">Tuần này</div><span class="xs">4/6 buổi</span></div>
+      <div class="row" style="justify-content:space-between;margin-top:10px;text-align:center">
+        <div><div class="xs">T2</div><div style="width:36px;height:36px;border-radius:10px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">✓</div></div>
+        <div><div class="xs">T3</div><div style="width:36px;height:36px;border-radius:10px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">✓</div></div>
+        <div><div class="xs">T4</div><div style="width:36px;height:36px;border-radius:10px;background:var(--makeup);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">↺</div></div>
+        <div><div class="xs">T5</div><div style="width:36px;height:36px;border-radius:10px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">✓</div></div>
+        <div><div class="xs">T6</div><div style="width:36px;height:36px;border-radius:10px;border:2px dashed var(--speak);color:var(--speak);display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:700">●</div></div>
+        <div><div class="xs">T7</div><div style="width:36px;height:36px;border-radius:10px;background:#F5F5F4;margin-top:4px"></div></div>
+        <div><div class="xs">CN</div><div style="width:36px;height:36px;border-radius:10px;background:#F5F5F4;color:#A8A29E;display:flex;align-items:center;justify-content:center;margin-top:4px">☾</div></div>
+      </div>
+    </div>
+
+    <div class="row" style="gap:12px">
+      <div class="card" style="flex:1">
+        <div style="font-size:22px">🃏</div>
+        <div class="h2" style="margin-top:4px">18 thẻ</div>
+        <div class="xs">cần ôn hôm nay · 4'</div>
+      </div>
+      <div class="card" style="flex:1">
+        <div style="font-size:22px">📝</div>
+        <div class="h2" style="margin-top:4px">3 ghi chú</div>
+        <div class="xs">đến hạn xem lại</div>
+      </div>
+    </div>
+    <div class="card row" style="background:#FEF2F2;border-color:#FECACA">
+      <div style="font-size:22px">📕</div>
+      <div><div style="font-weight:700;font-size:14px">Lỗi lặp lại: quên âm cuối "-s"</div><div class="xs">Gặp 7 lần tuần này · chạm để ôn 2'</div></div>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab on"><b>🏠</b>Hôm nay</div><div class="tab"><b>🗺️</b>Lộ trình</div><div class="tab"><b>📝</b>Ghi chú</div><div class="tab"><b>🃏</b>Ôn tập</div><div class="tab"><b>👤</b>Tôi</div>
+  </nav>
+</section>
+
+<!-- ============ 2. VIDEO + GHI CHÚ ============ -->
+<section class="phone" id="video">
+  <div class="status"><span>20:06</span><span>📶 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:22px">✕</span><span class="pill" style="background:#FFF7ED;color:#C2410C">⏱ 54:12</span></div>
+    <div class="steps">
+      <span style="background:var(--speak)"></span><span style="background:var(--speak);opacity:.5"></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="xs">Bước 2/7 · Video dạy trước</div>
+    <div style="margin-top:8px;height:208px;border-radius:16px;background:linear-gradient(135deg,#292524,#57534E);position:relative;overflow:hidden;color:#fff">
+      <div style="position:absolute;top:22px;left:20px;font-size:13px;opacity:.75">Âm /θ/ — đặt lưỡi giữa 2 hàm răng</div>
+      <div class="ipa" style="position:absolute;top:48px;left:20px;font-size:52px;font-weight:600">/θ/ <span style="font-size:26px;opacity:.7">think · three</span></div>
+      <div style="position:absolute;bottom:34px;left:16px;right:16px">
+        <div class="bar" style="background:rgba(255,255,255,.25);height:5px"><i style="width:43%;background:var(--speak)"></i></div>
+        <div style="position:absolute;left:30%;top:-4px;width:12px;height:12px;border-radius:9px;background:#FDE047" title="note"></div>
+        <div style="position:absolute;left:39%;top:-4px;width:12px;height:12px;border-radius:9px;background:#FDE047"></div>
+      </div>
+      <div class="caption">"Đừng đọc <b>think</b> thành <b>tink</b> nhé — hãy để hơi thoát qua lưỡi."</div>
+      <div style="position:absolute;bottom:42px;right:16px;font-size:11px;opacity:.8">04:18 / 10:02 · 1×</div>
+    </div>
+    <div class="xs" style="margin-top:6px">BBC Learning English + phần giảng tiếng Việt · 🟡 = chỗ bạn đã ghi chú</div>
+
+    <div class="card" style="border:2px solid #FDE047;background:#FEFCE8">
+      <div class="between"><div class="h2" style="font-size:15px">📝 Ghi chú của bài</div><span class="tag">tự lưu</span></div>
+      <div style="margin-top:10px;font-size:14px;line-height:1.5">
+        <div class="row" style="align-items:flex-start"><span class="pill" style="background:#1C1917;color:#fff;font-size:11px">▶ 03:02</span><span>Lưỡi <b>chạm nhẹ</b> răng trên, thổi hơi → /θ/ (không rung cổ)</span></div>
+        <div class="row" style="align-items:flex-start;margin-top:8px"><span class="pill" style="background:#1C1917;color:#fff;font-size:11px">▶ 03:55</span><span>/ð/ giống /θ/ nhưng <b>rung cổ</b>: this, mother</span></div>
+        <div class="row" style="align-items:flex-start;margin-top:8px"><span class="pill" style="background:#fff;border:1.5px dashed #CA8A04;color:#A16207;font-size:11px">▶ 04:18</span><span style="color:#A8A29E">Gõ ghi chú tại thời điểm này…</span></div>
+      </div>
+      <div class="row" style="margin-top:12px;gap:8px">
+        <span class="chip">🎙️ Ghi âm</span><span class="chip">📷 Chụp màn hình</span><span class="chip">🃏 Tạo thẻ</span>
+      </div>
+    </div>
+  </div>
+  <div style="padding:12px 20px 24px;border-top:1px solid var(--line);background:#fff">
+    <div class="btn" style="background:var(--speak);opacity:.45">Tiếp tục (xem thêm 3' để mở khóa)</div>
+  </div>
+</section>
+
+<!-- ============ 3. SPEAKING STUDIO ============ -->
+<section class="phone" id="speaking">
+  <div class="status"><span>20:31</span><span>📶 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:22px">✕</span><span class="pill" style="background:#FFF7ED;color:#C2410C">⏱ 29:40</span></div>
+    <div class="steps">
+      <span style="background:var(--speak)"></span><span style="background:var(--speak)"></span><span style="background:var(--speak)"></span><span style="background:var(--speak)"></span><span style="background:var(--speak);opacity:.5"></span><span></span><span></span>
+    </div>
+    <div class="xs">Bước 5/7 · Sản phẩm đầu ra · Câu 3/5</div>
+    <div class="h1" style="margin-top:10px;font-size:22px">Đọc to câu này 🎙️</div>
+    <div class="card" style="text-align:center;padding:20px">
+      <div style="font-size:22px;font-weight:700;line-height:1.5">I <span style="color:var(--done)">think</span> my <span style="color:var(--miss);text-decoration:underline wavy">brother</span> is <span style="color:var(--done)">thirty</span>.</div>
+      <div class="ipa sm" style="margin-top:6px">/aɪ θɪŋk maɪ ˈbrʌðə ɪz ˈθɜːti/</div>
+      <div class="row" style="justify-content:center;margin-top:12px;gap:8px">
+        <span class="chip">🔊 Nghe mẫu</span><span class="chip">🐢 0.75×</span><span class="chip">🎧 Bản của tôi</span>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:center;align-items:flex-end;gap:3px;height:56px;margin-top:14px">
+      <i style="width:4px;height:12px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:28px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:44px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:20px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:52px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:36px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:16px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:40px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:24px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:48px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:30px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:14px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:34px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:22px;background:var(--speak);border-radius:4px"></i><i style="width:4px;height:10px;background:var(--speak);border-radius:4px"></i>
+    </div>
+    <div class="card">
+      <div class="between"><div class="h2" style="font-size:15px">Kết quả phát âm</div><div style="font-size:22px;font-weight:800;color:var(--done)">78<span class="sm">/100</span></div></div>
+      <div style="margin-top:10px;font-size:13.5px;line-height:1.55">
+        ✅ <b>think, thirty</b>: /θ/ chuẩn — tốt lắm!<br>
+        ⚠️ <b>brother</b>: bạn đọc /d/ → cần <span class="ipa">/ð/</span> (rung cổ, lưỡi giữa răng)<br>
+        ⚠️ Thiếu nối âm "<i>is_thirty</i>"
+      </div>
+      <div class="row" style="margin-top:10px;gap:8px"><span class="chip">📝 Lưu vào ghi chú</span><span class="chip">📕 Sổ lỗi</span></div>
+    </div>
+  </div>
+  <div style="padding:14px 20px 26px;background:#fff;border-top:1px solid var(--line);display:flex;gap:12px;align-items:center">
+    <div class="btn ghost" style="width:120px">↻ Thử lại</div>
+    <div class="btn" style="background:var(--speak)">Câu tiếp theo →</div>
+  </div>
+</section>
+
+<!-- ============ 4. WRITING LAB ============ -->
+<section class="phone" id="writing">
+  <div class="status"><span>20:44</span><span>📶 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:22px">✕</span><span class="pill" style="background:#F5F3FF;color:#6D28D9">⏱ 16:05</span></div>
+    <div class="steps">
+      <span style="background:var(--write)"></span><span style="background:var(--write)"></span><span style="background:var(--write)"></span><span style="background:var(--write)"></span><span style="background:var(--write)"></span><span style="background:var(--write);opacity:.5"></span><span></span>
+    </div>
+    <div class="xs">Bước 6/7 · Chữa lỗi · Đoạn "About my family" · 86 từ</div>
+    <div class="card" style="font-size:14.5px;line-height:1.75">
+      My family have four people. My father <span style="background:#FEE2E2;border-bottom:2px solid var(--miss)">work</span> in a bank. My mother <span style="background:#FEE2E2;border-bottom:2px solid var(--miss)">is teacher</span>. I <span style="background:#FEF3C7;border-bottom:2px solid var(--partial)">very like</span> my sister because she is kind…
+    </div>
+    <div class="card">
+      <div class="between"><div class="h2" style="font-size:15px">Band ước tính</div><span class="pill" style="background:#F5F3FF;color:#6D28D9;font-size:15px">3.0</span></div>
+      <div class="row" style="margin-top:8px;gap:6px;flex-wrap:wrap"><span class="tag">TR 3</span><span class="tag">CC 3</span><span class="tag">LR 3</span><span class="tag">GRA 2.5</span></div>
+      <div class="xs" style="margin-top:4px">*Ước tính theo band descriptors công khai, không phải điểm thi chính thức</div>
+    </div>
+    <div class="h2" style="font-size:15px;margin-top:14px">3 lỗi quan trọng nhất</div>
+    <div class="card" style="margin-top:8px;padding:12px">
+      <div style="font-size:13.5px"><b>1. Ngôi 3 số ít</b> · <s style="color:var(--miss)">father work</s> → <b style="color:var(--done)">father works</b></div>
+      <div style="font-size:13.5px;margin-top:6px"><b>2. Thiếu mạo từ</b> · <s style="color:var(--miss)">is teacher</s> → <b style="color:var(--done)">is a teacher</b></div>
+      <div style="font-size:13.5px;margin-top:6px"><b>3. Dịch từ tiếng Việt</b> · <s style="color:var(--miss)">very like</s> → <b style="color:var(--done)">really like</b></div>
+    </div>
+    <div class="card row" style="background:#F0FDF4;border-color:#BBF7D0;font-size:13px">👏 Câu "because she is kind" dùng liên từ rất đúng!</div>
+  </div>
+  <div style="padding:14px 20px 26px;background:#fff;border-top:1px solid var(--line)">
+    <div class="btn" style="background:var(--write)">✍️ Viết lại bản sửa (bắt buộc 1 lần)</div>
+  </div>
+</section>
+
+<!-- ============ 5. SỔ GHI CHÚ ============ -->
+<section class="phone" id="notes">
+  <div class="status"><span>21:15</span><span>📶 🔋</span></div>
+  <div class="content">
+    <div class="between"><div class="h1">Sổ ghi chú</div><span style="font-size:20px">⋯</span></div>
+    <div class="row" style="margin-top:12px;height:44px;border-radius:12px;background:#fff;border:1.5px solid var(--line);padding:0 14px;color:var(--mute);font-size:14px">🔍 Tìm "th", "a/an", "Part 1"…</div>
+    <div class="row" style="margin-top:12px;gap:8px;overflow:hidden">
+      <span class="chip on">Tất cả 64</span><span class="chip" style="color:var(--speak)">🗣️ 22</span><span class="chip" style="color:var(--write)">✍️ 21</span><span class="chip" style="color:var(--listen)">🎧 11</span><span class="chip" style="color:var(--read)">📖 10</span>
+    </div>
+    <div class="card" style="background:#FEFCE8;border-color:#FDE68A">
+      <div class="between"><div style="font-weight:700;font-size:14px">⏰ 3 ghi chú cần xem lại hôm nay</div><span style="font-weight:700;color:#A16207;font-size:13px">Ôn 5' →</span></div>
+      <div class="xs" style="margin-top:2px">Lịch ôn: sau 1 · 3 · 7 · 14 · 30 ngày</div>
+    </div>
+
+    <div class="xs" style="margin-top:14px;font-weight:600">TUẦN NÀY</div>
+    <div class="card" style="border-left:5px solid var(--speak)">
+      <div class="between"><div style="font-weight:700">Âm /θ/ và /ð/</div><span class="xs">Hôm nay</span></div>
+      <div class="sm" style="margin-top:4px">Lưỡi chạm nhẹ răng trên, thổi hơi… /ð/ thì rung cổ: this, mother</div>
+      <div class="row" style="margin-top:8px;gap:6px"><span class="tag">Buổi 13</span><span class="tag">phát âm</span><span class="tag">▶ 2 mốc video</span><span class="tag">🎙️ 1</span></div>
+    </div>
+    <div class="card" style="border-left:5px solid var(--write)">
+      <div class="between"><div style="font-weight:700">Ngôi 3 số ít: thêm -s/-es</div><span class="xs">T7</span></div>
+      <div class="sm" style="margin-top:4px">He/She/It + V-s. father <b>works</b>, mother <b>watches</b>…</div>
+      <div class="row" style="margin-top:8px;gap:6px"><span class="tag">Buổi 12</span><span class="tag">ngữ pháp</span><span class="tag" style="background:#FEE2E2;color:#B91C1C">từ Sổ lỗi</span></div>
+    </div>
+    <div class="card" style="border-left:5px solid var(--read)">
+      <div class="between"><div style="font-weight:700">15 từ: Family & Home</div><span class="xs">T5</span></div>
+      <div class="sm" style="margin-top:4px">relative, cousin, neighbour, upstairs… → 15 thẻ SRS</div>
+      <div class="row" style="margin-top:8px;gap:6px"><span class="tag">Buổi 10</span><span class="tag">từ vựng</span><span class="tag">🃏 15 thẻ</span></div>
+    </div>
+    <div class="card" style="border-left:5px solid var(--listen)">
+      <div class="between"><div style="font-weight:700">Nghe số: 13 vs 30</div><span class="xs">T4</span></div>
+      <div class="sm" style="margin-top:4px">thir<b>TEEN</b> nhấn cuối · <b>THIR</b>ty nhấn đầu</div>
+    </div>
+  </div>
+  <div class="fab">＋</div>
+  <nav class="tabbar">
+    <div class="tab"><b>🏠</b>Hôm nay</div><div class="tab"><b>🗺️</b>Lộ trình</div><div class="tab on"><b>📝</b>Ghi chú</div><div class="tab"><b>🃏</b>Ôn tập</div><div class="tab"><b>👤</b>Tôi</div>
+  </nav>
+</section>
+
+<!-- ============ 6. CHI TIẾT GHI CHÚ (CORNELL) ============ -->
+<section class="phone" id="note-detail">
+  <div class="status"><span>21:16</span><span>📶 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:22px">←</span><div class="row" style="gap:16px;font-size:19px"><span>📤</span><span>✏️</span></div></div>
+    <span class="pill" style="background:#FFF7ED;color:#C2410C;margin-top:10px">🗣️ Speaking · Chặng 1 · Buổi 13</span>
+    <div class="h1" style="margin-top:8px">Âm /θ/ và /ð/</div>
+    <div class="xs">Thứ 2, 11/01/2027 · Xem lại lần 1/5 · lần tới: 14/01</div>
+
+    <div class="card" style="padding:0;overflow:hidden">
+      <div style="display:flex">
+        <div style="width:118px;background:#FFF7ED;padding:12px;font-size:12.5px;font-weight:600;color:#9A3412;line-height:1.5;border-right:1px solid #FED7AA">❓ Câu hỏi gợi nhớ<br><br>/θ/ khác /t/ ở đâu?<br><br>Khi nào rung cổ?</div>
+        <div style="flex:1;padding:12px;font-size:13.5px;line-height:1.6">
+          <b>Ý chính</b><br>
+          • Lưỡi giữa 2 hàm răng, thổi hơi → <span class="ipa">/θ/</span> <span class="pill" style="background:#1C1917;color:#fff;font-size:10.5px;padding:2px 7px">▶ 03:02</span><br>
+          • <span class="ipa">/ð/</span> = <span class="ipa">/θ/</span> + rung cổ <span class="pill" style="background:#1C1917;color:#fff;font-size:10.5px;padding:2px 7px">▶ 03:55</span><br>
+          <b>Ví dụ</b><br>
+          think, three, bath · this, mother<br>
+          <b>Lỗi của tôi</b><br>
+          <s style="color:var(--miss)">bro-der</s> → <b>brother</b> <span class="ipa">/ˈbrʌðə/</span>
+        </div>
+      </div>
+      <div style="padding:12px;border-top:1px solid var(--line);background:#FAFAF9;font-size:13.5px"><b>✍️ Tóm tắt 1 câu (tự viết):</b> Muốn nói "th" thì phải thè lưỡi, có rung cổ là /ð/, không rung là /θ/.</div>
+    </div>
+
+    <div class="card row" style="gap:12px">
+      <div style="width:42px;height:42px;border-radius:12px;background:var(--speak);color:#fff;display:flex;align-items:center;justify-content:center">▶</div>
+      <div style="flex:1"><div style="font-weight:600;font-size:14px">Ghi âm của tôi · 0:14</div><div class="xs">"I think my brother is thirty" · 78 điểm</div></div>
+    </div>
+    <div class="row" style="gap:8px;margin-top:12px;flex-wrap:wrap">
+      <span class="tag">#phát-âm</span><span class="tag">#lỗi-người-việt</span><span class="tag">🔗 Buổi 1 /iː/-/ɪ/</span>
+    </div>
+  </div>
+  <div style="padding:14px 20px 26px;background:#fff;border-top:1px solid var(--line);display:flex;gap:10px">
+    <div class="btn ghost">🃏 Tạo 3 thẻ ôn</div>
+    <div class="btn" style="background:var(--ink)">🙈 Tự kiểm tra</div>
+  </div>
+</section>
+
+<!-- ============ 7. ÔN THẺ SRS ============ -->
+<section class="phone" id="srs">
+  <div class="status"><span>07:45</span><span>📶 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:22px">✕</span><span class="sm"><b>7</b> / 18 thẻ</span></div>
+    <div class="bar" style="margin-top:10px"><i style="width:39%;background:var(--ink)"></i></div>
+    <div class="row" style="justify-content:center;gap:8px;margin-top:14px"><span class="chip on">Nghe → Nói</span><span class="chip">Việt → Anh</span><span class="chip">Điền từ</span></div>
+
+    <div class="card" style="margin-top:18px;height:420px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.06)">
+      <span class="pill" style="background:#F0FDF4;color:#15803D">📖 Từ vựng · Family</span>
+      <div class="sm" style="margin-top:22px">Nói to bằng tiếng Anh:</div>
+      <div style="font-size:26px;font-weight:800;margin-top:8px">"họ hàng"</div>
+      <div style="width:70%;border-top:1.5px dashed var(--line);margin:22px 0"></div>
+      <div style="font-size:30px;font-weight:800">relative</div>
+      <div class="ipa" style="font-size:17px;color:var(--mute);margin-top:4px">/ˈrelətɪv/ 🔊</div>
+      <div class="sm" style="margin-top:12px;font-style:italic">"All my <b>relatives</b> come to my house at Tết."</div>
+      <div class="xs" style="margin-top:14px">📝 Từ ghi chú Buổi 10 · lần ôn thứ 3</div>
+    </div>
+    <div class="sm" style="text-align:center;margin-top:14px">Bạn nhớ được thế nào?</div>
+  </div>
+  <div style="padding:10px 16px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px">
+    <div class="btn" style="background:var(--miss);font-size:13px;flex-direction:column;gap:0;height:58px">Quên<span style="font-size:10.5px;font-weight:500;opacity:.85">1 phút</span></div>
+    <div class="btn" style="background:#EA580C;font-size:13px;flex-direction:column;gap:0;height:58px">Khó<span style="font-size:10.5px;font-weight:500;opacity:.85">1 ngày</span></div>
+    <div class="btn" style="background:var(--done);font-size:13px;flex-direction:column;gap:0;height:58px">Nhớ<span style="font-size:10.5px;font-weight:500;opacity:.85">4 ngày</span></div>
+    <div class="btn" style="background:var(--makeup);font-size:13px;flex-direction:column;gap:0;height:58px">Dễ<span style="font-size:10.5px;font-weight:500;opacity:.85">9 ngày</span></div>
+  </div>
+</section>
+
+<!-- ============ 8. ĐIỂM DANH + NHẮC LỠ NGÀY ============ -->
+<section class="phone" id="calendar">
+  <div class="status"><span>07:30</span><span>📶 🔋</span></div>
+  <div style="margin:0 12px;background:rgba(255,255,255,.96);border-radius:20px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.15);border:1px solid var(--line)">
+    <div class="row xs" style="gap:6px"><span style="width:18px;height:18px;border-radius:5px;background:var(--speak);display:inline-block"></span><b style="color:var(--ink)">IELTS Daily 60</b> · bây giờ</div>
+    <div style="font-weight:700;font-size:14px;margin-top:4px">Hôm qua bạn đã lỡ buổi Writing 😌</div>
+    <div class="sm" style="font-size:13px">Làm <b>buổi bù 20'</b> trước 23:59 hôm nay để giữ chuỗi 🔥 12 ngày nhé!</div>
+  </div>
+  <div class="content" style="padding-top:12px">
+    <div class="between"><div class="h1">Điểm danh</div><span class="pill" style="background:#FFF7ED;color:#C2410C">🔥 12 · Kỷ lục 15</span></div>
+    <div class="card">
+      <div class="between"><span style="font-size:18px">‹</span><b>Tháng 1 / 2027</b><span style="font-size:18px">›</span></div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px;text-align:center" class="xs">
+        <b>T2</b><b>T3</b><b>T4</b><b>T5</b><b>T6</b><b>T7</b><b>CN</b>
+      </div>
+      <div id="cal" style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:6px"></div>
+      <div class="row" style="flex-wrap:wrap;gap:10px;margin-top:12px" >
+        <span class="xs"><i class="sw" style="background:var(--done)"></i>Hoàn thành</span><span class="xs"><i class="sw" style="background:var(--partial)"></i>Một phần</span><span class="xs"><i class="sw" style="background:var(--makeup)"></i>Học bù</span><span class="xs"><i class="sw" style="background:var(--miss)"></i>Lỡ</span><span class="xs"><i class="sw" style="background:#E7E5E4"></i>Nghỉ</span>
+      </div>
+    </div>
+    <div class="card" style="border:2px solid var(--makeup);background:#EFF6FF">
+      <div class="between"><div style="font-weight:700">↺ Buổi bù 20' · Writing</div><span class="pill" style="background:var(--makeup);color:#fff">còn 16:29</span></div>
+      <div class="sm" style="margin-top:4px">Video tóm tắt 5' + viết lại 5 câu "Ngôi 3 số ít"</div>
+      <div class="btn" style="background:var(--makeup);margin-top:12px;height:46px;font-size:15px">Học bù ngay</div>
+    </div>
+    <div class="card between"><div><div style="font-weight:600;font-size:14px">⏰ Nhắc học lúc</div><div class="xs">Lần 2: 21:30 · Không nhắc Chủ nhật</div></div><b style="font-size:18px">20:00</b></div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab on"><b>🏠</b>Hôm nay</div><div class="tab"><b>🗺️</b>Lộ trình</div><div class="tab"><b>📝</b>Ghi chú</div><div class="tab"><b>🃏</b>Ôn tập</div><div class="tab"><b>👤</b>Tôi</div>
+  </nav>
+</section>
+
+</div>
+<script>
+// Calendar: Jan 2027 starts on Friday
+(function(){
+  const cal=document.getElementById('cal');
+  const colors={d:'#16A34A',p:'#EAB308',m:'#3B82F6',x:'#DC2626',r:'#E7E5E4',f:'#FFFFFF'};
+  const status={1:'d',2:'d',3:'r',4:'d',5:'d',6:'m',7:'d',8:'d',9:'p',10:'r',11:'d',12:'x'};
+  for(let i=0;i<4;i++){cal.appendChild(document.createElement('div'));}
+  for(let d=1;d<=31;d++){
+    const el=document.createElement('div');
+    const s=status[d]||'f';
+    const dow=(4+d-1)%7; // 0=Mon
+    const st = d>12 ? (dow===6?'r':'f') : s;
+    el.textContent=d;
+    el.style.cssText='height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:600;';
+    el.style.background=colors[st];
+    el.style.color=(st==='r'||st==='f')?'#78716C':'#fff';
+    if(st==='f') el.style.border='1px solid #E7E5E4';
+    if(d===13){el.style.border='2px solid #1C1917';el.style.color='#1C1917';}
+    cal.appendChild(el);
+  }
+})();
+// Single-screen mode for screenshots: mockups.html?s=home
+const s=new URLSearchParams(location.search).get('s');
+if(s){document.body.classList.add('single');const el=document.getElementById(s);if(el)el.classList.add('show');}
+</script>
+</body>
+</html>

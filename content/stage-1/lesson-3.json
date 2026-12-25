@@ -1,0 +1,235 @@
+{
+  "id": "stage-1-lesson-3",
+  "stage": 1,
+  "orderNo": 3,
+  "weekdaySlot": 3,
+  "skill": "listening",
+  "title": "Nghe chép chính tả: Số đếm 13 vs 30, số điện thoại & đánh vần tên",
+  "subtitle": "Luyện tai bắt trọng âm -TEEN vs -TY và chữ cái dễ nhầm (G/J, A/E/I)",
+  "cefr": "A1",
+  "instructionLang": "100% tiếng Việt",
+  "estimatedMinutes": 60,
+  "stepDurations": {
+    "warmup": 3,
+    "video": 10,
+    "quiz": 2,
+    "guided": 20,
+    "output": 17,
+    "feedback": 6,
+    "exit": 2
+  },
+  "objectives": [
+    "Phân biệt chính xác cặp số 13–19 (-TEEN nhấn âm cuối kéo dài) và 30–90 (-TY nhấn âm đầu đọc ngắn).",
+    "Nghe không nhầm các cặp chữ cái đánh vần tên: A /eɪ/ – E /iː/ – I /aɪ/, G /dʒiː/ – J /dʒeɪ/.",
+    "Hoàn thành 5 câu nghe chép chính tả (dictation) tốc độ A1 đạt độ chính xác ≥ 80%."
+  ],
+  "video": {
+    "sourceType": "inhouse",
+    "url": "https://dailydictation.com/exercises/short-stories",
+    "channel": "IELTS Daily 60 Studio (kết hợp phương pháp DailyDictation A1)",
+    "tier": 2,
+    "durationSec": 560,
+    "cefr": "A1",
+    "captionsLang": ["vi", "en"],
+    "approvedAt": "2026-12-25T22:00:00+07:00",
+    "checkpoints": [
+      {
+        "id": "cp-3-1",
+        "timestampSec": 200,
+        "questionVi": "Khi người bản xứ nhấn mạnh và kéo dài âm đầu 'THIR-ty', con số đó là bao nhiêu?",
+        "options": ["13 (thirteen)", "30 (thirty)", "33 (thirty-three)"],
+        "correctIndex": 1,
+        "explanationVi": "Các số tròn chục (30, 40, 50...) luôn nhấn trọng âm vào âm ĐẦU (THIR-ty), còn 13–19 nhấn kéo dài vào đuôi -TEEN (thir-TEEN)."
+      },
+      {
+        "id": "cp-3-2",
+        "timestampSec": 410,
+        "questionVi": "Trong tiếng Anh-Anh, khi đọc số điện thoại có hai số 8 đứng cạnh nhau ('88'), người ta thường đọc thế nào?",
+        "options": ["double eight", "two eights", "eighty-eight"],
+        "correctIndex": 0,
+        "explanationVi": "Trong số điện thoại/mã phòng, hai chữ số giống nhau đi liền được đọc là 'double + số' (vd: double eight, double oh = 00)."
+      }
+    ],
+    "segments": [
+      {
+        "startSec": 0,
+        "endSec": 35,
+        "partLabel": "0:00–0:35 · Mục tiêu",
+        "visualHeadline": "Xây đôi tai nhạy cho Listening từ Band 2.5: Bắt chắc Số & Đánh vần",
+        "subtitleEn": "Catching numbers and spelling accurately gives you easy points early on.",
+        "subtitleVi": "Nghe đúng số đếm và chữ cái đánh vần là nền tảng dễ ăn điểm nhất để kéo Listening 2.5 đi lên."
+      },
+      {
+        "startSec": 35,
+        "endSec": 220,
+        "partLabel": "0:35–3:40 · Ý chính 1: -TEEN vs -TY",
+        "visualHeadline": "Ý 1/3: Nghe TRỌNG ÂM chứ đừng chỉ chờ âm /n/ cuối!",
+        "ipaHighlight": "thirTEEN /ˌθɜːˈtiːn/ ≠ THIRty /ˈθɜːti/",
+        "subtitleEn": "The bus number is fourteen, and the ticket costs forty pence.",
+        "subtitleVi": "Trong câu nói nhanh âm /n/ rất nhẹ — hãy nghe xem âm cao và dài rơi vào đuôi (-TEEN) hay rơi vào đầu (THIR-ty)."
+      },
+      {
+        "startSec": 220,
+        "endSec": 400,
+        "partLabel": "3:40–6:40 · Ý chính 2 & 3: Chữ cái dễ nhầm & Số 'oh / double'",
+        "visualHeadline": "Ý 2–3: E=/iː/ · I=/aɪ/ · G=/dʒiː/ · J=/dʒeɪ/ · 0='oh'",
+        "ipaHighlight": "0 = oh / zero · 77 = double seven",
+        "subtitleEn": "My name is Jane, J-A-N-E, and my room is three-oh-five.",
+        "subtitleVi": "Đừng nhầm chữ E tiếng Anh (đọc là /iː/) với chữ I (đọc là /aɪ/). Số 0 trong số phòng/điện thoại thường đọc là 'oh'."
+      },
+      {
+        "startSec": 400,
+        "endSec": 560,
+        "partLabel": "6:40–9:20 · Quy trình chép chính tả 3 lượt",
+        "visualHeadline": "Cách học Dictation: Lượt 1 nghe ý → Lượt 2 gõ từng chữ → Lượt 3 đọc to theo",
+        "subtitleEn": "Listen, type what you hear, check the red words, and shadow aloud.",
+        "subtitleVi": "Sau khi gõ xong và đối chiếu từ sai, luôn đọc to lại 2 lần để tai và miệng cùng nhớ."
+      }
+    ]
+  },
+  "primaryResource": {
+    "title": "DailyDictation — Short Stories & Everyday Conversations (A1–A2)",
+    "url": "https://dailydictation.com",
+    "publisher": "DailyDictation",
+    "tier": 2,
+    "skill": "listening",
+    "cefr": "A1",
+    "stage": 1,
+    "retrievedAt": "2026-12-25T22:00:00+07:00",
+    "licenseNote": "Phương pháp và nguồn luyện thêm miễn phí từ DailyDictation; câu luyện trong app tự biên soạn."
+  },
+  "quiz": [
+    {
+      "id": "q3-1",
+      "questionVi": "Chữ cái tiếng Anh nào được phát âm là /dʒeɪ/?",
+      "options": ["Chữ G", "Chữ J", "Chữ Y"],
+      "correctIndex": 1,
+      "explanationVi": "J đọc là /dʒeɪ/ (vần với day), còn G đọc là /dʒiː/ (vần với see)."
+    },
+    {
+      "id": "q3-2",
+      "questionVi": "Cụm 'zero nine double four' tương ứng với dãy số nào?",
+      "options": ["0924", "0944", "0942"],
+      "correctIndex": 1,
+      "explanationVi": "'double four' là hai số 4 đi liền nhau → 0944."
+    },
+    {
+      "id": "q3-3",
+      "questionVi": "Từ 'fifteen' (15) có trọng âm chính rơi vào đâu?",
+      "options": ["Âm thứ hai (-TEEN)", "Âm thứ nhất (FIF-)", "Không có trọng âm"],
+      "correctIndex": 0,
+      "explanationVi": "15 đọc là fif-TEEN /ˌfɪfˈtiːn/, nhấn rõ âm thứ hai."
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "gp3-1",
+      "promptVi": "Nếu nghe phiên âm /ˈfɔːti/ (trọng âm rơi mạnh ở âm đầu, không có /n/ cuối), đó là số mấy?",
+      "options": ["40", "14", "4"],
+      "correctOption": "40",
+      "hintVi": "/ˈfɔːti/ nhấn đầu là 40 (forty — lưu ý viết là forty không có chữ u!).",
+      "errorCategory": "spelling"
+    },
+    {
+      "id": "gp3-2",
+      "promptVi": "Chính tả đúng của số 40 trong tiếng Anh là gì?",
+      "options": ["forty", "fourty", "forteen"],
+      "correctOption": "forty",
+      "hintVi": "4 là four, 14 là fourteen, nhưng 40 viết là FORTY (bỏ chữ u).",
+      "errorCategory": "spelling"
+    },
+    {
+      "id": "gp3-3",
+      "promptVi": "Khi nghe đánh vần '/dʒiː/ - /iː/ - /ɑː(r)/ - /aɪ/', người nói đang đánh vần chữ gì?",
+      "options": ["GERI", "JERI", "GARI"],
+      "correctOption": "GERI",
+      "hintVi": "/dʒiː/=G, /iː/=E, /ɑː/=R, /aɪ/=I → GERI.",
+      "errorCategory": "spelling"
+    }
+  ],
+  "outputTask": {
+    "type": "listening_dictation",
+    "instructionsVi": "Bấm Phát từng câu (có tốc độ 1× và 0.75×), gõ chính xác từng từ bạn nghe được vào ô bên phải để hệ thống đối chiếu từng chữ.",
+    "dictationSentences": [
+      {
+        "id": "dic3-1",
+        "audioTextEn": "My bus number is fourteen.",
+        "ipaHint": "/maɪ bʌs ˈnʌmbə ɪz ˌfɔːˈtiːn/",
+        "meaningVi": "Số xe buýt của tôi là số 14.",
+        "trapNoteVi": "Chú ý đuôi -teen kéo dài và chính tả 'fourteen'.",
+        "trapCategory": "spelling"
+      },
+      {
+        "id": "dic3-2",
+        "audioTextEn": "She lives at thirty Green Street.",
+        "ipaHint": "/ʃiː lɪvz æt ˈθɜːti ɡriːn striːt/",
+        "meaningVi": "Cô ấy sống ở số 30 đường Green.",
+        "trapNoteVi": "Chú ý âm nối 'lives_at' (đừng bỏ quên chữ -s của lives!) và số thirty (30).",
+        "trapCategory": "linking"
+      },
+      {
+        "id": "dic3-3",
+        "audioTextEn": "His room is two oh eight.",
+        "ipaHint": "/hɪz ruːm ɪz tuː əʊ eɪt/",
+        "meaningVi": "Phòng của anh ấy là phòng 208.",
+        "trapNoteVi": "Viết bằng chữ 'two oh eight' hoặc kiểm tra cách đọc số 0 là 'oh'.",
+        "trapCategory": "vocab"
+      },
+      {
+        "id": "dic3-4",
+        "audioTextEn": "Please call zero nine double five.",
+        "ipaHint": "/pliːz kɔːl ˈzɪərəʊ naɪn ˈdʌbəl faɪv/",
+        "meaningVi": "Vui lòng gọi số 0955.",
+        "trapNoteVi": "'double five' nghĩa là hai số 5.",
+        "trapCategory": "spelling"
+      },
+      {
+        "id": "dic3-5",
+        "audioTextEn": "The class starts at seven fifteen.",
+        "ipaHint": "/ðə klɑːs stɑːts æt ˈsevən ˌfɪfˈtiːn/",
+        "meaningVi": "Lớp học bắt đầu lúc 7 giờ 15.",
+        "trapNoteVi": "Đừng quên âm -s trong 'starts' khi nối với 'at' (starts_at).",
+        "trapCategory": "linking"
+      }
+    ]
+  },
+  "defaultCornellCueQuestions": [
+    "Nghe dấu hiệu nào rõ nhất để không nhầm 14 với 40?",
+    "Vì sao hay viết thiếu -s trong cụm 'starts at' khi nghe chép?"
+  ],
+  "srsSeedCards": [
+    {
+      "cardType": "vocab",
+      "frontVi": "Số 40 (chú ý chính tả không có chữ u!)",
+      "backEn": "forty",
+      "ipa": "/ˈfɔːti/",
+      "exampleEn": "My father is forty years old.",
+      "videoTimestampSec": 175
+    },
+    {
+      "cardType": "pronunciation",
+      "frontVi": "Số 13 (nhấn kéo dài âm cuối)",
+      "backEn": "thirteen",
+      "ipa": "/ˌθɜːˈtiːn/",
+      "exampleEn": "There are thirteen students here.",
+      "videoTimestampSec": 140
+    }
+  ],
+  "makeupSession": {
+    "durationMinutes": 20,
+    "summaryPointsVi": [
+      "13–19 nhấn âm cuối kéo dài (-TEEN); 30–90 nhấn âm đầu gọn (THIR-ty, FOR-ty).",
+      "Số 40 viết là 'forty' (không có u).",
+      "Chữ E đọc là /iː/, chữ I đọc là /aɪ/, G=/dʒiː/, J=/dʒeɪ/."
+    ],
+    "quickPrompts": [
+      {
+        "id": "mk3-1",
+        "questionVi": "Sửa lỗi chính tả số 40 trong câu: 'My uncle is fourty years old.'",
+        "wrongExample": "My uncle is fourty years old.",
+        "correctAnswer": "My uncle is forty years old.",
+        "ruleVi": "Số 40 bỏ chữ 'u' → forty."
+      }
+    ]
+  }
+}

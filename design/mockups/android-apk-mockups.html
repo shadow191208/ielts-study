@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Daily 60 — Lightweight Android Companion (.APK) Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --speak:#F97316; --write:#8B5CF6; --listen:#0EA5E9; --read:#22C55E;
+  --done:#16A34A; --partial:#EAB308; --makeup:#3B82F6; --miss:#DC2626;
+  --bg:#FAFAF9; --card:#FFFFFF; --ink:#1C1917; --mute:#78716C; --line:#E7E5E4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;background:#E7E5E4;color:var(--ink)}
+.ipa{font-family:"Noto Sans","Segoe UI",sans-serif}
+.gallery{display:flex;flex-wrap:wrap;gap:30px;padding:32px;justify-content:center;max-width:1420px;margin:0 auto}
+.phone{
+  width:410px;height:864px;background:var(--bg);position:relative;overflow:hidden;
+  display:flex;flex-direction:column;border-radius:44px;border:10px solid #1C1917;
+  box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+body.single{background:#EFECE8;width:520px;height:920px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+body.single .gallery{padding:0;gap:0;width:520px;height:920px;align-items:center;justify-content:center}
+body.single .gallery .phone{display:none}
+body.single .gallery .phone.show{display:flex}
+
+.status{height:42px;display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:13px;font-weight:700;flex-shrink:0}
+.content{flex:1;overflow:hidden;padding:4px 20px 14px}
+.row{display:flex;align-items:center;gap:10px}
+.between{display:flex;justify-content:space-between;align-items:center}
+.h1{font-size:23px;font-weight:800;letter-spacing:-.3px}
+.h2{font-size:16px;font-weight:700}
+.sm{font-size:13px;color:var(--mute)}
+.xs{font-size:11.5px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:11px}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;height:50px;border-radius:14px;font-weight:700;font-size:15px;color:#fff;border:none;width:100%}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);height:46px;font-size:14px}
+.tabbar{height:70px;border-top:1px solid var(--line);background:#fff;display:flex;justify-content:space-around;align-items:center;flex-shrink:0;padding-bottom:8px}
+.tab{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);gap:2px}
+.tab b{font-size:20px;font-weight:400}
+.tab.on{color:var(--ink);font-weight:800}
+.bar{height:8px;background:#F5F5F4;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px}
+.tag{font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px;background:#F5F5F4;color:#57534E}
+.chip{font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;border:1.5px solid var(--line);background:#fff;white-space:nowrap}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<div class="gallery">
+
+<!-- ============ APK 1. TRỢ LÝ HÔM NAY & ĐỒNG BỘ PC ============ -->
+<section class="phone" id="apk-home">
+  <div class="status"><span>19:55 · Android</span><span>APK · 📶 🔋</span></div>
+  <div class="content">
+    <div class="between">
+      <div><div class="xs">Trợ lý di động gọn nhẹ · Đồng bộ PC</div><div class="h1">Chào Nam 👋</div></div>
+      <div class="pill" style="background:#FFF7ED;color:#C2410C;font-size:14.5px">🔥 12</div>
+    </div>
+
+    <!-- PC Main Session Status Banner -->
+    <div class="card" style="background:#1C1917;color:#fff;border:none">
+      <div class="between">
+        <span class="pill" style="background:rgba(249,115,22,.25);color:#FDBA74">💻 HỌC CHÍNH TRÊN WINDOWS · 20:00</span>
+        <span class="xs" style="color:#4ADE80;font-weight:700">● Đã đồng bộ</span>
+      </div>
+      <div style="font-size:17px;font-weight:800;margin-top:8px">Buổi 13/54 · Speaking: Âm /θ/ & /ð/</div>
+      <div style="font-size:12px;color:#D6D3D1;margin-top:4px">Còn 5 phút nữa tới giờ học 60' trên Web Windows. Mở máy tính để xem video 10' & gõ ghi chú Cornell nhé!</div>
+      <div class="row" style="margin-top:11px;gap:8px">
+        <div class="btn" style="background:var(--speak);height:42px;font-size:13.5px">🎙️ Mở chế độ Mic cho PC</div>
+      </div>
+    </div>
+
+    <!-- Weekly Check-in Strip -->
+    <div class="card">
+      <div class="between"><div class="h2" style="font-size:14.5px">Điểm danh tuần này</div><span class="xs">4/6 buổi · CN nghỉ</span></div>
+      <div class="row" style="justify-content:space-between;margin-top:10px;text-align:center">
+        <div><div class="xs">T2</div><div style="width:35px;height:35px;border-radius:10px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">✓</div></div>
+        <div><div class="xs">T3</div><div style="width:35px;height:35px;border-radius:10px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">✓</div></div>
+        <div><div class="xs">T4</div><div style="width:35px;height:35px;border-radius:10px;background:var(--makeup);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">↺</div></div>
+        <div><div class="xs">T5</div><div style="width:35px;height:35px;border-radius:10px;background:var(--done);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:4px">✓</div></div>
+        <div><div class="xs">T6</div><div style="width:35px;height:35px;border-radius:10px;border:2px dashed var(--speak);color:var(--speak);display:flex;align-items:center;justify-content:center;margin-top:4px;font-weight:700">●</div></div>
+        <div><div class="xs">T7</div><div style="width:35px;height:35px;border-radius:10px;background:#F5F5F4;margin-top:4px"></div></div>
+        <div><div class="xs">CN</div><div style="width:35px;height:35px;border-radius:10px;background:#F5F5F4;color:#A8A29E;display:flex;align-items:center;justify-content:center;margin-top:4px">☾</div></div>
+      </div>
+    </div>
+
+    <!-- Quick Mobile Actions (Offline-capable) -->
+    <div class="xs" style="margin-top:12px;font-weight:700">ÔN NHANH MỌI LÚC TRÊN ĐIỆN THOẠI</div>
+    <div class="row" style="gap:10px">
+      <div class="card" style="flex:1;margin-top:8px;border-color:#BBF7D0;background:#F0FDF4">
+        <div class="between"><span style="font-size:20px">🃏</span><span class="tag" style="background:#DCFCE7;color:#15803D">Offline</span></div>
+        <div class="h2" style="margin-top:6px">18 thẻ SRS</div>
+        <div class="xs">Ôn nói to · ~4 phút</div>
+      </div>
+      <div class="card" style="flex:1;margin-top:8px;border-color:#FDE68A;background:#FEFCE8">
+        <div class="between"><span style="font-size:20px">📝</span><span class="tag" style="background:#FEF08A;color:#854D0E">Ngày 3</span></div>
+        <div class="h2" style="margin-top:6px">3 ghi chú</div>
+        <div class="xs">Đến hạn Tự kiểm tra</div>
+      </div>
+    </div>
+
+    <div class="card row" style="background:#FEF2F2;border-color:#FECACA">
+      <div style="font-size:22px">📕</div>
+      <div><div style="font-weight:700;font-size:13.5px">Lỗi hay mắc: quên âm cuối "-s"</div><div class="xs">Chạm để luyện phát âm nhanh 5 từ trong 1 phút</div></div>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab on"><b>📅</b>Điểm danh</div><div class="tab"><b>🎙️</b>Thu âm</div><div class="tab"><b>🃏</b>Ôn thẻ</div><div class="tab"><b>📝</b>Ghi chú</div>
+  </nav>
+</section>
+
+<!-- ============ APK 2. MIC SPEAKING & ĐỒNG BỘ WINDOWS ============ -->
+<section class="phone" id="apk-speaking">
+  <div class="status"><span>20:32 · Android</span><span>APK · 📶 🔋</span></div>
+  <div class="content">
+    <div class="between">
+      <div class="h1">Thu âm Speaking</div>
+      <span class="pill" style="background:#DCFCE7;color:#15803D">💻 Đang nối Web Windows</span>
+    </div>
+    <div class="row" style="margin-top:10px;gap:8px">
+      <span class="chip on">🔗 Mic cho bài học PC</span>
+      <span class="chip">🗣️ Luyện lẻ 44 âm IPA</span>
+    </div>
+
+    <div class="card" style="text-align:center;padding:18px;border:2px solid var(--speak)">
+      <div class="xs" style="color:#C2410C;font-weight:700">BUỔI 13 TRÊN PC · BƯỚC 5/7 · CÂU 3/5</div>
+      <div style="font-size:20px;font-weight:800;line-height:1.45;margin-top:8px">I <span style="color:var(--done)">think</span> my <span style="color:var(--miss);text-decoration:underline wavy">brother</span> is <span style="color:var(--done)">thirty</span>.</div>
+      <div class="ipa sm" style="margin-top:6px">/aɪ θɪŋk maɪ ˈbrʌðə ɪz ˈθɜːti/</div>
+      <div class="row" style="justify-content:center;margin-top:12px;gap:8px">
+        <span class="chip">🔊 Mẫu chuẩn</span><span class="chip">🐢 0.75×</span><span class="chip">🎧 Giọng tôi</span>
+      </div>
+    </div>
+
+    <!-- Waveform -->
+    <div style="display:flex;justify-content:center;align-items:flex-end;gap:4px;height:52px;margin-top:14px">
+      <i style="width:5px;height:14px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:30px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:46px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:22px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:50px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:34px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:18px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:42px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:26px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:48px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:28px;background:var(--speak);border-radius:4px"></i><i style="width:5px;height:16px;background:var(--speak);border-radius:4px"></i>
+    </div>
+
+    <div class="card">
+      <div class="between"><div class="h2" style="font-size:14.5px">Điểm phát âm IPA</div><div style="font-size:21px;font-weight:800;color:var(--done)">78<span class="sm">/100</span></div></div>
+      <div style="margin-top:8px;font-size:13px;line-height:1.55">
+        ✅ <b>think, thirty</b>: âm /θ/ rõ hơi, chuẩn!<br>
+        ⚠️ <b>brother</b>: đang đọc /d/ → cần đặt lưỡi giữa răng + rung cổ <span class="ipa"><b>/ð/</b></span>
+      </div>
+      <div class="xs" style="margin-top:8px;color:#15803D">✓ Đã gửi bản thu & điểm thẳng lên màn hình Windows</div>
+    </div>
+
+    <div class="row" style="margin-top:12px;gap:10px">
+      <div class="btn ghost" style="flex:1">↻ Thu lại</div>
+      <div class="btn" style="flex:1.4;background:var(--speak)">Gửi & Qua câu 4 →</div>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab"><b>📅</b>Điểm danh</div><div class="tab on"><b>🎙️</b>Thu âm</div><div class="tab"><b>🃏</b>Ôn thẻ</div><div class="tab"><b>📝</b>Ghi chú</div>
+  </nav>
+</section>
+
+<!-- ============ APK 3. SỔ GHI CHÚ ĐỒNG BỘ + CHỤP VỞ TAY ============ -->
+<section class="phone" id="apk-notes">
+  <div class="status"><span>12:20 · Android</span><span>APK · 📶 🔋</span></div>
+  <div class="content">
+    <div class="between">
+      <div class="h1">Sổ ghi chú</div>
+      <span class="pill" style="background:#1C1917;color:#fff">📷 Chụp vở tay</span>
+    </div>
+    <div class="row" style="margin-top:10px;height:42px;border-radius:12px;background:#fff;border:1.5px solid var(--line);padding:0 13px;color:var(--mute);font-size:13.5px">🔍 Tìm "th", "ngôi 3", "Family"…</div>
+    <div class="row" style="margin-top:10px;gap:7px;overflow:hidden">
+      <span class="chip on">Tất cả 13</span><span class="chip" style="color:var(--speak)">🗣️ 5</span><span class="chip" style="color:var(--write)">✍️ 4</span><span class="chip" style="color:var(--listen)">🎧 2</span><span class="chip" style="color:var(--read)">📖 2</span>
+    </div>
+
+    <div class="card" style="background:#FEFCE8;border-color:#FDE047">
+      <div class="between"><div style="font-weight:700;font-size:13.5px">⏰ 3 ghi chú đến hạn ôn hôm nay</div><span style="font-weight:800;color:#A16207;font-size:12.5px">🙈 Ôn 5' →</span></div>
+      <div class="xs" style="margin-top:2px">Chu kỳ nhớ lâu: 1 · 3 · 7 · 14 · 30 ngày (lưu sẵn Offline)</div>
+    </div>
+
+    <div class="card" style="border-left:5px solid var(--speak)">
+      <div class="between"><div style="font-weight:700;font-size:14.5px">Âm /θ/ và /ð/</div><span class="xs">Đã ghi trên PC</span></div>
+      <div class="sm" style="margin-top:3px">Lưỡi chạm nhẹ răng trên, thổi hơi → /θ/; rung cổ → /ð/</div>
+      <div class="row" style="margin-top:7px;gap:6px"><span class="tag">Buổi 13</span><span class="tag">▶ 2 mốc video</span><span class="tag">🎙️ 1 ghi âm</span></div>
+    </div>
+
+    <div class="card" style="border-left:5px solid var(--write)">
+      <div class="between"><div style="font-weight:700;font-size:14.5px">Ngôi 3 số ít (-s/-es) & a/an</div><span class="xs">Hôm qua</span></div>
+      <div class="sm" style="margin-top:3px">father <b>works</b> · mother <b>is a teacher</b> · <b>really like</b></div>
+      <div class="row" style="margin-top:7px;gap:6px"><span class="tag">Buổi 12</span><span class="tag" style="background:#FEE2E2;color:#B91C1C">3 lỗi của tôi</span><span class="tag">📷 1 ảnh vở</span></div>
+    </div>
+
+    <div class="card" style="border-left:5px solid var(--read)">
+      <div class="between"><div style="font-weight:700;font-size:14.5px">15 từ: Family & Home</div><span class="xs">T5</span></div>
+      <div class="sm" style="margin-top:3px">relative, cousin, neighbour… → đã đồng bộ 15 thẻ SRS</div>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab"><b>📅</b>Điểm danh</div><div class="tab"><b>🎙️</b>Thu âm</div><div class="tab"><b>🃏</b>Ôn thẻ</div><div class="tab on"><b>📝</b>Ghi chú</div>
+  </nav>
+</section>
+
+<!-- ============ APK 4. CHI TIẾT CORNELL & TỰ KIỂM TRA ============ -->
+<section class="phone" id="apk-note-detail">
+  <div class="status"><span>12:22 · Android</span><span>APK · 📶 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:21px">← Sổ ghi chú</span><span class="pill" style="background:#FFF7ED;color:#C2410C">Buổi 13 · Speaking</span></div>
+    <div class="h1" style="margin-top:8px">Âm /θ/ và /ð/</div>
+    <div class="xs">Ghi trên Web Windows · Ôn lần 2/5 · Lần tới: sau 7 ngày</div>
+
+    <div class="card" style="padding:0;overflow:hidden">
+      <div style="display:flex">
+        <div style="width:116px;background:#FFF7ED;padding:11px;font-size:12px;font-weight:700;color:#9A3412;line-height:1.5;border-right:1px solid #FED7AA">
+          ❓ Câu hỏi gợi nhớ<br><br>1. /θ/ khác /t/ ở đâu?<br><br>2. Khi nào rung cổ?
+        </div>
+        <div style="flex:1;padding:11px;font-size:13px;line-height:1.55">
+          <b>📌 Ý chính</b><br>
+          • Lưỡi giữa 2 răng, thổi hơi → <span class="ipa">/θ/</span> <span class="pill" style="background:#1C1917;color:#fff;font-size:10px;padding:2px 7px">▶ 03:02</span><br>
+          • <span class="ipa">/ð/</span> = <span class="ipa">/θ/</span> + rung cổ <span class="pill" style="background:#1C1917;color:#fff;font-size:10px;padding:2px 7px">▶ 03:55</span><br>
+          <b>💬 Ví dụ của tôi</b><br>
+          I <b>think</b> my <b>brother</b> is <b>thirty</b>.<br>
+          <b>❌→✅ Lỗi của tôi</b><br>
+          <s style="color:var(--miss)">bro-der</s> → <b>brother</b> <span class="ipa">/ˈbrʌðə/</span>
+        </div>
+      </div>
+      <div style="padding:11px;border-top:1px solid var(--line);background:#FAFAF9;font-size:12.5px">
+        <b>✍️ Tóm tắt 1 câu:</b> Muốn nói "th" phải đưa nhẹ đầu lưỡi ra giữa 2 răng, rung cổ là /ð/, không rung là /θ/.
+      </div>
+    </div>
+
+    <div class="card row" style="gap:10px;padding:11px 14px">
+      <div style="width:38px;height:38px;border-radius:10px;background:var(--speak);color:#fff;display:flex;align-items:center;justify-content:center">▶</div>
+      <div style="flex:1"><div style="font-weight:700;font-size:13px">Nghe lại ghi âm của tôi (0:14)</div><div class="xs">"I think my brother is thirty" · 78/100 điểm</div></div>
+    </div>
+
+    <div class="row" style="margin-top:14px;gap:10px">
+      <div class="btn ghost" style="flex:1">📷 Đính ảnh vở</div>
+      <div class="btn" style="flex:1.25;background:var(--ink)">🙈 Bật Tự kiểm tra</div>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab"><b>📅</b>Điểm danh</div><div class="tab"><b>🎙️</b>Thu âm</div><div class="tab"><b>🃏</b>Ôn thẻ</div><div class="tab on"><b>📝</b>Ghi chú</div>
+  </nav>
+</section>
+
+<!-- ============ APK 5. ÔN THẺ SRS OFFLINE (NÓI TO) ============ -->
+<section class="phone" id="apk-srs">
+  <div class="status"><span>07:45 · Android</span><span>Offline · 🔋</span></div>
+  <div class="content" style="padding-top:0">
+    <div class="between"><span style="font-size:14px;font-weight:700">🃏 Ôn thẻ SRS</span><span class="pill" style="background:#F0FDF4;color:#15803D">7 / 18 thẻ · Đã lưu Offline</span></div>
+    <div class="bar" style="margin-top:10px"><i style="width:39%;background:var(--ink)"></i></div>
+    <div class="row" style="justify-content:center;gap:7px;margin-top:12px"><span class="chip on">🎙️ Nhìn Việt → Nói Anh</span><span class="chip">Điền lỗi sai</span></div>
+
+    <div class="card" style="margin-top:14px;height:385px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-radius:22px">
+      <span class="pill" style="background:#F0FDF4;color:#15803D">📖 Từ vựng · Buổi 10</span>
+      <div class="sm" style="margin-top:18px">Hãy nói to bằng tiếng Anh trước khi lật:</div>
+      <div style="font-size:25px;font-weight:800;margin-top:6px">"họ hàng"</div>
+      <div style="width:72%;border-top:1.5px dashed var(--line);margin:18px 0"></div>
+      <div style="font-size:29px;font-weight:800">relative</div>
+      <div class="ipa" style="font-size:16.5px;color:var(--mute);margin-top:4px">/ˈrelətɪv/ 🔊</div>
+      <div class="sm" style="margin-top:10px;font-style:italic">"All my <b>relatives</b> come to my house at Tết."</div>
+      <div class="xs" style="margin-top:12px">🔗 Mở lại ghi chú Buổi 10 (▶ 02:15)</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:14px">
+      <div class="btn" style="background:var(--miss);font-size:12.5px;flex-direction:column;gap:0;height:54px">Quên<span style="font-size:10px;font-weight:500">1 phút</span></div>
+      <div class="btn" style="background:#EA580C;font-size:12.5px;flex-direction:column;gap:0;height:54px">Khó<span style="font-size:10px;font-weight:500">1 ngày</span></div>
+      <div class="btn" style="background:var(--done);font-size:12.5px;flex-direction:column;gap:0;height:54px">Nhớ<span style="font-size:10px;font-weight:500">4 ngày</span></div>
+      <div class="btn" style="background:var(--makeup);font-size:12.5px;flex-direction:column;gap:0;height:54px">Dễ<span style="font-size:10px;font-weight:500">9 ngày</span></div>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab"><b>📅</b>Điểm danh</div><div class="tab"><b>🎙️</b>Thu âm</div><div class="tab on"><b>🃏</b>Ôn thẻ</div><div class="tab"><b>📝</b>Ghi chú</div>
+  </nav>
+</section>
+
+<!-- ============ APK 6. BÁO THỨC NATIVE LỠ 1 NGÀY & HỌC BÙ 20' ============ -->
+<section class="phone" id="apk-alarm">
+  <div class="status"><span>07:30 · Android</span><span>APK · 📶 🔋</span></div>
+  <!-- Native Android Heads-up Notification -->
+  <div style="margin:0 12px;background:#1C1917;color:#fff;border-radius:18px;padding:11px 14px;box-shadow:0 10px 26px rgba(0,0,0,.22)">
+    <div class="between"><span style="font-size:11px;color:#FDBA74;font-weight:700">🔔 IELTS Daily 60 · Báo thức Android</span><span style="font-size:10.5px;color:#A8A29E">07:30</span></div>
+    <div style="font-weight:700;font-size:13.5px;margin-top:3px">Hôm qua bạn chưa kịp mở PC học Writing 😌</div>
+    <div style="font-size:12px;color:#E7E5E4;margin-top:2px">Làm <b>Buổi bù 20'</b> ngay trên điện thoại trước 23:59 để cứu chuỗi 🔥 12 ngày!</div>
+  </div>
+
+  <div class="content" style="padding-top:10px">
+    <div class="card" style="margin-top:2px">
+      <div class="between"><span style="font-size:17px">‹</span><b>Điểm danh · Tháng 1 / 2027</b><span style="font-size:17px">›</span></div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px;text-align:center" class="xs">
+        <b>T2</b><b>T3</b><b>T4</b><b>T5</b><b>T6</b><b>T7</b><b>CN</b>
+      </div>
+      <div id="cal" style="display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:5px"></div>
+      <div class="row" style="flex-wrap:wrap;gap:9px;margin-top:10px">
+        <span class="xs"><i class="sw" style="background:var(--done)"></i>Đủ 60' (PC)</span>
+        <span class="xs"><i class="sw" style="background:var(--makeup)"></i>Bù 20' (APK)</span>
+        <span class="xs"><i class="sw" style="background:var(--miss)"></i>Lỡ</span>
+        <span class="xs"><i class="sw" style="background:#E7E5E4"></i>CN nghỉ</span>
+      </div>
+    </div>
+
+    <div class="card" style="border:2px solid var(--makeup);background:#EFF6FF">
+      <div class="between"><div style="font-weight:800;font-size:14.5px;color:#1D4ED8">↺ Học bù 20' ngay trên Android</div><span class="pill" style="background:var(--makeup);color:#fff">Còn 16:29</span></div>
+      <div class="xs" style="color:#1E40AF;margin-top:4px">Video tóm tắt 5' + sửa 5 câu "Ngôi 3 số ít" để khôi phục streak (bài chính vẫn giữ nguyên cho tối nay trên PC).</div>
+      <div class="btn" style="background:var(--makeup);margin-top:10px;height:44px;font-size:14px">Làm buổi bù 20' cứu streak</div>
+    </div>
+
+    <div class="card between" style="padding:11px 14px">
+      <div><div style="font-weight:700;font-size:13.5px">⏰ Báo thức Native Android</div><div class="xs">20:00 · 21:30 · 07:30 nếu lỡ (kể cả khi tắt PC)</div></div>
+      <span class="pill" style="background:#DCFCE7;color:#15803D">Đang bật</span>
+    </div>
+  </div>
+  <nav class="tabbar">
+    <div class="tab on"><b>📅</b>Điểm danh</div><div class="tab"><b>🎙️</b>Thu âm</div><div class="tab"><b>🃏</b>Ôn thẻ</div><div class="tab"><b>📝</b>Ghi chú</div>
+  </nav>
+</section>
+
+</div>
+<script>
+(function(){
+  const cal=document.getElementById('cal');
+  const colors={d:'#16A34A',p:'#EAB308',m:'#3B82F6',x:'#DC2626',r:'#E7E5E4',f:'#FFFFFF'};
+  const status={1:'d',2:'d',3:'r',4:'d',5:'d',6:'m',7:'d',8:'d',9:'d',10:'r',11:'d',12:'x'};
+  for(let i=0;i<4;i++){cal.appendChild(document.createElement('div'));}
+  for(let d=1;d<=31;d++){
+    const el=document.createElement('div');
+    const dow=(4+d-1)%7;
+    const st = d>12 ? (dow===6?'r':'f') : (status[d]||'f');
+    el.textContent=d;
+    el.style.cssText='height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;';
+    el.style.background=colors[st];
+    el.style.color=(st==='r'||st==='f')?'#78716C':'#fff';
+    if(st==='f') el.style.border='1px solid #E7E5E4';
+    if(d===13){el.style.border='2px solid #1C1917';el.style.color='#1C1917';}
+    cal.appendChild(el);
+  }
+})();
+const s=new URLSearchParams(location.search).get('s');
+if(s){document.body.classList.add('single');const el=document.getElementById(s);if(el)el.classList.add('show');}
+</script>
+</body>
+</html>

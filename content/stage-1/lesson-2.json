@@ -1,0 +1,252 @@
+{
+  "id": "stage-1-lesson-2",
+  "stage": 1,
+  "orderNo": 2,
+  "weekdaySlot": 2,
+  "skill": "writing",
+  "title": "Cấu trúc câu đơn S – V – O và động từ 'to be'",
+  "subtitle": "Xóa tận gốc lỗi viết câu tiếng Anh thiếu động từ 'am / is / are'",
+  "cefr": "A1",
+  "instructionLang": "100% tiếng Việt",
+  "estimatedMinutes": 60,
+  "stepDurations": {
+    "warmup": 3,
+    "video": 10,
+    "quiz": 2,
+    "guided": 20,
+    "output": 17,
+    "feedback": 6,
+    "exit": 2
+  },
+  "objectives": [
+    "Nhận diện 4 từ loại cốt lõi: Danh từ (N), Động từ (V), Tính từ (Adj), Trạng từ (Adv).",
+    "Luôn đặt đúng am / is / are khi câu mô tả tính chất, nghề nghiệp, tuổi hoặc vị trí.",
+    "Tự viết 6–8 câu đơn (60–85 từ) giới thiệu bản thân không mắc lỗi thiếu động từ."
+  ],
+  "video": {
+    "sourceType": "inhouse",
+    "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/present-simple-be",
+    "channel": "IELTS Daily 60 Studio (tham chiếu British Council LearnEnglish A1)",
+    "tier": 2,
+    "durationSec": 580,
+    "cefr": "A1",
+    "captionsLang": ["vi", "en"],
+    "approvedAt": "2026-12-25T22:00:00+07:00",
+    "checkpoints": [
+      {
+        "id": "cp-2-1",
+        "timestampSec": 195,
+        "questionVi": "Vì sao câu 'My house very small' bị tính là SAI ngữ pháp trong tiếng Anh?",
+        "options": [
+          "Vì thiếu động từ 'to be' (phải là 'My house is very small')",
+          "Vì chữ 'small' không được đứng cuối câu",
+          "Vì 'house' phải luôn thêm -s"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Tiếng Việt nói 'Nhà tôi rất nhỏ' không cần chữ 'thì/là', nhưng câu tiếng Anh BẮT BUỘC phải có động từ ('is' đứng trước tính từ 'very small')."
+      },
+      {
+        "id": "cp-2-2",
+        "timestampSec": 420,
+        "questionVi": "Câu nào dưới đây phạm lỗi thừa 'to be' trước động từ thường?",
+        "options": [
+          "I am a student.",
+          "I am study English every day.",
+          "English is important."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "'study' đã là động từ chỉ hành động ở hiện tại đơn rồi, nên chỉ viết 'I study English every day' (không ghét thêm 'am' vào trước V nguyên mẫu)."
+      }
+    ],
+    "segments": [
+      {
+        "startSec": 0,
+        "endSec": 35,
+        "partLabel": "0:00–0:35 · Mục tiêu",
+        "visualHeadline": "Xây khung xương câu tiếng Anh: Mọi câu đều phải có Chủ ngữ + Động từ",
+        "subtitleEn": "Every complete English sentence needs a Subject and a Verb.",
+        "subtitleVi": "Khác với tiếng Việt, mọi câu tiếng Anh hoàn chỉnh bắt buộc có Chủ ngữ (S) + Động từ (V)."
+      },
+      {
+        "startSec": 35,
+        "endSec": 210,
+        "partLabel": "0:35–3:30 · Ý chính 1: Khi nào dùng am / is / are?",
+        "visualHeadline": "Ý 1/3: S + am/is/are + Danh từ / Tính từ / Nơi chốn",
+        "subtitleEn": "I am Nam. I am 18. My hometown is peaceful. We are in Hanoi.",
+        "subtitleVi": "Dùng am/is/are khi nối chủ ngữ với Tên/Nghề (a student), Tính chất (tired, happy) hoặc Vị trí (at home)."
+      },
+      {
+        "startSec": 210,
+        "endSec": 390,
+        "partLabel": "3:30–6:30 · Ý chính 2 & 3: S + V + O & Mạo từ a/an",
+        "visualHeadline": "Ý 2–3: Có hành động thì dùng S + V + O (không nhét thừa am/is/are!)",
+        "subtitleEn": "I learn English every night. I want a good job.",
+        "subtitleVi": "Khi có hành động cụ thể (learn, like, play, live), dùng thẳng S + V + O. Đừng quên a/an trước danh từ đếm được số ít!"
+      },
+      {
+        "startSec": 390,
+        "endSec": 500,
+        "partLabel": "6:30–8:20 · Lỗi người Việt hay mắc",
+        "visualHeadline": "2 lỗi kinh điển ở Band 2.0: Thiếu 'is' trước tính từ & Thừa 'am' trước động từ",
+        "subtitleEn": "❌ English very hard → ✅ English is very hard. | ❌ I am like music → ✅ I like music.",
+        "subtitleVi": "Nhớ quy tắc vàng: Tính từ cần 'to be', Động từ thường ở hiện tại đơn thì đứng một mình!",
+        "vietnameseMistakeTip": "Trước khi nộp bài, hãy gạch chân động từ chính của từng câu để kiểm tra."
+      },
+      {
+        "startSec": 500,
+        "endSec": 580,
+        "partLabel": "8:20–9:40 · Tóm tắt & Nhiệm vụ",
+        "visualHeadline": "Giờ bạn sẽ sửa 4 câu lỗi rồi tự viết đoạn đầu tiên về bản thân!",
+        "subtitleEn": "Check every sentence for 1 Subject and 1 main Verb.",
+        "subtitleVi": "Mỗi câu viết xong tự hỏi: Chủ ngữ đâu? Động từ chính đâu?"
+      }
+    ]
+  },
+  "primaryResource": {
+    "title": "British Council LearnEnglish — Present simple: 'to be'",
+    "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/present-simple-be",
+    "publisher": "British Council LearnEnglish",
+    "tier": 2,
+    "skill": "writing",
+    "cefr": "A1",
+    "stage": 1,
+    "retrievedAt": "2026-12-25T22:00:00+07:00",
+    "licenseNote": "Tham chiếu kiến thức chính thức từ British Council; câu hỏi tự biên soạn."
+  },
+  "quiz": [
+    {
+      "id": "q2-1",
+      "questionVi": "Câu nào dưới đây viết ĐÚNG ngữ pháp?",
+      "options": [
+        "I very tired today.",
+        "I am very tired today.",
+        "I am feel tired today."
+      ],
+      "correctIndex": 1,
+      "explanationVi": "'tired' là tính từ nên cần động từ 'am' đi trước: 'I am very tired today.'"
+    },
+    {
+      "id": "q2-2",
+      "questionVi": "Chọn câu đúng để nói 'Tôi là kỹ sư':",
+      "options": ["I engineer.", "I am engineer.", "I am an engineer."],
+      "correctIndex": 2,
+      "explanationVi": "Nghề nghiệp số ít cần 'to be' + mạo từ 'a/an'. Vì 'engineer' bắt đầu bằng nguyên âm nên dùng 'an'."
+    },
+    {
+      "id": "q2-3",
+      "questionVi": "Chọn câu đúng theo cấu trúc S – V – O:",
+      "options": [
+        "I study English at home.",
+        "I am study English at home.",
+        "I English study at home."
+      ],
+      "correctIndex": 0,
+      "explanationVi": "S (I) + V (study) + O (English) + nơi chốn (at home)."
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "gp2-1",
+      "promptVi": "Điền từ đúng vào chỗ trống: 'My hometown ___ peaceful and clean.'",
+      "options": ["is", "are", "không điền gì"],
+      "correctOption": "is",
+      "hintVi": "'My hometown' là danh từ số ít và 'peaceful' là tính từ → cần 'is'.",
+      "errorCategory": "grammar"
+    },
+    {
+      "id": "gp2-2",
+      "promptVi": "Chọn cách sửa đúng cho câu sai: 'I am live in Vietnam.'",
+      "options": ["I live in Vietnam.", "I is live in Vietnam.", "I living in Vietnam."],
+      "correctOption": "I live in Vietnam.",
+      "hintVi": "Bỏ 'am' vì 'live' đã là động từ thường ở thì hiện tại đơn.",
+      "errorCategory": "grammar"
+    },
+    {
+      "id": "gp2-3",
+      "promptVi": "Chọn câu đúng: 'Tôi là học sinh và tôi thích âm nhạc.'",
+      "options": [
+        "I am a student and I like music.",
+        "I student and I am like music.",
+        "I am student and like a music."
+      ],
+      "correctOption": "I am a student and I like music.",
+      "hintVi": "Vế 1 chỉ nghề nghiệp dùng 'am a student'; vế 2 hành động dùng 'like music'.",
+      "errorCategory": "grammar"
+    },
+    {
+      "id": "gp2-4",
+      "promptVi": "Chọn từ đúng: 'My parents ___ very busy on Mondays.'",
+      "options": ["are", "is", "am"],
+      "correctOption": "are",
+      "hintVi": "'My parents' (bố mẹ tôi) là số nhiều nên đi với 'are'.",
+      "errorCategory": "grammar"
+    }
+  ],
+  "outputTask": {
+    "type": "writing_paragraph",
+    "instructionsVi": "Viết 1 đoạn ngắn (60–90 từ, khoảng 6–8 câu đơn) giới thiệu tên, tuổi, quê quán, công việc/ngành học và 2 sở thích của bạn.",
+    "minWords": 55,
+    "maxWords": 110,
+    "targetStructures": ["I am + danh từ / tính từ", "My ... is / are ...", "I + động từ thường + tân ngữ"],
+    "writingPromptVi": "Giới thiệu ngắn gọn về bản thân bạn (tên, nơi sống, nghề nghiệp/việc học, tính cách và sở thích hằng ngày) bằng các câu đơn rõ ràng.",
+    "writingChecklistVi": [
+      "Mỗi câu đều có Chủ ngữ và đúng 1 Động từ chính?",
+      "Có mạo từ a/an trước nghề nghiệp (vd: a student, an office worker)?",
+      "Không viết 'am/is/are' đứng trước động từ nguyên mẫu (như 'am study', 'am like')?"
+    ]
+  },
+  "defaultCornellCueQuestions": [
+    "Khi nào câu tiếng Anh bắt buộc dùng am / is / are?",
+    "Vì sao không được viết 'I am study English'?"
+  ],
+  "srsSeedCards": [
+    {
+      "cardType": "grammar",
+      "frontVi": "Sửa lỗi: 'My house very small.'",
+      "backEn": "My house is very small.",
+      "ipa": "/maɪ haʊs ɪz ˈveri smɔːl/",
+      "exampleEn": "My room is clean and bright.",
+      "videoTimestampSec": 180
+    },
+    {
+      "cardType": "grammar",
+      "frontVi": "Sửa lỗi: 'I am study English every night.'",
+      "backEn": "I study English every night.",
+      "ipa": "/aɪ ˈstʌdi ˈɪŋɡlɪʃ ˈevri naɪt/",
+      "exampleEn": "I learn new words every day.",
+      "videoTimestampSec": 360
+    },
+    {
+      "cardType": "vocab",
+      "frontVi": "yên bình (tính từ mô tả quê hương)",
+      "backEn": "peaceful",
+      "ipa": "/ˈpiːsfəl/",
+      "exampleEn": "My hometown is quiet and peaceful.",
+      "videoTimestampSec": 150
+    }
+  ],
+  "makeupSession": {
+    "durationMinutes": 20,
+    "summaryPointsVi": [
+      "Câu mô tả tên, tuổi, nghề, tính chất, nơi chốn: dùng S + am/is/are + ...",
+      "Câu hành động hiện tại đơn: dùng S + V + O (tuyệt đối không chèn thừa am/is/are trước V).",
+      "Luôn có a/an trước danh từ nghề nghiệp số ít (a student, an engineer)."
+    ],
+    "quickPrompts": [
+      {
+        "id": "mk2-1",
+        "questionVi": "Sửa câu thiếu to be: 'English very important for my future.'",
+        "wrongExample": "English very important for my future.",
+        "correctAnswer": "English is very important for my future.",
+        "ruleVi": "'important' là tính từ nên cần động từ 'is'."
+      },
+      {
+        "id": "mk2-2",
+        "questionVi": "Sửa câu thừa to be: 'I am listen to music at night.'",
+        "wrongExample": "I am listen to music at night.",
+        "correctAnswer": "I listen to music at night.",
+        "ruleVi": "'listen' đã là động từ chính nên bỏ 'am'."
+      }
+    ]
+  }
+}

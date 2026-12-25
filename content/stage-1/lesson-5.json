@@ -1,0 +1,220 @@
+{
+  "id": "stage-1-lesson-5",
+  "stage": 1,
+  "orderNo": 5,
+  "weekdaySlot": 5,
+  "skill": "speaking",
+  "title": "Tự giới thiệu bản thân 5 câu trôi chảy & nối âm cơ bản",
+  "subtitle": "Ghép câu có nhịp điệu · Không đọc rời từng chữ như robot",
+  "cefr": "A1",
+  "instructionLang": "100% tiếng Việt",
+  "estimatedMinutes": 60,
+  "stepDurations": {
+    "warmup": 3,
+    "video": 10,
+    "quiz": 2,
+    "guided": 20,
+    "output": 17,
+    "feedback": 6,
+    "exit": 2
+  },
+  "objectives": [
+    "Trả lời tròn câu 4 câu hỏi quen thuộc về bản thân (tên, quê quán, công việc/việc học, sở thích).",
+    "Nối phụ âm cuối với nguyên âm đầu ở các cụm thông dụng: 'live_in', 'work_in', 'an_office'.",
+    "Tự nói liên tục 30–40 giây (5 câu) không đứng hình."
+  ],
+  "video": {
+    "sourceType": "youtube",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/pronunciation/tims-pronunciation-workshop-ep-6",
+    "youtubeId": "3xdf_2m1a6I",
+    "channel": "BBC Learning English — Tim's Pronunciation Workshop (kèm giảng tiếng Việt)",
+    "tier": 2,
+    "durationSec": 540,
+    "cefr": "A1",
+    "captionsLang": ["vi", "en"],
+    "approvedAt": "2026-12-25T22:00:00+07:00",
+    "checkpoints": [
+      {
+        "id": "cp-5-1",
+        "timestampSec": 180,
+        "questionVi": "Khi nói tự nhiên cụm 'I live in Hanoi', âm /v/ cuối từ 'live' kết nối với 'in' nghe như thế nào?",
+        "options": ["Nghe liền mạch như 'ai li-vin Hà Nội'", "Ngắt nghỉ 2 giây giữa live và in", "Bỏ hẳn chữ in"],
+        "correctIndex": 0,
+        "explanationVi": "Phụ âm cuối /v/ nối nhẹ sang nguyên âm /ɪ/ của 'in' tạo thành nhịp tự nhiên 'li-vin', giúp câu nói mượt và không bị cụt."
+      },
+      {
+        "id": "cp-5-2",
+        "timestampSec": 390,
+        "questionVi": "Khi được hỏi 'What do you like doing in your free time?', cách trả lời nào giúp thoát mức Band 1.0–2.0?",
+        "options": [
+          "Chỉ nói cụt 1 từ: 'Music.'",
+          "Nói trọn câu + thêm 1 lý do ngắn: 'I really like listening to music because it helps me relax.'",
+          "Học thuộc lòng một đoạn văn B2 thật khó không hiểu nghĩa"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Ở Chặng 1, chỉ cần trả lời đủ câu S-V-O kèm 1 ý 'because...' bằng từ vựng quen thuộc là độ trôi chảy (Fluency) đã tiến bộ rõ rệt."
+      }
+    ],
+    "segments": [
+      {
+        "startSec": 0,
+        "endSec": 40,
+        "partLabel": "0:00–0:40 · Mục tiêu",
+        "visualHeadline": "Từ đọc từng chữ rời rạc sang nói 5 câu liền mạch về chính bạn",
+        "subtitleEn": "Connect your words smoothly and add one simple reason with 'because'.",
+        "subtitleVi": "Hôm nay bạn tập nối âm nhẹ và mở rộng câu trả lời bằng 'because' thật tự nhiên."
+      },
+      {
+        "startSec": 40,
+        "endSec": 260,
+        "partLabel": "0:40–4:20 · Ý 1–2: Công thức 2 nhịp & Nối phụ âm-nguyên âm",
+        "visualHeadline": "Ý 1–2: live_in /lɪv‿ɪn/ · an_engineer /ən‿endʒɪˈnɪə/ · kind_and...",
+        "ipaHighlight": "I live‿in Vietnam. · It helps me relax.",
+        "subtitleEn": "I live in Hanoi, and I study information technology.",
+        "subtitleVi": "Nhấn giọng vào từ mang nghĩa chính (live, Hanoi, study) và lướt nhẹ các từ nối (in, and, to)."
+      },
+      {
+        "startSec": 260,
+        "endSec": 540,
+        "partLabel": "4:20–9:00 · Khung 5 câu tự giới thiệu cho Bảo Nam",
+        "visualHeadline": "Khung 5 câu: Tên → Quê quán → Việc học/làm → Sở thích + because → Mục tiêu IELTS",
+        "subtitleEn": "I practice English for one hour every evening because I want to reach band six.",
+        "subtitleVi": "Câu cuối gắn thẳng với mục tiêu thật của bạn để lần nào nói cũng nhớ và có cảm xúc!"
+      }
+    ]
+  },
+  "primaryResource": {
+    "title": "BBC Learning English — Tim's Pronunciation Workshop: Consonant-to-Vowel Linking",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/pronunciation",
+    "publisher": "BBC Learning English",
+    "tier": 2,
+    "skill": "speaking",
+    "cefr": "A1",
+    "stage": 1,
+    "retrievedAt": "2026-12-25T22:00:00+07:00",
+    "licenseNote": "Embed/link chính thức từ BBC Learning English."
+  },
+  "quiz": [
+    {
+      "id": "q5-1",
+      "questionVi": "Cụm nào dưới đây có hiện tượng nối phụ âm cuối sang nguyên âm đầu?",
+      "options": ["work_in_an_office", "my_house", "two_books"],
+      "correctIndex": 0,
+      "explanationVi": "'work_in' (/k/ nối sang /ɪ/) và 'in_an_office' (/n/ nối sang /ə/ rồi sang /ɒ/)."
+    },
+    {
+      "id": "q5-2",
+      "questionVi": "Sau động từ 'like' hoặc 'enjoy', động từ chỉ sở thích thường ở dạng nào?",
+      "options": ["V-ing (listening, reading)", "To be + V (am listen)", "Giữ nguyên có -ed"],
+      "correctIndex": 0,
+      "explanationVi": "Dùng 'like / enjoy + V-ing' để nói sở thích tự nhiên: 'I enjoy listening to music.'"
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "gp5-1",
+      "promptVi": "Chọn câu trả lời tự nhiên nhất cho câu hỏi 'Where do you live?':",
+      "options": [
+        "I live in Vietnam, in a quiet neighbourhood.",
+        "Vietnam.",
+        "I am live Vietnam."
+      ],
+      "correctOption": "I live in Vietnam, in a quiet neighbourhood.",
+      "hintVi": "Trả lời đủ chủ ngữ - động từ kèm 1 chi tiết nhỏ.",
+      "errorCategory": "grammar"
+    },
+    {
+      "id": "gp5-2",
+      "promptVi": "Hoàn thành câu: 'I study English every night ___ I want to improve my speaking.'",
+      "options": ["because", "but", "although"],
+      "correctOption": "because",
+      "hintVi": "Nêu lý do trực tiếp dùng 'because' (bởi vì).",
+      "errorCategory": "linking"
+    }
+  ],
+  "outputTask": {
+    "type": "speaking_sentences",
+    "instructionsVi": "Ghi âm lần lượt 5 câu giới thiệu bản thân liền mạch (nhớ nối nhẹ các chỗ có dấu ‿ và giữ âm cuối -s).",
+    "speakingSentences": [
+      {
+        "id": "sp5-1",
+        "sentenceEn": "Hello, my name is Bao Nam and I live in Vietnam.",
+        "ipa": "/həˈləʊ maɪ neɪm‿ɪz baʊ nɑːm ænd aɪ lɪv‿ɪn ˌvjetˈnæm/",
+        "meaningVi": "Xin chào, tên tôi là Bảo Nam và tôi sống ở Việt Nam.",
+        "focusPhonemes": ["/z/", "/v‿ɪ/"],
+        "commonVietMistake": "Đọc ngắt quãng từng từ 'name - is', 'live - in'."
+      },
+      {
+        "id": "sp5-2",
+        "sentenceEn": "I live with my family in a comfortable house.",
+        "ipa": "/aɪ lɪv wɪð maɪ ˈfæməli ɪn‿ə ˈkʌmftəbəl haʊs/",
+        "meaningVi": "Tôi sống cùng gia đình trong một ngôi nhà ấm cúng.",
+        "focusPhonemes": ["/-s/", "/kʌmftəbəl/"],
+        "commonVietMistake": "Đọc 'comfortable' thừa âm tiết thành 'com-for-ta-bồ' và quên /-s/ của house."
+      },
+      {
+        "id": "sp5-3",
+        "sentenceEn": "In my free time, I really enjoy listening to music.",
+        "ipa": "/ɪn maɪ friː taɪm aɪ ˈrɪəli ɪnˈdʒɔɪ ˈlɪsənɪŋ tə ˈmjuːzɪk/",
+        "meaningVi": "Lúc rảnh rỗi, tôi rất thích nghe nhạc.",
+        "focusPhonemes": ["/dʒ/", "/z/", "/-k/"],
+        "commonVietMistake": "Phát âm cả chữ 't' câm trong từ 'listening' (/ˈlɪsənɪŋ/ không có /t/!)."
+      },
+      {
+        "id": "sp5-4",
+        "sentenceEn": "It helps me relax after a busy day.",
+        "ipa": "/ɪt helps miː rɪˈlæks ˈɑːftər‿ə ˈbɪzi deɪ/",
+        "meaningVi": "Nó giúp tôi thư giãn sau một ngày bận rộn.",
+        "focusPhonemes": ["/-ps/", "/-ks/"],
+        "commonVietMistake": "Quên âm /-ps/ trong 'helps' và /-ks/ trong 'relax'."
+      },
+      {
+        "id": "sp5-5",
+        "sentenceEn": "I study English for one hour every evening to reach band six.",
+        "ipa": "/aɪ ˈstʌdi ˈɪŋɡlɪʃ fə wʌn ˈaʊər ˈevri ˈiːvnɪŋ tə riːtʃ bænd sɪks/",
+        "meaningVi": "Tôi học tiếng Anh một tiếng mỗi tối để đạt band 6.",
+        "focusPhonemes": ["/ʃ/", "/tʃ/", "/-ks/"],
+        "commonVietMistake": "Phát âm chữ 'h' câm trong 'hour' (/ˈaʊə/) và quên /-ks/ cuối 'six'."
+      }
+    ]
+  },
+  "defaultCornellCueQuestions": [
+    "Khi nào nối phụ âm cuối sang từ đứng sau?",
+    "2 từ có âm câm cần nhớ trong bài hôm nay (listening, hour) đọc thế nào?"
+  ],
+  "srsSeedCards": [
+    {
+      "cardType": "pronunciation",
+      "frontVi": "nghe (chú ý chữ 't' là âm câm!)",
+      "backEn": "listening",
+      "ipa": "/ˈlɪsənɪŋ/",
+      "exampleEn": "I enjoy listening to music.",
+      "videoTimestampSec": 310
+    },
+    {
+      "cardType": "pronunciation",
+      "frontVi": "một tiếng đồng hồ (chữ 'h' câm)",
+      "backEn": "one hour",
+      "ipa": "/wʌn ˈaʊə(r)/",
+      "exampleEn": "I study for one hour every day.",
+      "videoTimestampSec": 470
+    }
+  ],
+  "makeupSession": {
+    "durationMinutes": 20,
+    "summaryPointsVi": [
+      "Nối nhẹ phụ âm cuối với nguyên âm đầu: name_is, live_in, in_an_office.",
+      "Nhớ 2 từ có âm câm: listening /ˈlɪsənɪŋ/ (câm t) và hour /ˈaʊə/ (câm h).",
+      "Luôn thêm 1 lý do ngắn 'because...' khi trả lời câu hỏi về sở thích."
+    ],
+    "quickPrompts": [
+      {
+        "id": "mk5-1",
+        "questionVi": "Sửa câu dịch từng chữ: 'In free time I very like listen music.'",
+        "wrongExample": "In free time I very like listen music.",
+        "correctAnswer": "In my free time, I really like listening to music.",
+        "ruleVi": "Dùng 'really like + V-ing' và 'listen to music'."
+      }
+    ]
+  }
+}

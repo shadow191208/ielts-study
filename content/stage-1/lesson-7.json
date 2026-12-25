@@ -1,0 +1,262 @@
+{
+  "id": "stage-1-lesson-7",
+  "stage": 1,
+  "orderNo": 7,
+  "weekdaySlot": 1,
+  "skill": "speaking",
+  "title": "Phát âm cặp âm /θ/ và /ð/ — Không đọc 'think' thành 'tink'",
+  "subtitle": "Đặt đầu lưỡi giữa hai hàm răng · Phân biệt vô thanh /θ/ và hữu thanh /ð/",
+  "cefr": "A1",
+  "instructionLang": "100% tiếng Việt",
+  "estimatedMinutes": 60,
+  "stepDurations": {
+    "warmup": 3,
+    "video": 10,
+    "quiz": 2,
+    "guided": 20,
+    "output": 17,
+    "feedback": 6,
+    "exit": 2
+  },
+  "objectives": [
+    "Đặt nhẹ đầu lưỡi ra giữa hai hàm răng và thổi hơi tạo âm /θ/ (think, three, bath, thirty).",
+    "Giữ nguyên vị trí lưỡi nhưng rung dây thanh quản ở cổ để tạo âm /ð/ (this, mother, brother).",
+    "Ghi âm chuẩn 5 câu chứa cả /θ/ và /ð/ đạt điểm phát âm IPA ≥ 75/100."
+  ],
+  "video": {
+    "sourceType": "youtube",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/pronunciation/consonant4",
+    "youtubeId": "nlKNo1TGALA",
+    "channel": "BBC Learning English — The Sounds of English (/θ/ & /ð/)",
+    "tier": 2,
+    "durationSec": 602,
+    "cefr": "A1",
+    "captionsLang": ["vi", "en"],
+    "approvedAt": "2026-12-25T22:00:00+07:00",
+    "checkpoints": [
+      {
+        "id": "cp-7-1",
+        "timestampSec": 185,
+        "questionVi": "Điểm khác biệt duy nhất giữa cách tạo âm /θ/ (think) và âm /t/ hoặc 'th' tiếng Việt là gì?",
+        "options": [
+          "Đầu lưỡi của /θ/ lộ nhẹ ra GIỮA hai hàm răng và để luồng hơi xì liên tục qua khe lưỡi",
+          "Mím chặt hai môi lại rồi bật mạnh",
+          "Cuộn lưỡi sâu vào vòm họng"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Âm 'th' tiếng Việt đặt lưỡi sau răng trên và bật dứt khoát, còn /θ/ tiếng Anh đưa nhẹ đầu lưỡi ra giữa hai răng và thổi hơi mềm ra ngoài."
+      },
+      {
+        "id": "cp-7-2",
+        "timestampSec": 360,
+        "questionVi": "Khi phát âm từ 'mother' /ˈmʌðə/ hoặc 'brother' /ˈbrʌðə/, khi chạm ngón tay lên cổ họng bạn sẽ thấy gì?",
+        "options": [
+          "Cổ họng rung rõ vì /ð/ là âm hữu thanh",
+          "Cổ họng hoàn toàn không rung",
+          "Không cần đưa lưỡi ra giữa hai răng"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "/ð/ có khẩu hình lưỡi giống hệt /θ/, nhưng có rung dây thanh quản ở cổ (voiced)."
+      }
+    ],
+    "segments": [
+      {
+        "startSec": 0,
+        "endSec": 35,
+        "partLabel": "0:00–0:35 · Mục tiêu",
+        "visualHeadline": "Chinh phục cặp âm 'th' /θ/ và /ð/ — Cặp âm phân biệt phát âm chuẩn rõ nhất!",
+        "ipaHighlight": "/θ/ think · /ð/ brother",
+        "subtitleEn": "Today we fix the two English 'th' sounds: voiceless /θ/ and voiced /ð/.",
+        "subtitleVi": "Hôm nay bạn sẽ sửa triệt để lỗi đọc chữ 'th' tiếng Anh thành chữ 't', 'd' hoặc 'thờ' tiếng Việt."
+      },
+      {
+        "startSec": 35,
+        "endSec": 215,
+        "partLabel": "0:35–3:35 · Ý chính 1: Âm vô thanh /θ/",
+        "visualHeadline": "Ý 1/3: Đưa nhẹ 2mm đầu lưỡi ra giữa hai hàm răng và thổi hơi → /θ/",
+        "ipaHighlight": "think /θɪŋk/ · three /θriː/ · thirty /ˈθɜːti/ · bath /bɑːθ/",
+        "subtitleEn": "Put the tip of your tongue gently between your teeth and blow air out.",
+        "subtitleVi": "Đừng cắn chặt lưỡi! Chỉ chạm hờ răng trên vào đầu lưỡi để luồng khí thoát liên tục ra ngoài."
+      },
+      {
+        "startSec": 215,
+        "endSec": 395,
+        "partLabel": "3:35–6:35 · Ý chính 2 & 3: Âm hữu thanh /ð/ & Chuyển âm mượt trong câu",
+        "visualHeadline": "Ý 2–3: Giữ nguyên đầu lưỡi + bật rung cổ họng → /ð/ (this, that, mother, brother)",
+        "ipaHighlight": "this /ðɪs/ · mother /ˈmʌðə/ · brother /ˈbrʌðə/ · together /təˈɡeðə/",
+        "subtitleEn": "Keep your tongue there and add voice: this, my mother, my brother.",
+        "subtitleVi": "Chạm hai ngón tay lên cổ họng: nói 'think' không rung (/θ/), nói 'this' thấy cổ rung (/ð/)."
+      },
+      {
+        "startSec": 395,
+        "endSec": 515,
+        "partLabel": "6:35–8:35 · Lỗi người Việt hay mắc",
+        "visualHeadline": "So sánh SAI vs ĐÚNG: 'bro-der' ❌ → 'brother' /ˈbrʌðə/ ✅ · 'tink' ❌ → 'think' /θɪŋk/ ✅",
+        "subtitleEn": "I think my brother is thirty — don't pull your tongue back too early!",
+        "subtitleVi": "Khi gặp câu có cả hai âm, hãy nói chậm tốc độ 0.75× trước để lưỡi quen vị trí.",
+        "vietnameseMistakeTip": "Soi gương hoặc nhìn camera trước trong 30 giây đầu: phải nhìn thấy đầu lưỡi lấp ló giữa hai răng!"
+      },
+      {
+        "startSec": 515,
+        "endSec": 602,
+        "partLabel": "8:35–10:02 · Tóm tắt & Vào phòng thu",
+        "visualHeadline": "Tóm tắt: Lộ nhẹ đầu lưỡi · Thổi hơi = /θ/ · Rung cổ = /ð/",
+        "subtitleEn": "Ready! Answer the quick quiz and record 5 sentences.",
+        "subtitleVi": "Giờ hãy trả lời 3 câu Quiz rồi ghi âm bằng PC hoặc Mic App Android nhé!"
+      }
+    ]
+  },
+  "primaryResource": {
+    "title": "BBC Learning English — Voiceless /θ/ and Voiced /ð/ Pronunciation Guide",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/pronunciation",
+    "publisher": "BBC Learning English",
+    "tier": 2,
+    "skill": "speaking",
+    "cefr": "A1",
+    "stage": 1,
+    "retrievedAt": "2026-12-25T22:00:00+07:00",
+    "licenseNote": "Embed chính thức từ BBC Learning English; câu luyện tự biên soạn."
+  },
+  "quiz": [
+    {
+      "id": "q7-1",
+      "questionVi": "Từ nào dưới đây có âm 'th' đọc là /ð/ (hữu thanh — rung cổ họng)?",
+      "options": ["think /θɪŋk/", "brother /ˈbrʌðə/", "thirty /ˈθɜːti/"],
+      "correctIndex": 1,
+      "explanationVi": "'brother' chứa âm hữu thanh /ð/, còn 'think' và 'thirty' chứa âm vô thanh /θ/."
+    },
+    {
+      "id": "q7-2",
+      "questionVi": "Từ nào kết thúc bằng âm /θ/ ở cuối từ?",
+      "options": ["bath /bɑːθ/", "with /wɪð/ (hoặc /wɪθ/)", "Cả hai từ đều có âm đặt lưỡi giữa hai răng ở cuối"],
+      "correctIndex": 2,
+      "explanationVi": "Cả 'bath' và 'with' đều kết thúc bằng âm đặt đầu lưỡi giữa hai hàm răng (đừng nuốt mất âm cuối này!)."
+    },
+    {
+      "id": "q7-3",
+      "questionVi": "Nếu người học đọc 'three' thành 'tree' /triː/, nghĩa của từ bị đổi thành gì?",
+      "options": ["Đổi từ 'số 3' thành 'cái cây'", "Không đổi nghĩa", "Đổi thành 'miễn phí'"],
+      "correctIndex": 0,
+      "explanationVi": "'three' /θriː/ là số 3, còn 'tree' /triː/ là cái cây — đây là cặp tối thiểu rất quan trọng."
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "gp7-1",
+      "promptVi": "Chọn phiên âm đúng của từ 'thirty' (số 30):",
+      "options": ["/ˈθɜːti/", "/ˈtɜːti/", "/ˈðɜːti/"],
+      "correctOption": "/ˈθɜːti/",
+      "hintVi": "'thirty' bắt đầu bằng âm vô thanh /θ/ và nhấn trọng âm đầu.",
+      "errorCategory": "pronunciation"
+    },
+    {
+      "id": "gp7-2",
+      "promptVi": "Từ nào trong nhóm sau khác âm 'th' với hai từ còn lại?",
+      "options": ["mother", "thank", "Thursday"],
+      "correctOption": "mother",
+      "hintVi": "'mother' là âm rung /ð/, trong khi 'thank' và 'Thursday' đều là âm thổi hơi /θ/.",
+      "errorCategory": "pronunciation"
+    },
+    {
+      "id": "gp7-3",
+      "promptVi": "Khi nói câu 'Thank you very much', đầu lưỡi ở chữ 'Thank' phải ở đâu?",
+      "options": ["Chạm nhẹ giữa hai hàm răng và thổi hơi", "Thụt sâu sau lợi trên", "Chạm môi dưới"],
+      "correctOption": "Chạm nhẹ giữa hai hàm răng và thổi hơi",
+      "hintVi": "'Thank' /θæŋk/ bắt đầu bằng âm /θ/.",
+      "errorCategory": "pronunciation"
+    }
+  ],
+  "outputTask": {
+    "type": "speaking_sentences",
+    "instructionsVi": "Đọc to từng câu (chú ý các từ có 'th'). Bạn có thể ghi âm trên trình duyệt Windows hoặc bật tab Thu âm trên App Android để truyền trực tiếp lên màn hình.",
+    "speakingSentences": [
+      {
+        "id": "sp7-1",
+        "sentenceEn": "I think my brother is thirty.",
+        "ipa": "/aɪ θɪŋk maɪ ˈbrʌðə ɪz ˈθɜːti/",
+        "meaningVi": "Tôi nghĩ anh trai tôi ba mươi tuổi.",
+        "focusPhonemes": ["/θ/", "/ð/"],
+        "commonVietMistake": "Đọc 'brother' thành 'bro-der' (/d/) và 'think' thành 'tink'."
+      },
+      {
+        "id": "sp7-2",
+        "sentenceEn": "This Thursday I study with my mother.",
+        "ipa": "/ðɪs ˈθɜːzdeɪ aɪ ˈstʌdi wɪð maɪ ˈmʌðə/",
+        "meaningVi": "Thứ Năm tuần này tôi học cùng mẹ.",
+        "focusPhonemes": ["/ð/", "/θ/", "/-z/"],
+        "commonVietMistake": "Nhầm lẫn giữa /ð/ của 'This' và /θ/ của 'Thursday'."
+      },
+      {
+        "id": "sp7-3",
+        "sentenceEn": "Thank you for these three books.",
+        "ipa": "/θæŋk juː fə ðiːz θriː bʊks/",
+        "meaningVi": "Cảm ơn bạn vì ba cuốn sách này.",
+        "focusPhonemes": ["/θ/", "/ð/", "/-ks/"],
+        "commonVietMistake": "Đọc 'three' thành 'tree' và quên âm cuối /-ks/ của 'books'."
+      },
+      {
+        "id": "sp7-4",
+        "sentenceEn": "The weather in the north is warm today.",
+        "ipa": "/ðə ˈweðər ɪn ðə nɔːθ ɪz wɔːm təˈdeɪ/",
+        "meaningVi": "Thời tiết ở miền Bắc hôm nay ấm áp.",
+        "focusPhonemes": ["/ð/", "/-θ/"],
+        "commonVietMistake": "Quên đưa lưỡi ra giữa răng ở âm cuối /-θ/ của từ 'north'."
+      },
+      {
+        "id": "sp7-5",
+        "sentenceEn": "My father and mother eat dinner together.",
+        "ipa": "/maɪ ˈfɑːðər ænd ˈmʌðər iːt ˈdɪnə təˈɡeðə/",
+        "meaningVi": "Bố và mẹ tôi ăn tối cùng nhau.",
+        "focusPhonemes": ["/ð/"],
+        "commonVietMistake": "Đọc cả 3 từ father, mother, together bằng âm 'đờ' tiếng Việt."
+      }
+    ]
+  },
+  "defaultCornellCueQuestions": [
+    "/θ/ khác /t/ tiếng Việt ở vị trí lưỡi như thế nào?",
+    "Làm sao phân biệt nhanh khi nào là /θ/ và khi nào là /ð/?"
+  ],
+  "srsSeedCards": [
+    {
+      "cardType": "pronunciation",
+      "frontVi": "anh/em trai (chú ý âm /ð/ rung cổ giữa hai răng, KHÔNG đọc bro-der)",
+      "backEn": "brother",
+      "ipa": "/ˈbrʌðə(r)/",
+      "exampleEn": "I think my brother is thirty.",
+      "videoTimestampSec": 250
+    },
+    {
+      "cardType": "pronunciation",
+      "frontVi": "suy nghĩ (âm /θ/ vô thanh thổi hơi giữa hai răng)",
+      "backEn": "think",
+      "ipa": "/θɪŋk/",
+      "exampleEn": "I think English is useful.",
+      "videoTimestampSec": 110
+    },
+    {
+      "cardType": "pronunciation",
+      "frontVi": "cùng nhau (âm /ð/ hữu thanh)",
+      "backEn": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "exampleEn": "We eat dinner together.",
+      "videoTimestampSec": 340
+    }
+  ],
+  "makeupSession": {
+    "durationMinutes": 20,
+    "summaryPointsVi": [
+      "Mọi âm 'th' đều phải đưa nhẹ 2mm đầu lưỡi ra giữa hai hàm răng.",
+      "/θ/ (think, three, thirty, north, thank): chỉ thổi hơi, không rung cổ.",
+      "/ð/ (this, mother, brother, father, weather, together): giữ lưỡi giữa răng + rung cổ."
+    ],
+    "quickPrompts": [
+      {
+        "id": "mk7-1",
+        "questionVi": "Chọn từ có âm hữu thanh /ð/ rung cổ trong câu 'I think my brother is thirty':",
+        "wrongExample": "think (/θɪŋk/)",
+        "correctAnswer": "brother (/ˈbrʌðə/)",
+        "ruleVi": "brother có âm /ð/ hữu thanh ở giữa từ."
+      }
+    ]
+  }
+}

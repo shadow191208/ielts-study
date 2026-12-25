@@ -1,0 +1,283 @@
+{
+  "id": "stage-1-lesson-1",
+  "stage": 1,
+  "orderNo": 1,
+  "weekdaySlot": 1,
+  "skill": "speaking",
+  "title": "Cặp nguyên âm /iː/ – /ɪ/ và âm cuối /-s/",
+  "subtitle": "Không đọc 'sheep' giống 'ship' · Giữ rõ âm xì cuối từ",
+  "cefr": "A1",
+  "instructionLang": "100% tiếng Việt",
+  "estimatedMinutes": 60,
+  "stepDurations": {
+    "warmup": 3,
+    "video": 10,
+    "quiz": 2,
+    "guided": 20,
+    "output": 17,
+    "feedback": 6,
+    "exit": 2
+  },
+  "objectives": [
+    "Phân biệt khẩu hình căng miệng kéo dài /iː/ (sheep, seat) và thả lỏng ngắn /ɪ/ (ship, sit).",
+    "Không nuốt âm cuối /-s/ và /-z/ khi nói danh từ số nhiều hoặc động từ ngôi 3 số ít.",
+    "Tự ghi âm rõ ràng 5 câu đơn giới thiệu đồ vật và thói quen hằng ngày."
+  ],
+  "video": {
+    "sourceType": "youtube",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/pronunciation/longvowel1",
+    "youtubeId": "fdRmGvmeY1U",
+    "channel": "BBC Learning English (kèm khung giảng tiếng Việt 10 phút)",
+    "tier": 2,
+    "durationSec": 600,
+    "cefr": "A1",
+    "captionsLang": ["vi", "en"],
+    "approvedAt": "2026-12-25T22:00:00+07:00",
+    "checkpoints": [
+      {
+        "id": "cp-1-1",
+        "timestampSec": 210,
+        "questionVi": "Khi phát âm âm /iː/ dài trong từ 'sheep', khóe miệng của bạn phải như thế nào?",
+        "options": [
+          "Căng sang hai bên như đang mỉm cười và ngân dài hơi",
+          "Mở tròn to như chữ O và đọc dứt khoát",
+          "Khép hờ môi hoàn toàn không mở miệng"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Âm /iː/ có dấu hai chấm (ː) nghĩa là âm dài: kéo khóe miệng sang hai bên như mỉm cười và giữ hơi dài hơn chữ 'i' tiếng Việt."
+      },
+      {
+        "id": "cp-1-2",
+        "timestampSec": 450,
+        "questionVi": "Lỗi nào người Việt rất hay mắc khi đọc câu 'She likes books'?",
+        "options": [
+          "Đọc thừa âm /t/ ở cuối mọi từ",
+          "Nuốt mất âm gió /-s/ sau từ 'likes' và 'books'",
+          "Nhấn trọng âm vào từ 'She' quá mạnh"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Tiếng Việt không bật âm xì ở cuối từ nên người mới học rất dễ đọc thành 'She like book' — làm mất điểm Pronunciation và Grammar."
+      }
+    ],
+    "segments": [
+      {
+        "startSec": 0,
+        "endSec": 35,
+        "partLabel": "0:00–0:35 · Mục tiêu",
+        "visualHeadline": "Mục tiêu Buổi 1: Tách bạch /iː/ dài – /ɪ/ ngắn & giữ âm cuối /-s/",
+        "ipaHighlight": "/iː/ ≠ /ɪ/ · /-s/",
+        "subtitleEn": "Today we master long /iː/, short /ɪ/, and clear final -s sounds.",
+        "subtitleVi": "Hôm nay bạn sẽ làm chủ âm /iː/ dài, /ɪ/ ngắn và không còn nuốt âm cuối -s."
+      },
+      {
+        "startSec": 35,
+        "endSec": 230,
+        "partLabel": "0:35–3:50 · Ý chính 1: Âm dài /iː/",
+        "visualHeadline": "Ý 1/3: Âm /iː/ — Miệng cười ngang, kéo dài 1.5 nhịp",
+        "ipaHighlight": "sheep /ʃiːp/ · seat /siːt/ · tea /tiː/",
+        "subtitleEn": "Smile slightly and make a long sound: sheep, seat, green tea.",
+        "subtitleVi": "Kéo nhẹ khóe miệng sang ngang như mỉm cười và ngân dài: sheep, seat, green tea."
+      },
+      {
+        "startSec": 230,
+        "endSec": 390,
+        "partLabel": "3:50–6:30 · Ý chính 2 & 3: Âm ngắn /ɪ/ & Âm cuối /-s/",
+        "visualHeadline": "Ý 2–3: Âm /ɪ/ thả lỏng nhanh + xì nhẹ /-s/ cuối từ",
+        "ipaHighlight": "ship /ʃɪp/ · sit /sɪt/ · books /bʊks/",
+        "subtitleEn": "Relax your mouth for short /ɪ/: ship, sit. Always finish plurals with /s/: books, seats.",
+        "subtitleVi": "Thả lỏng hàm, bật ngắn cho /ɪ/ (hơi lai nhẹ giữa i và ê): ship, sit. Luôn xì nhẹ /s/ ở cuối: books, seats."
+      },
+      {
+        "startSec": 390,
+        "endSec": 510,
+        "partLabel": "6:30–8:30 · Lỗi người Việt hay mắc",
+        "visualHeadline": "So sánh SAI vs ĐÚNG: Đừng đánh đồng cả hai thành chữ 'i' tiếng Việt",
+        "ipaHighlight": "❌ sit = seat → ✅ /sɪt/ ≠ /siːt/",
+        "subtitleEn": "Please take a seat — NOT please take a sit!",
+        "subtitleVi": "Khi mời ngồi phải kéo dài 'seat' /siːt/, nếu đọc cụt sẽ nghe thành từ khác.",
+        "vietnameseMistakeTip": "Đặt ngón tay trước miệng để cảm nhận luồng hơi xì nhẹ khi kết thúc từ có -s."
+      },
+      {
+        "startSec": 510,
+        "endSec": 600,
+        "partLabel": "8:30–10:00 · Tóm tắt & Nhiệm vụ",
+        "visualHeadline": "Tóm tắt 3 điểm cốt lõi trước khi vào phòng thu Speaking",
+        "ipaHighlight": "1. /iː/ cười dài · 2. /ɪ/ thả ngắn · 3. Xì rõ /-s/",
+        "subtitleEn": "Now let's test your ears and record 5 clear sentences!",
+        "subtitleVi": "Giờ hãy làm quiz 2 phút rồi vào phòng thu Speaking đọc to 5 câu nhé!"
+      }
+    ]
+  },
+  "primaryResource": {
+    "title": "BBC Learning English — The Sounds of English: Long /iː/ & Short /ɪ/",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/pronunciation",
+    "publisher": "BBC Learning English",
+    "tier": 2,
+    "skill": "speaking",
+    "cefr": "A1",
+    "stage": 1,
+    "retrievedAt": "2026-12-25T22:00:00+07:00",
+    "licenseNote": "Link/Embed chính thức từ BBC Learning English; bài tập tự biên soạn."
+  },
+  "quiz": [
+    {
+      "id": "q1-1",
+      "questionVi": "Từ nào dưới đây chứa nguyên âm dài /iː/?",
+      "options": ["ship /ʃɪp/", "green /ɡriːn/", "live /lɪv/"],
+      "correctIndex": 1,
+      "explanationVi": "'green' /ɡriːn/ có nguyên âm dài /iː/ (căng khóe miệng và kéo dài)."
+    },
+    {
+      "id": "q1-2",
+      "questionVi": "Cặp tối thiểu (minimal pair) 'seat' và 'sit' khác nhau ở điểm nào?",
+      "options": [
+        "'seat' là /siːt/ dài, còn 'sit' là /sɪt/ ngắn thả lỏng",
+        "Hai từ phát âm giống hệt nhau, chỉ khác chính tả",
+        "'sit' có âm cuối /s/ còn 'seat' thì không"
+      ],
+      "correctIndex": 0,
+      "explanationVi": "'seat' (chỗ ngồi) dùng /iː/ dài; 'sit' (ngồi xuống) dùng /ɪ/ ngắn."
+    },
+    {
+      "id": "q1-3",
+      "questionVi": "Trong câu 'He eats three meals', có bao nhiêu từ kết thúc bằng âm /-s/ hoặc /-z/ cần phát âm rõ?",
+      "options": ["Không có từ nào", "1 từ (eats)", "2 từ (eats và meals)"],
+      "correctIndex": 2,
+      "explanationVi": "Cả 'eats' /iːts/ và 'meals' /miːlz/ đều có âm cuối s/z bắt buộc bật rõ."
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "gp1-1",
+      "promptVi": "Chọn phiên âm IPA đúng cho từ 'sheep' (con cừu):",
+      "options": ["/ʃiːp/", "/ʃɪp/", "/siːp/"],
+      "correctOption": "/ʃiːp/",
+      "hintVi": "'sh' đọc tròn môi /ʃ/ và 'ee' là âm dài /iː/.",
+      "errorCategory": "pronunciation"
+    },
+    {
+      "id": "gp1-2",
+      "promptVi": "Chọn từ bạn cần nói khi mời ai đó ngồi: 'Please take a ___.'",
+      "options": ["seat (/siːt/)", "sit (/sɪt/)", "sheets (/ʃiːts/)"],
+      "correctOption": "seat (/siːt/)",
+      "hintVi": "Danh từ 'chỗ ngồi' là 'a seat' với âm /iː/ dài.",
+      "errorCategory": "pronunciation"
+    },
+    {
+      "id": "gp1-3",
+      "promptVi": "Từ nào có âm cuối /-s/ vô thanh (xì hơi nhẹ không rung cổ)?",
+      "options": ["books /bʊks/", "tea /tiː/", "big /bɪɡ/"],
+      "correctOption": "books /bʊks/",
+      "hintVi": "Sau âm /k/ của 'book', chữ -s phát âm là /-s/ rõ ràng.",
+      "errorCategory": "pronunciation"
+    },
+    {
+      "id": "gp1-4",
+      "promptVi": "Trong từ 'sixteen' /ˌsɪksˈtiːn/, hai nguyên âm xuất hiện theo thứ tự nào?",
+      "options": ["/ɪ/ ngắn trước rồi đến /iː/ dài", "/iː/ dài trước rồi đến /ɪ/ ngắn", "Cả hai đều là /iː/ dài"],
+      "correctOption": "/ɪ/ ngắn trước rồi đến /iː/ dài",
+      "hintVi": "'six' là /sɪks/ ngắn, còn '-teen' nhấn mạnh kéo dài /tiːn/.",
+      "errorCategory": "pronunciation"
+    }
+  ],
+  "outputTask": {
+    "type": "speaking_sentences",
+    "instructionsVi": "Nghe mẫu từng câu (có thể chọn tốc độ chậm 0.75×), sau đó bấm Thu âm trên máy tính hoặc dùng Mic App Android đọc to rõ 5 câu sau.",
+    "speakingSentences": [
+      {
+        "id": "sp1-1",
+        "sentenceEn": "Please sit on this green seat.",
+        "ipa": "/pliːz sɪt ɒn ðɪs ɡriːn siːt/",
+        "meaningVi": "Xin hãy ngồi lên chiếc ghế màu xanh lá này.",
+        "focusPhonemes": ["/iː/", "/ɪ/", "/-z/"],
+        "commonVietMistake": "Đọc 'sit' và 'seat' giống hệt nhau hoặc quên âm cuối /t/."
+      },
+      {
+        "id": "sp1-2",
+        "sentenceEn": "She drinks green tea every morning.",
+        "ipa": "/ʃiː drɪŋks ɡriːn tiː ˈevri ˈmɔːnɪŋ/",
+        "meaningVi": "Cô ấy uống trà xanh mỗi sáng.",
+        "focusPhonemes": ["/iː/", "/ɪ/", "/-ks/"],
+        "commonVietMistake": "Nuốt mất âm cuối /-s/ trong 'drinks'."
+      },
+      {
+        "id": "sp1-3",
+        "sentenceEn": "I live in a big city.",
+        "ipa": "/aɪ lɪv ɪn ə bɪɡ ˈsɪti/",
+        "meaningVi": "Tôi sống ở một thành phố lớn.",
+        "focusPhonemes": ["/ɪ/"],
+        "commonVietMistake": "Kéo dài 'live' thành 'leave' /liːv/ (rời đi)."
+      },
+      {
+        "id": "sp1-4",
+        "sentenceEn": "He keeps six books on his desk.",
+        "ipa": "/hiː kiːps sɪks bʊks ɒn hɪz desk/",
+        "meaningVi": "Anh ấy để sáu cuốn sách trên bàn làm việc.",
+        "focusPhonemes": ["/iː/", "/ɪ/", "/-s/"],
+        "commonVietMistake": "Quên xì âm /-s/ ở cả 3 từ: keeps, six, books."
+      },
+      {
+        "id": "sp1-5",
+        "sentenceEn": "We eat three cheap meals here.",
+        "ipa": "/wiː iːt θriː tʃiːp miːlz hɪə/",
+        "meaningVi": "Chúng tôi ăn ba bữa giá rẻ ở đây.",
+        "focusPhonemes": ["/iː/", "/-lz/"],
+        "commonVietMistake": "Đọc 'cheap' thiếu âm bật /tʃ/ và quên /-z/ cuối 'meals'."
+      }
+    ]
+  },
+  "defaultCornellCueQuestions": [
+    "Khẩu hình âm /iː/ khác âm /ɪ/ như thế nào?",
+    "Làm sao để không quên âm cuối /-s/ khi nói câu dài?"
+  ],
+  "srsSeedCards": [
+    {
+      "cardType": "pronunciation",
+      "frontVi": "Chỗ ngồi (phân biệt với động từ 'sit')",
+      "backEn": "seat",
+      "ipa": "/siːt/",
+      "exampleEn": "Please take a seat.",
+      "videoTimestampSec": 120
+    },
+    {
+      "cardType": "pronunciation",
+      "frontVi": "Con tàu lớn (âm /ɪ/ ngắn, khác 'sheep')",
+      "backEn": "ship",
+      "ipa": "/ʃɪp/",
+      "exampleEn": "The big ship is at sea.",
+      "videoTimestampSec": 260
+    },
+    {
+      "cardType": "pronunciation",
+      "frontVi": "Cô ấy uống trà xanh (chú ý âm -s sau drink)",
+      "backEn": "She drinks green tea.",
+      "ipa": "/ʃiː drɪŋks ɡriːn tiː/",
+      "exampleEn": "She drinks green tea every morning.",
+      "videoTimestampSec": 430
+    }
+  ],
+  "makeupSession": {
+    "durationMinutes": 20,
+    "summaryPointsVi": [
+      "/iː/ (sheep, seat, green, tea): căng miệng ngang như cười và kéo dài hơi.",
+      "/ɪ/ (ship, sit, live, big): thả lỏng miệng và bật thật ngắn.",
+      "Luôn kiểm tra đuôi /-s/ ở danh từ số nhiều (books) và động từ ngôi 3 (drinks, keeps)."
+    ],
+    "quickPrompts": [
+      {
+        "id": "mk1-1",
+        "questionVi": "Sửa lỗi phát âm khi muốn nói 'Tôi sống ở Hà Nội' (tránh đọc thành 'rời khỏi'):",
+        "wrongExample": "I leave (/liːv/) in Hanoi.",
+        "correctAnswer": "I live (/lɪv/) in Hanoi.",
+        "ruleVi": "Động từ 'sống' viết là live và đọc âm ngắn /lɪv/."
+      },
+      {
+        "id": "mk1-2",
+        "questionVi": "Thêm đúng đuôi phát âm còn thiếu cho câu: 'He keep six book':",
+        "wrongExample": "He keep six book.",
+        "correctAnswer": "He keeps six books.",
+        "ruleVi": "Chủ ngữ He cần keeps (/-ps/) và sau six cần số nhiều books (/-ks/)."
+      }
+    ]
+  }
+}

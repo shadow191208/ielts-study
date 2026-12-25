@@ -1,0 +1,273 @@
+{
+  "id": "stage-1-lesson-4",
+  "stage": 1,
+  "orderNo": 4,
+  "weekdaySlot": 4,
+  "skill": "reading",
+  "title": "Từ vựng Oxford 3000 A1: Gia đình & Ngôi nhà + Tập tìm từ đồng nghĩa",
+  "subtitle": "Tích lũy từ cốt lõi, chạm từ tra IPA tức thì & làm quen tư duy Paraphrase",
+  "cefr": "A1",
+  "instructionLang": "100% tiếng Việt",
+  "estimatedMinutes": 60,
+  "stepDurations": {
+    "warmup": 3,
+    "video": 10,
+    "quiz": 2,
+    "guided": 20,
+    "output": 17,
+    "feedback": 6,
+    "exit": 2
+  },
+  "objectives": [
+    "Nắm vững nghĩa, phát âm IPA và cách dùng của 10–15 từ chủ đề Family & Home (Oxford 3000 A1).",
+    "Đọc hiểu văn bản ngắn 180 từ trong thời gian mục tiêu mà không cần dịch từng chữ.",
+    "Lập được bảng 3 cặp cách diễn đạt tương đương (Paraphrase) giữa bài đọc và câu hỏi."
+  ],
+  "video": {
+    "sourceType": "inhouse",
+    "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "channel": "IELTS Daily 60 Studio (dựa trên danh mục Oxford 3000 A1 & Cambridge Dictionary)",
+    "tier": 2,
+    "durationSec": 570,
+    "cefr": "A1",
+    "captionsLang": ["vi", "en"],
+    "approvedAt": "2026-12-25T22:00:00+07:00",
+    "checkpoints": [
+      {
+        "id": "cp-4-1",
+        "timestampSec": 190,
+        "questionVi": "Từ 'relative' /ˈrelətɪv/ trong chủ đề Gia đình có nghĩa là gì?",
+        "options": ["Hàng xóm cạnh nhà", "Họ hàng / người thân trong họ", "Đồng nghiệp cùng công ty"],
+        "correctIndex": 1,
+        "explanationVi": "'relative' là người thân/họ hàng (cô, dì, chú, bác, anh chị em họ), còn hàng xóm là 'neighbour'."
+      },
+      {
+        "id": "cp-4-2",
+        "timestampSec": 430,
+        "questionVi": "Nếu bài đọc viết 'every Sunday' còn câu hỏi viết 'once a week', đó gọi là hiện tượng gì trong Reading?",
+        "options": [
+          "Paraphrase (diễn đạt cùng một ý bằng từ ngữ khác)",
+          "Lỗi in ấn của đề bài",
+          "Thông tin trái ngược nhau"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "'Mỗi Chủ nhật' chính là 'một lần mỗi tuần' — làm quen thói quen gom cặp Paraphrase ngay từ A1 sẽ giúp Reading tăng vọt ở Chặng 3–5."
+      }
+    ],
+    "segments": [
+      {
+        "startSec": 0,
+        "endSec": 35,
+        "partLabel": "0:00–0:35 · Mục tiêu",
+        "visualHeadline": "Học từ vựng Reading không học vẹt: Luôn học kèm IPA + cụm từ đồng nghĩa",
+        "subtitleEn": "Learn core A1 family words with pronunciation and simple paraphrases.",
+        "subtitleVi": "Học cụm từ A1 chủ đề Gia đình & Nhà cửa kèm phiên âm chuẩn để vừa đọc hiểu nhanh vừa dùng nói/viết được."
+      },
+      {
+        "startSec": 35,
+        "endSec": 260,
+        "partLabel": "0:35–4:20 · Nhóm từ Family & Home",
+        "visualHeadline": "Ý 1–2: relative (họ hàng) · cousin (anh/em họ) · neighbour · upstairs · share",
+        "ipaHighlight": "relative /ˈrelətɪv/ · cousin /ˈkʌzn/ · neighbour /ˈneɪbə/",
+        "subtitleEn": "My relatives visit us at Tet. I share an upstairs room with my brother.",
+        "subtitleVi": "Chú ý 'cousin' đọc là /ˈkʌzn/ (âm /ʌ/ như chữ ă ngắn), không đọc là 'cao-sin'."
+      },
+      {
+        "startSec": 260,
+        "endSec": 450,
+        "partLabel": "4:20–7:30 · Kỹ năng tìm từ khóa & Paraphrase A1",
+        "visualHeadline": "Ý 3: Câu hỏi hiếm khi chép y nguyên chữ trong bài đọc!",
+        "subtitleEn": "parents = mother and father · every weekend = on Saturdays and Sundays",
+        "subtitleVi": "Khi đọc câu hỏi, gạch chân từ khóa rồi tìm từ có nghĩa tương đương trong bài đọc."
+      },
+      {
+        "startSec": 450,
+        "endSec": 570,
+        "partLabel": "7:30–9:30 · Nhiệm vụ phòng đọc 2 cột",
+        "visualHeadline": "Chạm vào bất kỳ từ nào chưa biết bên cột trái để xem IPA & nghe phát âm!",
+        "subtitleEn": "Click any word in the Reading Room to inspect IPA and save to SRS.",
+        "subtitleVi": "Giờ hãy qua Quiz và mở Phòng Đọc 2 cột trên Windows nhé."
+      }
+    ]
+  },
+  "primaryResource": {
+    "title": "Oxford 3000 Word List (CEFR A1 — Family & Daily Life)",
+    "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "publisher": "Oxford Learner's Dictionaries",
+    "tier": 2,
+    "skill": "reading",
+    "cefr": "A1",
+    "stage": 1,
+    "retrievedAt": "2026-12-25T22:00:00+07:00",
+    "licenseNote": "Danh mục từ vựng chuẩn CEFR A1 từ Oxford 3000; bài đọc A1 tự biên soạn."
+  },
+  "quiz": [
+    {
+      "id": "q4-1",
+      "questionVi": "Từ 'cousin' /ˈkʌzn/ chỉ ai trong gia đình?",
+      "options": ["Anh, chị hoặc em họ", "Cháu trai ruột", "Ông bà ngoại"],
+      "correctIndex": 0,
+      "explanationVi": "'cousin' dùng chung cho cả anh họ, chị họ, em trai họ và em gái họ."
+    },
+    {
+      "id": "q4-2",
+      "questionVi": "'upstairs' nghĩa là gì?",
+      "options": ["Ở tầng trên / trên gác", "Ở ngoài sân vườn", "Ở tầng hầm"],
+      "correctIndex": 0,
+      "explanationVi": "'upstairs' là ở tầng trên, ngược lại với 'downstairs' (ở tầng dưới)."
+    },
+    {
+      "id": "q4-3",
+      "questionVi": "Cụm từ nào đồng nghĩa với 'mother and father'?",
+      "options": ["relatives", "parents", "neighbours"],
+      "correctIndex": 1,
+      "explanationVi": "'parents' = bố và mẹ."
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "gp4-1",
+      "promptVi": "Chọn từ phù hợp: 'Mr Minh lives next to our house. He is a friendly ___.'",
+      "options": ["neighbour", "cousin", "stranger"],
+      "correctOption": "neighbour",
+      "hintVi": "Sống cạnh nhà mình ('next to our house') là hàng xóm: neighbour.",
+      "errorCategory": "vocab"
+    },
+    {
+      "id": "gp4-2",
+      "promptVi": "Chọn cụm từ có cùng nghĩa với 'twice a year' (2 lần một năm):",
+      "options": ["every six months", "every weekend", "two hours a day"],
+      "correctOption": "every six months",
+      "hintVi": "1 năm có 12 tháng → mỗi 6 tháng một lần = 2 lần một năm.",
+      "errorCategory": "paraphrase_trap"
+    },
+    {
+      "id": "gp4-3",
+      "promptVi": "Chọn từ đúng: 'I ___ a small bedroom with my younger brother.'",
+      "options": ["share", "divide", "live"],
+      "correctOption": "share",
+      "hintVi": "Dùng chung phòng với ai: 'share a room with someone'.",
+      "errorCategory": "vocab"
+    }
+  ],
+  "outputTask": {
+    "type": "reading_passage",
+    "instructionsVi": "Đọc bài ngắn bên cột trái (bấm vào từ tiếng Anh bất kỳ để xem IPA + nghĩa + nghe giọng đọc), trả lời 3 câu hỏi đọc hiểu và hoàn thành Bảng Paraphrase bên cột phải.",
+    "readingPassage": {
+      "title": "A Warm House in Da Nang",
+      "paragraphs": [
+        "My name is Linh, and I live with my parents and my grandmother in a quiet street in Da Nang. Our house is not large, but it has a bright kitchen downstairs and two bedrooms upstairs.",
+        "I share a bedroom upstairs with my younger sister, Mai. Near the window, we have a wooden desk where we study together every evening. Our neighbours next door are an old couple, and they grow many green plants in front of their gate.",
+        "Most of our relatives live in Hue, about two hours away by train. Every summer and at Tet, my cousins travel to Da Nang to stay with us for a few days. My grandmother always cooks big family meals when everyone arrives."
+      ],
+      "glossary": [
+        { "word": "parents", "ipa": "/ˈpeərənts/", "pos": "n", "meaningVi": "bố mẹ", "exampleEn": "I live with my parents." },
+        { "word": "quiet", "ipa": "/ˈkwaɪət/", "pos": "adj", "meaningVi": "yên tĩnh", "exampleEn": "Our street is very quiet at night." },
+        { "word": "downstairs", "ipa": "/ˌdaʊnˈsteəz/", "pos": "adv", "meaningVi": "ở tầng dưới", "exampleEn": "The kitchen is downstairs." },
+        { "word": "upstairs", "ipa": "/ˌʌpˈsteəz/", "pos": "adv", "meaningVi": "ở tầng trên", "exampleEn": "Two bedrooms are upstairs." },
+        { "word": "share", "ipa": "/ʃeə(r)/", "pos": "v", "meaningVi": "dùng chung, chia sẻ", "exampleEn": "I share a room with my sister." },
+        { "word": "neighbours", "ipa": "/ˈneɪbəz/", "pos": "n", "meaningVi": "những người hàng xóm", "exampleEn": "Our neighbours are very kind." },
+        { "word": "relatives", "ipa": "/ˈrelətɪvz/", "pos": "n", "meaningVi": "họ hàng", "exampleEn": "All my relatives gather at Tet." },
+        { "word": "cousins", "ipa": "/ˈkʌznz/", "pos": "n", "meaningVi": "anh chị em họ", "exampleEn": "My cousins visit us in summer." }
+      ],
+      "questions": [
+        {
+          "id": "rq4-1",
+          "questionVi": "Phòng bếp trong nhà Linh nằm ở đâu?",
+          "options": ["Ở tầng dưới (downstairs)", "Ở tầng trên cạnh cửa sổ", "Ở phía sau nhà hàng xóm"],
+          "correctIndex": 0,
+          "explanationVi": "Đoạn 1 nêu rõ: 'it has a bright kitchen downstairs'."
+        },
+        {
+          "id": "rq4-2",
+          "questionVi": "Ai dùng chung phòng ngủ với Linh?",
+          "options": ["Bà của Linh", "Em gái Mai của Linh", "Một người chị họ từ Huế"],
+          "correctIndex": 1,
+          "explanationVi": "Đoạn 2: 'I share a bedroom upstairs with my younger sister, Mai.'"
+        },
+        {
+          "id": "rq4-3",
+          "questionVi": "Các anh chị em họ của Linh đến Đà Nẵng bao nhiêu dịp mỗi năm?",
+          "options": ["Mỗi cuối tuần", "Hai dịp: mỗi mùa hè và dịp Tết", "Chỉ một lần vào mùa đông"],
+          "correctIndex": 1,
+          "explanationVi": "Đoạn 3: 'Every summer and at Tet, my cousins travel to Da Nang...'"
+        }
+      ],
+      "paraphrasePairs": [
+        {
+          "id": "pp4-1",
+          "questionPhrase": "not big",
+          "passagePhrase": "not large",
+          "meaningVi": "không rộng / không lớn"
+        },
+        {
+          "id": "pp4-2",
+          "questionPhrase": "people living next to our house",
+          "passagePhrase": "neighbours next door",
+          "meaningVi": "hàng xóm sát vách"
+        },
+        {
+          "id": "pp4-3",
+          "questionPhrase": "twice a year (summer & New Year)",
+          "passagePhrase": "Every summer and at Tet",
+          "meaningVi": "hai dịp trong năm (hè và Tết)"
+        }
+      ]
+    }
+  },
+  "defaultCornellCueQuestions": [
+    "'relative', 'cousin' và 'neighbour' khác nhau thế nào?",
+    "3 cặp từ đồng nghĩa (Paraphrase) vừa gặp trong bài đọc là gì?"
+  ],
+  "srsSeedCards": [
+    {
+      "cardType": "vocab",
+      "frontVi": "họ hàng",
+      "backEn": "relative",
+      "ipa": "/ˈrelətɪv/",
+      "exampleEn": "All my relatives come to my house at Tet.",
+      "videoTimestampSec": 95
+    },
+    {
+      "cardType": "vocab",
+      "frontVi": "anh / chị / em họ",
+      "backEn": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "exampleEn": "My cousin lives in Hue.",
+      "videoTimestampSec": 135
+    },
+    {
+      "cardType": "vocab",
+      "frontVi": "hàng xóm",
+      "backEn": "neighbour",
+      "ipa": "/ˈneɪbə(r)/",
+      "exampleEn": "Our neighbours grow green plants.",
+      "videoTimestampSec": 180
+    },
+    {
+      "cardType": "vocab",
+      "frontVi": "dùng chung phòng với ai",
+      "backEn": "share a room with",
+      "ipa": "/ʃeə ə ruːm wɪð/",
+      "exampleEn": "I share a room with my brother.",
+      "videoTimestampSec": 220
+    }
+  ],
+  "makeupSession": {
+    "durationMinutes": 20,
+    "summaryPointsVi": [
+      "relative /ˈrelətɪv/ = họ hàng; cousin /ˈkʌzn/ = anh chị em họ; neighbour /ˈneɪbə/ = hàng xóm.",
+      "share a room with... = ở chung phòng với ai; upstairs / downstairs = tầng trên / tầng dưới.",
+      "Luôn ghi lại cặp Paraphrase sau mỗi bài đọc (vd: not big = not large)."
+    ],
+    "quickPrompts": [
+      {
+        "id": "mk4-1",
+        "questionVi": "Điền từ vựng đúng cho 'họ hàng' vào câu: 'Many ___ visit our family at Tet.'",
+        "wrongExample": "Many neighbours visit our family from Hue.",
+        "correctAnswer": "Many relatives visit our family at Tet.",
+        "ruleVi": "Họ hàng trong gia tộc là relatives."
+      }
+    ]
+  }
+}
