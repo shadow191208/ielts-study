@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -12,10 +15,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js 22
+      - name: Setup Node.js 24 (required by Capacitor 9)
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
           cache: "npm"
 
       - name: Setup Java JDK 21 for Android Gradle
@@ -23,6 +26,9 @@ jobs:
         with:
           distribution: "temurin"
           java-version: "21"
+
+      - name: Setup Android SDK & accept licenses
+        uses: android-actions/setup-android@v3
 
       - name: Install dependencies & run unit tests
         run: |
@@ -32,14 +38,24 @@ jobs:
       - name: Sync Capacitor Android native project
         run: npx cap sync android
 
-      - name: Build installable Android .APK
+      - name: Build installable Android .APK (ielts.apk)
         working-directory: android
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk ../ielts.apk
 
-      - name: Upload ielts-daily60.apk artifact
+      - name: Upload ielts.apk Actions Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ielts-daily60-android-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: ielts-android-apk
+          path: ielts.apk
+
+      - name: Publish ielts.apk to GitHub Release (latest)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: "IELTS Daily 60 — Bản cài đặt Android (ielts.apk)"
+          body: "Tải trực tiếp file **ielts.apk** bên dưới để cài lên điện thoại Android (4 tab gọn nhẹ: Điểm danh & Học bù 20', Thu âm Speaking IPA, Ôn thẻ SRS Offline, Sổ ghi chú Cornell & Chụp vở)."
+          files: ielts.apk
+          prerelease: false

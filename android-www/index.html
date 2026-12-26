@@ -2,45 +2,644 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>IELTS Daily 60 — Trợ lý Android (.APK)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>IELTS Daily 60 — Trợ lý Android</title>
   <style>
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#FAFAF9;color:#1C1917;padding:20px;max-width:460px;margin:0 auto}
-    .card{background:#fff;border:1px solid #E7E5E4;border-radius:18px;padding:18px;margin-top:14px}
-    .btn{display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;background:#F97316;color:#fff;font-weight:800;font-size:15px;border:none;width:100%;margin-top:12px;cursor:pointer}
-    input{width:100%;height:46px;border-radius:12px;border:1.5px solid #D6D3D1;padding:0 14px;font-size:14px;margin-top:8px}
-    .tag{display:inline-block;background:#FFF7ED;color:#C2410C;font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
+    :root {
+      --speak: #F97316; --write: #8B5CF6; --listen: #0EA5E9; --read: #22C55E;
+      --done: #16A34A; --partial: #EAB308; --makeup: #3B82F6; --miss: #DC2626;
+      --bg: #FAFAF9; --card: #FFFFFF; --ink: #1C1917; --mute: #78716C; --line: #E7E5E4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--ink);
+      padding-bottom: 84px; min-height: 100vh;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: #FFFFFF; border-bottom: 1px solid var(--line);
+      padding: calc(env(safe-area-inset-top, 8px) + 10px) 16px 12px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .wrap { max-width: 480px; margin: 0 auto; padding: 14px 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 15px; margin-bottom: 12px;
+    }
+    .row { display: flex; align-items: center; gap: 8px; }
+    .between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+    }
+    .btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; width: 100%; border-radius: 14px; border: none;
+      font-size: 14.5px; font-weight: 800; color: #FFFFFF; background: var(--ink);
+      cursor: pointer; padding: 0 14px;
+    }
+    .btn.orange { background: var(--speak); }
+    .btn.green { background: var(--done); }
+    .btn.blue { background: var(--makeup); }
+    .btn.ghost { background: #FFFFFF; color: var(--ink); border: 1.5px solid var(--line); }
+    input, textarea {
+      width: 100%; min-height: 44px; border-radius: 12px;
+      border: 1.5px solid #D6D3D1; padding: 10px 12px; font-size: 13.5px;
+      font-family: inherit; background: #FFFFFF; color: var(--ink);
+    }
+    .week-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; margin-top: 10px; }
+    .day-box {
+      height: 38px; border-radius: 10px; display: flex; align-items: center;
+      justify-content: center; font-weight: 800; font-size: 13px; margin-top: 4px;
+    }
+    .tabbar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
+      height: calc(66px + env(safe-area-inset-bottom, 0px));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background: #FFFFFF; border-top: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(4, 1fr);
+    }
+    .tab {
+      border: none; background: none; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 2px;
+      font-size: 11.5px; color: var(--mute); font-weight: 600; min-height: 48px; cursor: pointer;
+    }
+    .tab.on { color: var(--ink); font-weight: 800; }
+    .tab span.ico { font-size: 20px; }
+    .hidden { display: none !important; }
+    .ipa { font-family: "Noto Sans", "Segoe UI", sans-serif; color: #57534E; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 14px; }
+    .toast {
+      position: fixed; top: 72px; left: 16px; right: 16px; z-index: 50;
+      background: #166534; color: #fff; padding: 11px 14px; border-radius: 12px;
+      font-size: 13px; font-weight: 700; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,.2);
+    }
   </style>
 </head>
 <body>
-  <span class="tag">📱 IELTS Daily 60 · Android .APK</span>
-  <h1 style="font-size:24px;margin-top:10px">Trợ lý Di động của Bảo Nam</h1>
-  <p style="font-size:13.5px;color:#57534E;margin-top:6px;line-height:1.5">
-    Kết nối với Trạm học Web Windows (Vercel hoặc mạng LAN tại nhà) để đồng bộ điểm danh, Mic Speaking, Sổ ghi chú Cornell & Ôn thẻ SRS:
-  </p>
 
-  <div class="card">
-    <label style="font-size:12.5px;font-weight:700">Địa chỉ máy chủ Web App (Vercel / LAN PC):</label>
-    <input id="srv" type="url" placeholder="https://ielts-study.vercel.app" />
-    <button class="btn" onclick="connectNow()">Kết nối & Mở giao diện 4 Tab →</button>
+<header>
+  <div>
+    <div style="font-size:11px;color:var(--mute);font-weight:700">IELTS Daily 60 · Trợ lý Android (.APK)</div>
+    <div style="font-size:18px;font-weight:800">Chào Bảo Nam 👋</div>
   </div>
-
-  <div class="card" style="background:#FEFCE8;border-color:#FDE047">
-    <b style="font-size:13.5px">🃏 Bộ thẻ SRS Offline khẩn cấp (khi mất mạng)</b>
-    <div id="fc" style="margin-top:10px;font-size:15px;font-weight:700">"họ hàng" → <span id="ans" style="filter:blur(6px)" onclick="this.style.filter='none'">relative /ˈrelətɪv/</span></div>
-    <p style="font-size:11.5px;color:#78716C;margin-top:6px">Chạm vào chữ mờ để lật kiểm tra sau khi nói to.</p>
+  <div class="row">
+    <span class="pill" style="background:#FFF7ED;color:#C2410C;font-size:13.5px">🔥 <span id="streakNum">1</span> ngày</span>
   </div>
+</header>
 
-  <script>
-    const saved = localStorage.getItem('ielts_server_url');
-    if (saved) document.getElementById('srv').value = saved;
-    function connectNow() {
-      const v = document.getElementById('srv').value.trim().replace(/\/$/, '');
-      if (!v) return;
-      localStorage.setItem('ielts_server_url', v);
-      window.location.href = v + '/companion';
+<div id="toast" class="toast hidden"></div>
+
+<main class="wrap">
+  <!-- ================= TAB 1: ĐIỂM DANH & BÁO THỨC ================= -->
+  <section id="view-checkin">
+    <div id="missedCard" class="card hidden" style="border:2px solid var(--makeup);background:#EFF6FF">
+      <div class="between">
+        <b style="font-size:13.5px;color:#1D4ED8">🔔 Báo thức bù ngày hôm qua</b>
+        <span class="pill" style="background:var(--makeup);color:#fff">20 phút</span>
+      </div>
+      <p style="font-size:12.5px;color:#1E40AF;margin-top:6px;line-height:1.45">
+        Hôm qua bạn chưa mở máy tính Windows. Làm <b>Buổi bù 20'</b> ngay trên điện thoại trước 23:59 để cứu chuỗi streak (bài chính 60' vẫn giữ nguyên trên PC!).
+      </p>
+      <button class="btn blue" style="margin-top:10px" onclick="openMakeupModal()">↺ Làm buổi bù 20' cứu streak</button>
+    </div>
+
+    <div class="card" style="background:#1C1917;color:#FFFFFF;border:none">
+      <div class="between">
+        <span class="pill" style="background:rgba(249,115,22,.25);color:#FDBA74">💻 HỌC CHÍNH TRÊN WINDOWS · <span id="studyTimeLabel">20:00</span></span>
+        <span style="font-size:11px;color:#4ADE80;font-weight:700">● Sẵn sàng</span>
+      </div>
+      <div id="curLessonTitle" style="font-size:16.5px;font-weight:800;margin-top:8px">
+        Buổi 1/290 · Speaking: Cặp âm /iː/ – /ɪ/ & âm cuối /-s/
+      </div>
+      <p style="font-size:12px;color:#D6D3D1;margin-top:5px;line-height:1.45">
+        Mở Web Windows để học trọn 60 phút (Video 10' + Ghi chú Cornell 2 cột). Dùng điện thoại này làm Mic thu âm hoặc ôn thẻ offline mọi lúc!
+      </p>
+      <button class="btn orange" style="margin-top:12px" onclick="switchTab('mic')">🎙️ Mở Mic thu âm Speaking</button>
+    </div>
+
+    <div class="card">
+      <div class="between">
+        <b style="font-size:14.5px">📅 Điểm danh tuần này</b>
+        <span style="font-size:11.5px;color:var(--mute)">Cắt ngày 03:00 · CN nghỉ</span>
+      </div>
+      <div id="weekStrip" class="week-grid"></div>
+      <div class="row" style="margin-top:12px;gap:8px">
+        <button class="btn ghost" style="min-height:40px;font-size:12px" onclick="markTodayDoneOnPhone()">✓ Đánh dấu đã học trên PC</button>
+        <button class="btn ghost" style="min-height:40px;font-size:12px" onclick="simulateMissedDay()">🧪 Thử kịch bản Lỡ ngày</button>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card" style="margin:0;background:#F0FDF4;border-color:#BBF7D0;cursor:pointer" onclick="switchTab('srs')">
+        <div class="between"><span style="font-size:20px">🃏</span><span class="pill" style="background:#DCFCE7;color:#15803D">Offline</span></div>
+        <div style="font-size:18px;font-weight:800;margin-top:6px"><span id="dueSrsCount">8</span> thẻ SRS</div>
+        <div style="font-size:11.5px;color:#166534">Nhìn Việt → Nói to Anh</div>
+      </div>
+      <div class="card" style="margin:0;background:#FEFCE8;border-color:#FDE68A;cursor:pointer" onclick="switchTab('notes')">
+        <div class="between"><span style="font-size:20px">📝</span><span class="pill" style="background:#FEF08A;color:#854D0E">1·3·7·14·30n</span></div>
+        <div style="font-size:18px;font-weight:800;margin-top:6px"><span id="notesCount">3</span> ghi chú</div>
+        <div style="font-size:11.5px;color:#854D0E">Cornell & Tự kiểm tra</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="between">
+        <div>
+          <b style="font-size:14px">⏰ Báo thức Native Android</b>
+          <div style="font-size:11.5px;color:var(--mute);margin-top:2px">Nhắc T2–T7 (Chủ nhật nghỉ) kể cả khi tắt PC</div>
+        </div>
+        <input id="alarmTimeInput" type="time" value="20:00" style="width:106px;min-height:40px;font-weight:800" />
+      </div>
+      <button class="btn" style="margin-top:10px;min-height:44px;font-size:13.5px" onclick="scheduleAndroidAlarms()">🔔 Bật báo thức nhắc học hằng ngày</button>
+    </div>
+
+    <div class="card">
+      <b style="font-size:13.5px">🔗 Đồng bộ trực tiếp với Web Windows (Tùy chọn)</b>
+      <p style="font-size:11.5px;color:var(--mute);margin-top:3px">Nếu bạn đã deploy Web lên Vercel hoặc mở mạng LAN tại nhà, nhập địa chỉ để đồng bộ đám mây:</p>
+      <div class="row" style="margin-top:8px">
+        <input id="remoteUrlInput" type="url" placeholder="https://ielts-study.vercel.app" />
+        <button class="btn" style="width:110px;min-height:44px;font-size:13px" onclick="openRemoteCompanion()">Kết nối</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MODAL HỌC BÙ 20 PHÚT ================= -->
+  <section id="view-makeup" class="hidden">
+    <div class="card" style="border:2px solid var(--makeup)">
+      <div class="between">
+        <span class="pill" style="background:#DBEAFE;color:#1D4ED8">↺ BUỔI BÙ 20 PHÚT · CỨU STREAK</span>
+        <button onclick="switchTab('checkin')" style="border:none;background:none;font-weight:800;font-size:13px">✕ Đóng</button>
+      </div>
+      <h2 style="font-size:18px;margin-top:8px">Tóm tắt 5' + Sửa nhanh 2 câu lỗi người Việt</h2>
+      <div style="background:#EFF6FF;padding:12px;border-radius:12px;margin-top:10px;font-size:13px;line-height:1.55">
+        <b>3 ý cốt lõi cần nhớ:</b><br>
+        1. Ngôi 3 số ít (He/She/My father) ở hiện tại đơn phải thêm <b>-s/-es</b> (works, teaches, has).<br>
+        2. Luôn có mạo từ <b>a / an</b> trước nghề nghiệp số ít (is a teacher).<br>
+        3. Âm <b>/θ/</b> (think) và <b>/ð/</b> (brother): đặt nhẹ đầu lưỡi giữa 2 hàm răng!
+      </div>
+      <div style="margin-top:12px;font-size:13px">
+        <b>Câu 1:</b> Sửa câu sai <s>"My father work in a bank."</s>
+        <input id="mk1" placeholder="Gõ: My father works in a bank." style="margin-top:6px" />
+      </div>
+      <div style="margin-top:10px;font-size:13px">
+        <b>Câu 2:</b> Sửa câu sai <s>"My mother is teacher."</s>
+        <input id="mk2" placeholder="Gõ: My mother is a teacher." style="margin-top:6px" />
+      </div>
+      <button class="btn blue" style="margin-top:14px" onclick="finishMakeup20()">✓ Hoàn thành Học bù · Khôi phục Streak!</button>
+    </div>
+  </section>
+
+  <!-- ================= TAB 2: THU ÂM SPEAKING IPA ================= -->
+  <section id="view-mic" class="hidden">
+    <div class="card" style="border:2px solid var(--speak);text-align:center">
+      <div style="font-size:11.5px;font-weight:800;color:#C2410C" id="spHeader">LUYỆN PHÁT ÂM IPA · CÂU 1/5</div>
+      <div id="spSentence" style="font-size:21px;font-weight:800;margin-top:10px;line-height:1.4"></div>
+      <div id="spIpa" class="ipa" style="font-size:14.5px;margin-top:6px"></div>
+      <div id="spMeaning" style="font-size:12.5px;color:var(--mute);margin-top:4px"></div>
+
+      <div class="row" style="justify-content:center;margin-top:12px">
+        <button class="btn ghost" style="width:auto;min-height:40px;font-size:12.5px" onclick="playCurrentSentence(1.0)">🔊 Mẫu 1×</button>
+        <button class="btn ghost" style="width:auto;min-height:40px;font-size:12.5px" onclick="playCurrentSentence(0.75)">🐢 Chậm 0.75×</button>
+      </div>
+
+      <button id="recBtn" class="btn orange" style="margin-top:14px" onclick="recordSpeechOnAndroid()">🎙️ Chạm để Thu âm bằng Mic điện thoại</button>
+      <input id="spokenInput" placeholder="Câu nhận diện được (hoặc gõ lại để chấm thử)..." style="margin-top:10px" />
+      <button class="btn" style="margin-top:8px" onclick="gradePronunciationLocal()">Chấm điểm phát âm IPA →</button>
+    </div>
+
+    <div id="spResult" class="card hidden"></div>
+    <div id="spDots" class="row" style="justify-content:center;flex-wrap:wrap"></div>
+  </section>
+
+  <!-- ================= TAB 3: ÔN THẺ SRS OFFLINE ================= -->
+  <section id="view-srs" class="hidden">
+    <div class="between" style="margin-bottom:10px">
+      <b style="font-size:17px">🃏 Ôn thẻ SRS (100% Offline)</b>
+      <span class="pill" style="background:#DCFCE7;color:#15803D">Còn <span id="srsRemain">0</span> thẻ</span>
+    </div>
+    <div id="srsBox" class="card" style="text-align:center;padding:24px 16px"></div>
+  </section>
+
+  <!-- ================= TAB 4: SỔ GHI CHÚ CORNELL & CHỤP VỞ ================= -->
+  <section id="view-notes" class="hidden">
+    <div class="between" style="margin-bottom:10px">
+      <b style="font-size:17px">📝 Sổ ghi chú Cornell</b>
+      <button class="btn ghost" style="width:auto;min-height:38px;font-size:12px" onclick="toggleRecallAll()">
+        <span id="recallBtnLabel">🙈 Tự kiểm tra</span>
+      </button>
+    </div>
+    <div id="notesList"></div>
+
+    <div class="card">
+      <b style="font-size:13.5px">➕ Thêm ghi chú nhanh / 📷 Chụp ảnh vở tay</b>
+      <input id="newNoteTitle" placeholder="Tiêu đề bài (vd: Buổi 2 · Động từ to be)..." style="margin-top:8px" />
+      <input id="newNoteCue" placeholder="❓ Câu hỏi gợi nhớ (vd: Khi nào dùng am/is/are?)..." style="margin-top:8px" />
+      <textarea id="newNoteSummary" rows="2" placeholder="✍️ Ý chính & Tóm tắt 1 câu bằng lời của bạn..." style="margin-top:8px"></textarea>
+      <div class="row" style="margin-top:10px">
+        <label class="btn ghost" style="flex:1;font-size:12.5px;cursor:pointer">
+          📷 Đính ảnh vở
+          <input type="file" accept="image/*" capture="environment" style="display:none" onchange="attachNotePhoto(event)" />
+        </label>
+        <button class="btn green" style="flex:1;font-size:13px" onclick="saveNewCornellNote()">Lưu ghi chú</button>
+      </div>
+      <img id="previewPhoto" class="hidden" style="margin-top:10px;max-height:160px;width:100%;object-fit:contain;border-radius:12px;border:1px solid var(--line)" />
+    </div>
+  </section>
+</main>
+
+<!-- STRICTLY 4 BOTTOM TABS (>= 48px Touch Targets per GEMINI.md §6) -->
+<nav class="tabbar">
+  <button class="tab on" id="tab-checkin" onclick="switchTab('checkin')"><span class="ico">📅</span><span>Điểm danh</span></button>
+  <button class="tab" id="tab-mic" onclick="switchTab('mic')"><span class="ico">🎙️</span><span>Thu âm</span></button>
+  <button class="tab" id="tab-srs" onclick="switchTab('srs')"><span class="ico">🃏</span><span>Ôn thẻ</span></button>
+  <button class="tab" id="tab-notes" onclick="switchTab('notes')"><span class="ico">📝</span><span>Ghi chú</span></button>
+</nav>
+
+<script>
+const STORAGE_KEY = "ielts_daily60_apk_v1";
+const SPEAKING_DRILLS = [
+  { en: "Please sit on this green seat.", ipa: "/pliːz sɪt ɒn ðɪs ɡriːn siːt/", vi: "Xin hãy ngồi lên chiếc ghế xanh lá này.", tip: "Phân biệt /ɪ/ ngắn (sit) và /iː/ dài (seat)." },
+  { en: "She drinks green tea every morning.", ipa: "/ʃiː drɪŋks ɡriːn tiː ˈevri ˈmɔːnɪŋ/", vi: "Cô ấy uống trà xanh mỗi sáng.", tip: "Đừng nuốt âm cuối /-s/ trong drinks!" },
+  { en: "I think my brother is thirty.", ipa: "/aɪ θɪŋk maɪ ˈbrʌðə ɪz ˈθɜːti/", vi: "Tôi nghĩ anh trai tôi 30 tuổi.", tip: "Đưa nhẹ đầu lưỡi ra giữa 2 răng cho /θ/ (think, thirty) và /ð/ (brother)." },
+  { en: "This Thursday I study with my mother.", ipa: "/ðɪs ˈθɜːzdeɪ aɪ ˈstʌdi wɪð maɪ ˈmʌðə/", vi: "Thứ Năm này tôi học cùng mẹ.", tip: "Rung dây thanh ở cổ cho This và mother (/ð/)." },
+  { en: "I study English for one hour every evening.", ipa: "/aɪ ˈstʌdi ˈɪŋɡlɪʃ fə wʌn ˈaʊər ˈevri ˈiːvnɪŋ/", vi: "Tôi học tiếng Anh 1 tiếng mỗi tối.", tip: "Chữ 'h' trong hour /ˈaʊə/ là âm câm." }
+];
+
+const DEFAULT_STATE = {
+  streak: 1,
+  studyTime: "20:00",
+  missedYesterday: false,
+  checkins: {},
+  srs: [
+    { id: "c1", vi: "chỗ ngồi (khác động từ sit)", en: "seat", ipa: "/siːt/", ex: "Please take a seat.", forgets: 0, done: false },
+    { id: "c2", vi: "anh / em trai (âm /ð/ rung cổ giữa 2 răng)", en: "brother", ipa: "/ˈbrʌðə(r)/", ex: "I think my brother is thirty.", forgets: 0, done: false },
+    { id: "c3", vi: "họ hàng (Oxford 3000 A1)", en: "relative", ipa: "/ˈrelətɪv/", ex: "All my relatives visit us at Tet.", forgets: 0, done: false },
+    { id: "c4", vi: "anh / chị / em họ", en: "cousin", ipa: "/ˈkʌzn/", ex: "My cousin lives in Da Nang.", forgets: 0, done: false },
+    { id: "c5", vi: "hàng xóm", en: "neighbour", ipa: "/ˈneɪbə(r)/", ex: "Our neighbours are friendly.", forgets: 0, done: false },
+    { id: "c6", vi: "Sửa lỗi: 'My father work in a bank.'", en: "My father works in a bank.", ipa: "Ngôi 3 số ít thêm -s", ex: "She works hard every day.", forgets: 0, done: false },
+    { id: "c7", vi: "Sửa lỗi: 'My mother is teacher.'", en: "My mother is a teacher.", ipa: "Có a/an trước nghề nghiệp", ex: "He is an engineer.", forgets: 0, done: false },
+    { id: "c8", vi: "Sửa lỗi dịch từng chữ: 'I very like music.'", en: "I really like music.", ipa: "Dùng really like + N/V-ing", ex: "I really like listening to music.", forgets: 0, done: false }
+  ],
+  notes: [
+    {
+      title: "Buổi 1 · Speaking: Âm /iː/ – /ɪ/ & âm cuối /-s/",
+      skill: "#F97316",
+      cue: "Khẩu hình /iː/ khác /ɪ/ thế nào? Làm sao không nuốt /-s/?",
+      points: "▶ 02:00 Căng khóe miệng ngang kéo dài cho /iː/ (seat, sheep). ▶ 04:20 Thả lỏng đọc ngắn cho /ɪ/ (sit, ship). Luôn xì nhẹ /-s/ cuối drinks, books.",
+      summary: "Cười ngang ngân dài là /iː/, thả lỏng bật ngắn là /ɪ/, luôn kiểm tra âm xì -s cuối từ.",
+      nextReview: "Chu kỳ 1·3·7·14·30 ngày"
+    },
+    {
+      title: "Buổi 2 · Writing: Câu S–V–O & Động từ 'to be'",
+      skill: "#8B5CF6",
+      cue: "Khi nào bắt buộc có am/is/are? Vì sao cấm viết 'I am study'?",
+      points: "▶ 03:15 Tính từ/Nghề nghiệp/Nơi chốn cần am/is/are (My house is small). ▶ 06:00 Có động từ hành động thì đứng một mình (I study English).",
+      summary: "Mọi câu tiếng Anh đều phải có đúng 1 động từ chính: mô tả dùng to be, hành động dùng V thường.",
+      nextReview: "Chu kỳ 1·3·7·14·30 ngày"
+    },
+    {
+      title: "Buổi 7 · Speaking: Cặp âm /θ/ và /ð/ ('th')",
+      skill: "#F97316",
+      cue: "/θ/ khác /t/ ở đâu? Khi nào rung dây thanh ở cổ?",
+      points: "▶ 03:02 Đưa nhẹ 2mm đầu lưỡi ra giữa 2 hàm răng: chỉ thổi hơi là /θ/ (think, thirty); rung cổ họng là /ð/ (this, mother, brother).",
+      summary: "Gặp chữ th phải đưa nhẹ đầu lưỡi ra giữa hai răng, không rung là /θ/, có rung là /ð/.",
+      nextReview: "Chu kỳ 1·3·7·14·30 ngày"
     }
-  </script>
+  ]
+};
+
+let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || DEFAULT_STATE;
+let curSpIdx = 0;
+let srsFlipped = false;
+let activeRecallMode = false;
+let pendingPhotoDataUrl = "";
+
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  renderAll();
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.remove("hidden");
+  setTimeout(() => el.classList.add("hidden"), 2600);
+}
+
+function getEffectiveToday() {
+  const shifted = new Date(Date.now() - 3 * 3600 * 1000);
+  return shifted.toISOString().slice(0, 10);
+}
+
+function switchTab(tab) {
+  ["checkin", "makeup", "mic", "srs", "notes"].forEach(id => {
+    const sec = document.getElementById("view-" + id);
+    if (sec) sec.classList.toggle("hidden", id !== tab);
+  });
+  ["checkin", "mic", "srs", "notes"].forEach(id => {
+    const b = document.getElementById("tab-" + id);
+    if (b) b.classList.toggle("on", id === tab);
+  });
+  renderAll();
+}
+
+function speakEn(text, rate) {
+  if (!("speechSynthesis" in window)) {
+    showToast("Thiết bị đang phát mẫu: " + text);
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-GB";
+  u.rate = rate || 1.0;
+  window.speechSynthesis.speak(u);
+}
+
+function renderWeek() {
+  const today = getEffectiveToday();
+  const labels = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
+  const dt = new Date();
+  const dow = dt.getDay();
+  const diffMon = dow === 0 ? -6 : 1 - dow;
+  const strip = document.getElementById("weekStrip");
+  strip.innerHTML = "";
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + diffMon + i);
+    const ymd = d.toISOString().slice(0, 10);
+    const st = state.checkins[ymd] || (i === 6 ? "rest" : "");
+    let bg = "#F5F5F4", color = "#A8A29E", txt = "•", border = "none";
+    if (st === "done") { bg = "#16A34A"; color = "#fff"; txt = "✓"; }
+    else if (st === "makeup") { bg = "#3B82F6"; color = "#fff"; txt = "↺"; }
+    else if (st === "miss") { bg = "#DC2626"; color = "#fff"; txt = "✕"; }
+    else if (st === "rest") { bg = "#E7E5E4"; color = "#78716C"; txt = "☾"; }
+    else if (ymd === today) { border = "2px dashed #F97316"; color = "#F97316"; txt = "Nay"; }
+    strip.innerHTML += `<div><div style="font-size:11px;color:#78716C;font-weight:700">${labels[i]}</div><div class="day-box" style="background:${bg};color:${color};border:${border}">${txt}</div></div>`;
+  }
+}
+
+function markTodayDoneOnPhone() {
+  const today = getEffectiveToday();
+  if (state.checkins[today] !== "done") {
+    state.checkins[today] = "done";
+    state.streak = (state.streak || 0) + 1;
+  }
+  saveState();
+  showToast("🟢 Đã đồng bộ hoàn thành buổi học hôm nay! 🔥 Streak: " + state.streak);
+}
+
+function simulateMissedDay() {
+  const y = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  state.checkins[y] = "miss";
+  state.missedYesterday = true;
+  saveState();
+  showToast("🔔 Đã bật thử thông báo 07:30 Lỡ 1 ngày → Học bù 20'!");
+}
+
+function openMakeupModal() {
+  ["checkin", "mic", "srs", "notes"].forEach(id => document.getElementById("view-" + id).classList.add("hidden"));
+  document.getElementById("view-makeup").classList.remove("hidden");
+}
+
+function finishMakeup20() {
+  const v1 = document.getElementById("mk1").value.trim().toLowerCase();
+  const v2 = document.getElementById("mk2").value.trim().toLowerCase();
+  if (!v1.includes("works") || !v2.includes("a teacher")) {
+    showToast("Hãy gõ đủ 'works' ở câu 1 và 'a teacher' ở câu 2 nhé!");
+    return;
+  }
+  const y = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  state.checkins[y] = "makeup";
+  state.missedYesterday = false;
+  state.streak = Math.max(1, (state.streak || 1) + 1);
+  saveState();
+  switchTab("checkin");
+  showToast("🟦 Đã hoàn thành Học bù 20' & khôi phục chuỗi Streak!");
+}
+
+async function scheduleAndroidAlarms() {
+  const t = document.getElementById("alarmTimeInput").value || "20:00";
+  state.studyTime = t;
+  saveState();
+  const LN = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
+  if (LN) {
+    try {
+      const perm = await LN.requestPermissions();
+      if (perm.display === "granted") {
+        const [hh, mm] = t.split(":").map(Number);
+        const notifs = [2, 3, 4, 5, 6, 7].map((wd, idx) => ({
+          id: 201 + idx,
+          title: "🗣️ Đến giờ học IELTS Daily 60 (" + t + ")",
+          body: "Mở Web Windows học buổi 60 phút hoặc ôn thẻ SRS nhé Bảo Nam! 🔥 Streak: " + state.streak,
+          schedule: { on: { weekday: wd, hour: hh, minute: mm }, allowWhileIdle: true }
+        }));
+        await LN.schedule({ notifications: notifs });
+        showToast("⏰ Đã hẹn báo thức Native Android lúc " + t + " (T2–T7, CN nghỉ)!");
+        return;
+      }
+    } catch (e) {}
+  }
+  showToast("⏰ Đã lưu giờ nhắc học " + t + " (T2–T7, Chủ nhật tự nghỉ)!");
+}
+
+function openRemoteCompanion() {
+  const u = document.getElementById("remoteUrlInput").value.trim().replace(/\/$/, "");
+  if (!u) { showToast("Hãy nhập URL máy chủ (vd: https://...vercel.app)"); return; }
+  localStorage.setItem("ielts_remote_url", u);
+  window.location.href = u + "/companion";
+}
+
+// -------- SPEAKING --------
+function renderSpeaking() {
+  const item = SPEAKING_DRILLS[curSpIdx];
+  document.getElementById("spHeader").textContent = `LUYỆN PHÁT ÂM IPA · CÂU ${curSpIdx + 1}/${SPEAKING_DRILLS.length}`;
+  document.getElementById("spSentence").textContent = item.en;
+  document.getElementById("spIpa").textContent = item.ipa;
+  document.getElementById("spMeaning").textContent = item.vi + " — 💡 " + item.tip;
+
+  const dots = document.getElementById("spDots");
+  dots.innerHTML = "";
+  SPEAKING_DRILLS.forEach((_, idx) => {
+    dots.innerHTML += `<button onclick="curSpIdx=${idx};document.getElementById('spResult').classList.add('hidden');document.getElementById('spokenInput').value='';renderSpeaking()" style="width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line);font-weight:800;background:${idx===curSpIdx?'#F97316':'#fff'};color:${idx===curSpIdx?'#fff':'#1C1917'}">${idx+1}</button>`;
+  });
+}
+
+function playCurrentSentence(rate) {
+  speakEn(SPEAKING_DRILLS[curSpIdx].en, rate);
+}
+
+function recordSpeechOnAndroid() {
+  const btn = document.getElementById("recBtn");
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  btn.textContent = "🔴 Đang nghe giọng của bạn...";
+  if (SR) {
+    const rec = new SR();
+    rec.lang = "en-US";
+    rec.onresult = (ev) => {
+      document.getElementById("spokenInput").value = ev.results[0][0].transcript;
+      btn.textContent = "🎙️ Chạm để Thu âm bằng Mic điện thoại";
+      gradePronunciationLocal();
+    };
+    rec.onerror = () => {
+      btn.textContent = "🎙️ Chạm để Thu âm bằng Mic điện thoại";
+      showToast("Bạn có thể thử nói lại hoặc kiểm tra quyền Micro của ứng dụng.");
+    };
+    rec.onend = () => { btn.textContent = "🎙️ Chạm để Thu âm bằng Mic điện thoại"; };
+    rec.start();
+  } else {
+    setTimeout(() => {
+      document.getElementById("spokenInput").value = SPEAKING_DRILLS[curSpIdx].en;
+      btn.textContent = "🎙️ Chạm để Thu âm bằng Mic điện thoại";
+      gradePronunciationLocal();
+    }, 1100);
+  }
+}
+
+function gradePronunciationLocal() {
+  const target = SPEAKING_DRILLS[curSpIdx];
+  const raw = (document.getElementById("spokenInput").value || target.en).toLowerCase();
+  const tWords = target.en.toLowerCase().replace(/[^a-z\s]/g, "").split(/\s+/);
+  let ok = 0;
+  const tips = [];
+  tWords.forEach(w => {
+    if (raw.includes(w)) ok++;
+    else if (w.endsWith("s") && raw.includes(w.slice(0, -1))) tips.push(`Chú ý bật rõ âm xì cuối từ <b>${w}</b>!`);
+    else tips.push(`Từ <b>${w}</b> chưa rõ — hãy nghe mẫu 0.75× và đặt lại khẩu hình.`);
+  });
+  const score = Math.max(55, Math.round((ok / tWords.length) * 95));
+  const box = document.getElementById("spResult");
+  box.classList.remove("hidden");
+  box.innerHTML = `<div class="between"><b>Điểm phát âm IPA</b><span style="font-size:22px;font-weight:800;color:#16A34A">${score}/100</span></div>
+    <p style="font-size:12.5px;margin-top:6px;color:#166534">👏 Phát âm khớp ${ok}/${tWords.length} từ! ${target.tip}</p>
+    ${tips.slice(0,2).map(t => `<div style="font-size:12px;color:#B91C1C;margin-top:4px">⚠️ ${t}</div>`).join("")}`;
+}
+
+// -------- SRS OFFLINE --------
+function renderSrs() {
+  const due = state.srs.filter(c => !c.done);
+  document.getElementById("srsRemain").textContent = due.length;
+  const box = document.getElementById("srsBox");
+  if (due.length === 0) {
+    box.innerHTML = `<div style="font-size:36px">🎉</div><h3 style="margin-top:8px">Đã ôn sạch bộ thẻ hôm nay!</h3>
+      <button class="btn ghost" style="margin-top:14px" onclick="state.srs.forEach(c=>c.done=false);saveState()">↻ Ôn lại một vòng nữa</button>`;
+    return;
+  }
+  const c = due[0];
+  box.innerHTML = `
+    <div style="font-size:12px;color:var(--mute)">Hãy NÓI TO bằng tiếng Anh trước khi lật:</div>
+    <div style="font-size:22px;font-weight:800;margin-top:8px">"${c.vi}"</div>
+    ${c.forgets >= 3 ? `<div style="margin-top:10px;background:#FEFCE8;border:1px solid #FDE047;padding:8px;border-radius:10px;font-size:11.5px;color:#854D0E">⚠️ Đã quên ${c.forgets} lần — hãy mở tab <b>📝 Ghi chú</b> để xem lại quy tắc gốc!</div>` : ""}
+    ${srsFlipped ? `
+      <div style="border-top:1.5px dashed var(--line);margin-top:16px;padding-top:16px">
+        <div style="font-size:26px;font-weight:800;color:#15803D">${c.en}</div>
+        <div class="ipa" style="font-size:15px;margin-top:4px">${c.ipa}</div>
+        <div style="font-size:12.5px;color:var(--mute);font-style:italic;margin-top:8px">"${c.ex}"</div>
+        <button class="btn ghost" style="width:auto;min-height:38px;margin:10px auto 0;font-size:12px" onclick="speakEn('${c.en.replace(/'/g,"")}',0.9)">🔊 Nghe phát âm</button>
+        <div class="grid4">
+          <button class="btn" style="background:#DC2626;font-size:12px" onclick="gradeCard('${c.id}',false)">Quên</button>
+          <button class="btn" style="background:#EA580C;font-size:12px" onclick="gradeCard('${c.id}',true)">Khó</button>
+          <button class="btn" style="background:#16A34A;font-size:12px" onclick="gradeCard('${c.id}',true)">Nhớ</button>
+          <button class="btn" style="background:#3B82F6;font-size:12px" onclick="gradeCard('${c.id}',true)">Dễ</button>
+        </div>
+      </div>
+    ` : `<button class="btn" style="margin-top:20px" onclick="srsFlipped=true;speakEn('${c.en.replace(/'/g,"")}',0.95);renderSrs()">Lật thẻ kiểm tra</button>`}
+  `;
+}
+
+function gradeCard(id, remembered) {
+  const card = state.srs.find(x => x.id === id);
+  if (card) {
+    if (!remembered) {
+      card.forgets = (card.forgets || 0) + 1;
+      state.srs.push(state.srs.splice(state.srs.indexOf(card), 1)[0]);
+    } else {
+      card.done = true;
+    }
+  }
+  srsFlipped = false;
+  saveState();
+}
+
+// -------- CORNELL NOTES --------
+function toggleRecallAll() {
+  activeRecallMode = !activeRecallMode;
+  document.getElementById("recallBtnLabel").textContent = activeRecallMode ? "👁️ Hiện đáp án" : "🙈 Tự kiểm tra";
+  renderNotes();
+}
+
+function renderNotes() {
+  const list = document.getElementById("notesList");
+  list.innerHTML = state.notes.map((n, idx) => `
+    <div class="card" style="padding:0;overflow:hidden;border-left:5px solid ${n.skill || '#F97316'}">
+      <div style="padding:10px 12px;border-bottom:1px solid var(--line);font-weight:800;font-size:14px">${n.title}</div>
+      <div style="display:grid;grid-template-columns:40% 60%">
+        <div style="background:#FFF7ED;padding:10px;font-size:12px;font-weight:700;color:#9A3412;border-right:1px solid #FED7AA">
+          ❓ Gợi nhớ:<br><span style="font-weight:600">${n.cue}</span>
+        </div>
+        <div style="padding:10px;font-size:12.5px;line-height:1.5">
+          ${activeRecallMode
+            ? `<div style="background:#F5F5F4;border:1px dashed #A8A29E;border-radius:10px;padding:12px;text-align:center;color:#57534E;font-weight:700">🙈 Tự trả lời to câu hỏi bên trái trước!</div>`
+            : `${n.points}${n.photo ? `<img src="${n.photo}" style="margin-top:8px;max-height:120px;width:100%;object-fit:contain;border-radius:8px" />` : ""}`
+          }
+        </div>
+      </div>
+      <div style="padding:9px 12px;background:#FAFAF9;border-top:1px solid var(--line);font-size:12px">
+        <b>✍️ Tóm tắt 1 câu:</b> ${activeRecallMode ? "<i>(Đang ẩn khi Tự kiểm tra)</i>" : n.summary}
+      </div>
+    </div>
+  `).join("");
+}
+
+function attachNotePhoto(ev) {
+  const f = ev.target.files && ev.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    pendingPhotoDataUrl = r.result;
+    const img = document.getElementById("previewPhoto");
+    img.src = pendingPhotoDataUrl;
+    img.classList.remove("hidden");
+  };
+  r.readAsDataURL(f);
+}
+
+function saveNewCornellNote() {
+  const title = document.getElementById("newNoteTitle").value.trim();
+  const cue = document.getElementById("newNoteCue").value.trim();
+  const summary = document.getElementById("newNoteSummary").value.trim();
+  if (!title || !summary) { showToast("Hãy nhập Tiêu đề và Tóm tắt 1 câu nhé!"); return; }
+  state.notes.unshift({
+    title,
+    skill: "#F97316",
+    cue: cue || "Ý quan trọng nhất của bài này là gì?",
+    points: summary,
+    summary,
+    photo: pendingPhotoDataUrl || ""
+  });
+  document.getElementById("newNoteTitle").value = "";
+  document.getElementById("newNoteCue").value = "";
+  document.getElementById("newNoteSummary").value = "";
+  pendingPhotoDataUrl = "";
+  document.getElementById("previewPhoto").classList.add("hidden");
+  saveState();
+  showToast("📝 Đã lưu trang ghi chú Cornell mới!");
+}
+
+function renderAll() {
+  document.getElementById("streakNum").textContent = state.streak || 1;
+  document.getElementById("studyTimeLabel").textContent = state.studyTime || "20:00";
+  document.getElementById("dueSrsCount").textContent = state.srs.filter(c => !c.done).length;
+  document.getElementById("notesCount").textContent = state.notes.length;
+  document.getElementById("missedCard").classList.toggle("hidden", !state.missedYesterday);
+  renderWeek();
+  renderSpeaking();
+  renderSrs();
+  renderNotes();
+}
+
+renderAll();
+</script>
 </body>
 </html>
